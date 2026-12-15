@@ -1,0 +1,326 @@
+{
+  "id": "ipa-full-03",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 5,
+  "title": "48 国际音标 Unit 3：全部双元音（8 个）",
+  "subtitle": "/eɪ/ /aɪ/ /ɔɪ/ /aʊ/ /əʊ/ /ɪə/ /eə/ /ʊə/ · 平滑滑动",
+  "items": [
+    {
+      "id": "ipa-full-03-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /eɪ/（合口双元音 /eɪ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/eɪ/",
+      "rule_title": "合口双元音 /eɪ/",
+      "mouth_tip": "由 /e/ 平滑滑向 /ɪ/，前重后轻。",
+      "segments": [
+        "d",
+        "ay"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "day",
+          "phonetic": "/deɪ/",
+          "meaning": "一天"
+        },
+        {
+          "word": "make",
+          "phonetic": "/meɪk/",
+          "meaning": "制作"
+        },
+        {
+          "word": "train",
+          "phonetic": "/treɪn/",
+          "meaning": "火车"
+        }
+      ],
+      "tts_text": "day, make, train. Make a plan today.",
+      "vocab": [
+        {
+          "word": "day",
+          "phonetic": "/deɪ/",
+          "meaning": "一天",
+          "source_sentence": "day, make, train. Make a plan today."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /aɪ/（合口双元音 /aɪ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/aɪ/",
+      "rule_title": "合口双元音 /aɪ/",
+      "mouth_tip": "由 /a/ 平滑滑向 /ɪ/，口型从大变小。",
+      "segments": [
+        "t",
+        "i",
+        "me"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "time",
+          "phonetic": "/taɪm/",
+          "meaning": "时间"
+        },
+        {
+          "word": "light",
+          "phonetic": "/laɪt/",
+          "meaning": "光"
+        },
+        {
+          "word": "try",
+          "phonetic": "/traɪ/",
+          "meaning": "尝试"
+        }
+      ],
+      "tts_text": "time, light, try. Try one more time.",
+      "vocab": [
+        {
+          "word": "time",
+          "phonetic": "/taɪm/",
+          "meaning": "时间",
+          "source_sentence": "time, light, try. Try one more time."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɔɪ/（合口双元音 /ɔɪ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɔɪ/",
+      "rule_title": "合口双元音 /ɔɪ/",
+      "mouth_tip": "由圆唇 /ɔ/ 滑向扁唇 /ɪ/。",
+      "segments": [
+        "b",
+        "oy"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "boy",
+          "phonetic": "/bɔɪ/",
+          "meaning": "男孩"
+        },
+        {
+          "word": "voice",
+          "phonetic": "/vɔɪs/",
+          "meaning": "声音"
+        },
+        {
+          "word": "choice",
+          "phonetic": "/tʃɔɪs/",
+          "meaning": "选择"
+        }
+      ],
+      "tts_text": "boy, voice, choice. A wise choice with a clear voice.",
+      "vocab": [
+        {
+          "word": "boy",
+          "phonetic": "/bɔɪ/",
+          "meaning": "男孩",
+          "source_sentence": "boy, voice, choice. A wise choice with a clear voice."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /aʊ/（合口双元音 /aʊ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/aʊ/",
+      "rule_title": "合口双元音 /aʊ/",
+      "mouth_tip": "由大口 /a/ 滑向圆唇 /ʊ/。",
+      "segments": [
+        "h",
+        "ou",
+        "se"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "house",
+          "phonetic": "/haʊs/",
+          "meaning": "房子"
+        },
+        {
+          "word": "sound",
+          "phonetic": "/saʊnd/",
+          "meaning": "声音"
+        },
+        {
+          "word": "now",
+          "phonetic": "/naʊ/",
+          "meaning": "现在"
+        }
+      ],
+      "tts_text": "house, sound, now. Listen to the sound now.",
+      "vocab": [
+        {
+          "word": "house",
+          "phonetic": "/haʊs/",
+          "meaning": "房子",
+          "source_sentence": "house, sound, now. Listen to the sound now."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /əʊ/（合口双元音 /əʊ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/əʊ/",
+      "rule_title": "合口双元音 /əʊ/",
+      "mouth_tip": "由放松 /ə/ 滑向收圆 /ʊ/，注意收圆唇。",
+      "segments": [
+        "g",
+        "o"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "go",
+          "phonetic": "/ɡəʊ/",
+          "meaning": "去"
+        },
+        {
+          "word": "home",
+          "phonetic": "/həʊm/",
+          "meaning": "家"
+        },
+        {
+          "word": "focus",
+          "phonetic": "/ˈfəʊkəs/",
+          "meaning": "专注"
+        }
+      ],
+      "tts_text": "go, home, focus. Go home and focus.",
+      "vocab": [
+        {
+          "word": "go",
+          "phonetic": "/ɡəʊ/",
+          "meaning": "去",
+          "source_sentence": "go, home, focus. Go home and focus."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i6",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɪə/（集中双元音 /ɪə/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɪə/",
+      "rule_title": "集中双元音 /ɪə/",
+      "mouth_tip": "由 /ɪ/ 平滑滑向央元音 /ə/。",
+      "segments": [
+        "h",
+        "ere"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "here",
+          "phonetic": "/hɪə/",
+          "meaning": "这里"
+        },
+        {
+          "word": "clear",
+          "phonetic": "/klɪə/",
+          "meaning": "清晰的"
+        },
+        {
+          "word": "idea",
+          "phonetic": "/aɪˈdɪə/",
+          "meaning": "想法"
+        }
+      ],
+      "tts_text": "here, clear, idea. Here is a clear idea.",
+      "vocab": [
+        {
+          "word": "here",
+          "phonetic": "/hɪə/",
+          "meaning": "这里",
+          "source_sentence": "here, clear, idea. Here is a clear idea."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i7",
+      "type": "phonics_card",
+      "prompt": "掌握 /eə/（集中双元音 /eə/）：先听示范发音，再录音跟读对比",
+      "symbol": "/eə/",
+      "rule_title": "集中双元音 /eə/",
+      "mouth_tip": "由 /e/ 平滑滑向央元音 /ə/。",
+      "segments": [
+        "c",
+        "are"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "care",
+          "phonetic": "/keə/",
+          "meaning": "关心"
+        },
+        {
+          "word": "share",
+          "phonetic": "/ʃeə/",
+          "meaning": "分享"
+        },
+        {
+          "word": "pair",
+          "phonetic": "/peə/",
+          "meaning": "一对"
+        }
+      ],
+      "tts_text": "care, share, pair. Share your notes with care.",
+      "vocab": [
+        {
+          "word": "care",
+          "phonetic": "/keə/",
+          "meaning": "关心",
+          "source_sentence": "care, share, pair. Share your notes with care."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-03-i8",
+      "type": "phonics_card",
+      "prompt": "掌握 /ʊə/（集中双元音 /ʊə/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ʊə/",
+      "rule_title": "集中双元音 /ʊə/",
+      "mouth_tip": "由 /ʊ/ 平滑滑向央元音 /ə/。",
+      "segments": [
+        "t",
+        "our"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "tour",
+          "phonetic": "/tʊə/",
+          "meaning": "旅行"
+        },
+        {
+          "word": "sure",
+          "phonetic": "/ʃʊə/",
+          "meaning": "确信的"
+        },
+        {
+          "word": "pure",
+          "phonetic": "/pjʊə/",
+          "meaning": "纯粹的"
+        }
+      ],
+      "tts_text": "tour, sure, pure. I am sure you will enjoy the tour.",
+      "vocab": [
+        {
+          "word": "tour",
+          "phonetic": "/tʊə/",
+          "meaning": "旅行",
+          "source_sentence": "tour, sure, pure. I am sure you will enjoy the tour."
+        }
+      ]
+    }
+  ]
+}

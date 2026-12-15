@@ -1,0 +1,30 @@
+{
+  "id": "primary-speak-05",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "speaking",
+  "book": "小学日常口语交际 6 讲",
+  "unit_order": 5,
+  "title": "小学口语交际 Unit 5：Talking About Weather & Clothes（天气与穿搭）",
+  "subtitle": "日常出门提醒与天气描述跟读",
+  "items": [
+    {
+      "id": "ps5-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读天气与穿衣建议：",
+      "tts_text": "It is raining outside today, so don't forget your umbrella.",
+      "text": "It is raining outside today, so don't forget your umbrella.",
+      "translation": "今天外面在下雨，别忘了带雨伞。",
+      "vocab": []
+    },
+    {
+      "id": "ps5-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读户外邀约：",
+      "tts_text": "The weather is sunny and cool. Let's ride bikes together!",
+      "text": "The weather is sunny and cool. Let's ride bikes together!",
+      "translation": "天气晴朗凉爽，我们一起骑自行车吧！",
+      "vocab": []
+    }
+  ]
+}

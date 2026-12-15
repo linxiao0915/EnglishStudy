@@ -1,0 +1,52 @@
+{
+  "id": "primary-listen-06",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "listening",
+  "book": "小学情景三阶精听 6 讲",
+  "unit_order": 6,
+  "title": "小学情景听力 Unit 6：Weekend Library Trip（周末出行）",
+  "subtitle": "一般过去时周末活动叙事听力",
+  "items": [
+    {
+      "id": "pl6-p1",
+      "type": "passage_tap_word",
+      "prompt": "注意听短文中的动词过去式（went / borrowed / read）：",
+      "tts_text": "Last Saturday, Lily went to the city library by bus. She borrowed two science books and read quietly for two hours. Reading good books opens a bright window to the world.",
+      "sentences": [
+        {
+          "id": "pl6-p1-s1",
+          "text": "Last Saturday, Lily went to the city library by bus.",
+          "translation": "上周六，莉莉乘公交车去了市图书馆。"
+        },
+        {
+          "id": "pl6-p1-s2",
+          "text": "She borrowed two science books and read quietly for two hours.",
+          "translation": "她借了两本科学书，安静地读了两个小时。"
+        },
+        {
+          "id": "pl6-p1-s3",
+          "text": "Reading good books opens a bright window to the world.",
+          "translation": "读好书为我们打开一扇通往世界的明亮窗户。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "borrow",
+          "phonetic": "/ˈbɒrəʊ/",
+          "meaning": "v. 借入",
+          "source_sentence": "She borrowed two science books."
+        }
+      ]
+    },
+    {
+      "id": "pl6-d1",
+      "type": "dictation",
+      "prompt": "听音逐词听写：",
+      "tts_text": "Lily went to the city library by bus.",
+      "answer_text": "Lily went to the city library by bus.",
+      "translation": "莉莉乘公交车去了市图书馆。",
+      "vocab": []
+    }
+  ]
+}

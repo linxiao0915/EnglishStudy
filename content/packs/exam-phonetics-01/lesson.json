@@ -1,0 +1,91 @@
+{
+  "id": "exam-phonetics-01",
+  "version": "1.0.1",
+  "stage": "cet4",
+  "module": "phonetics",
+  "unit_order": 1,
+  "title": "国际音标 Unit 1：长短元音 /iː/ vs /ɪ/ 与口语重音",
+  "subtitle": "易混音对比 · 口型矫正 · 备考跟读录音",
+  "items": [
+    {
+      "id": "ep-1",
+      "type": "phonics_card",
+      "prompt": "辨析雅思/四六级听力高频易混音 /iː/ 与 /ɪ/，注意不是单纯“拉长”，而是舌位松紧不同",
+      "symbol": "/iː/ vs /ɪ/",
+      "rule_title": "紧元音 /iː/ 与松元音 /ɪ/ 对照",
+      "mouth_tip": "/iː/ 嘴角向两侧拉紧微笑（如 sheep, leave）；/ɪ/ 嘴唇放松微开、舌位略低短促（如 ship, live）。",
+      "segments": [
+        "l",
+        "ea",
+        "ve",
+        " / ",
+        "l",
+        "i",
+        "ve"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "leave / live",
+          "phonetic": "/liːv/ vs /lɪv/",
+          "meaning": "离开 / 居住"
+        },
+        {
+          "word": "sheep / ship",
+          "phonetic": "/ʃiːp/ vs /ʃɪp/",
+          "meaning": "绵羊 / 轮船"
+        },
+        {
+          "word": "reach / rich",
+          "phonetic": "/riːtʃ/ vs /rɪtʃ/",
+          "meaning": "到达 / 富有的"
+        }
+      ],
+      "tts_text": "leave and live, sheep and ship. Please leave before the ship arrives.",
+      "audio": "audio/ep-1.mp3",
+      "vocab": [
+        {
+          "word": "arrive",
+          "phonetic": "/əˈraɪv/",
+          "meaning": "v. 到达",
+          "source_sentence": "Please leave before the ship arrives."
+        }
+      ]
+    },
+    {
+      "id": "ep-2",
+      "type": "phonics_card",
+      "prompt": "掌握多音节学术词汇的重音规律（名词常在前，动词常在后）",
+      "symbol": "ˈre-cord / re-ˈcord",
+      "rule_title": "名动词重音转移规则",
+      "mouth_tip": "同形异义词（record, present, research）作名词时重音多在第一音节，作动词时重音常移至第二音节。",
+      "segments": [
+        "re",
+        "cord"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "record (n. / v.)",
+          "phonetic": "/ˈrekɔːd/ vs /rɪˈkɔːd/",
+          "meaning": "记录(n.) / 录制(v.)"
+        },
+        {
+          "word": "present (n. / v.)",
+          "phonetic": "/ˈpreznt/ vs /prɪˈzent/",
+          "meaning": "礼物(n.) / 展示(v.)"
+        }
+      ],
+      "tts_text": "We keep a clear record when we record every speaking practice.",
+      "audio": "audio/ep-2.mp3",
+      "vocab": [
+        {
+          "word": "present",
+          "phonetic": "/prɪˈzent/",
+          "meaning": "v. 展示；呈现",
+          "source_sentence": "She will present her research tomorrow."
+        }
+      ]
+    }
+  ]
+}

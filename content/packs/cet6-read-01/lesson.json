@@ -1,0 +1,126 @@
+{
+  "id": "cet6-read-01",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 2,
+  "title": "CET-6 深度阅读 Unit 2：The Paradox of Efficiency in Urban Logistics",
+  "subtitle": "六级经济与环境评述 · 转折逻辑与作者态度推断",
+  "items": [
+    {
+      "id": "c6r1-1",
+      "type": "reading_comprehension",
+      "prompt": "六级仔细阅读实战（限时 8 分钟），注意抓取 However / Paradoxically 后的核心转折：",
+      "time_limit_sec": 480,
+      "tts_text": "Same-day delivery has evolved from a luxury perk into a baseline expectation among urban consumers. To meet tight deadlines, delivery vans frequently depart half-empty rather than waiting to consolidate neighborhood orders. Paradoxically, algorithms designed to optimize individual speed have multiplied curb congestion and tailpipe emissions across metropolitan centers. Several European municipalities have responded by establishing shared micro-hubs on city outskirts, where parcels transfer onto electric cargo bikes for the final mile. Preliminary audits indicate that nudging shoppers to accept a forty-eight-hour window cuts per-package carbon output by nearly a third.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Same-day delivery has evolved from a luxury perk into a baseline expectation among urban consumers.",
+          "translation": "当日达已从一种奢侈福利演变为城市消费者的基本预期。"
+        },
+        {
+          "id": "s2",
+          "text": "To meet tight deadlines, delivery vans frequently depart half-empty rather than waiting to consolidate neighborhood orders.",
+          "translation": "为了赶上紧迫的时限，配送货车往往半空着就出发，而不是等待合并同一社区的订单。"
+        },
+        {
+          "id": "s3",
+          "text": "Paradoxically, algorithms designed to optimize individual speed have multiplied curb congestion and tailpipe emissions across metropolitan centers.",
+          "translation": "吊诡的是，旨在优化单次配送速度的算法，反而成倍增加了大都市中心的路边拥堵与尾气排放。"
+        },
+        {
+          "id": "s4",
+          "text": "Several European municipalities have responded by establishing shared micro-hubs on city outskirts, where parcels transfer onto electric cargo bikes for the final mile.",
+          "translation": "欧洲多个市政当局对此作出回应，在城市边缘建立共享微型集散站，包裹在那里转装上电动货运自行车完成最后一公里配送。"
+        },
+        {
+          "id": "s5",
+          "text": "Preliminary audits indicate that nudging shoppers to accept a forty-eight-hour window cuts per-package carbon output by nearly a third.",
+          "translation": "初步审计表明，引导消费者接受 48 小时配送窗口可将单件包裹碳排放削减近三分之一。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "因果细节题",
+          "stem": "Why do delivery vans often leave warehouses half-empty?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Fuel prices have dropped sharply in metropolitan centers."
+            },
+            {
+              "id": "B",
+              "text": "Consumers are ordering fewer household goods online."
+            },
+            {
+              "id": "C",
+              "text": "Strict same-day deadlines prevent batching nearby orders."
+            },
+            {
+              "id": "D",
+              "text": "Municipal laws restrict the weight of commercial vehicles."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句明确指出 `To meet tight deadlines, delivery vans frequently depart half-empty rather than waiting to consolidate neighborhood orders`。"
+        },
+        {
+          "id": "q2",
+          "category": "词汇与句意推断",
+          "stem": "What is the 'paradox' highlighted by the author in Sentence 3?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Faster single-order algorithms worsen overall city traffic and pollution."
+            },
+            {
+              "id": "B",
+              "text": "Electric cargo bikes move faster than conventional vans on highways."
+            },
+            {
+              "id": "C",
+              "text": "Shoppers pay higher fees for slower forty-eight-hour shipping."
+            },
+            {
+              "id": "D",
+              "text": "Suburban warehouses cost more to rent than downtown stores."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句 `Paradoxically...` 指出：优化个体速度的算法反而加剧了整体城市拥堵与排放。"
+        },
+        {
+          "id": "q3",
+          "category": "措施效果题",
+          "stem": "How can per-package carbon emissions be reduced by nearly one-third?",
+          "options": [
+            {
+              "id": "A",
+              "text": "By closing all suburban micro-hubs during weekends."
+            },
+            {
+              "id": "B",
+              "text": "By encouraging buyers to choose a two-day delivery timeframe."
+            },
+            {
+              "id": "C",
+              "text": "By replacing human couriers entirely with aerial drones."
+            },
+            {
+              "id": "D",
+              "text": "By taxing online retailers based on warehouse floor area."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句 `accept a forty-eight-hour window` 即同义对应选项 B 的 `a two-day delivery timeframe`。"
+        }
+      ]
+    }
+  ]
+}

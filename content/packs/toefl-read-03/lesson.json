@@ -1,0 +1,95 @@
+{
+  "id": "toefl-read-03",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "reading",
+  "book": "托福自然科学阅读精选",
+  "unit_order": 3,
+  "title": "TOEFL Reading Unit 3：Mycorrhizal Networks Beneath Forest Floors",
+  "subtitle": "森林地下菌根网络 · 学术词汇与段落功能推理",
+  "items": [
+    {
+      "id": "tr3-1",
+      "type": "reading_comprehension",
+      "prompt": "限时 8 分钟完成托福自然科学学术阅读：",
+      "time_limit_sec": 480,
+      "tts_text": "Far from competing in isolation, forest trees exchange carbon, nitrogen, and chemical warning signals through microscopic fungal threads known as mycorrhizae. In return for sugars produced by trees via photosynthesis, the fungi supply phosphorus and water extracted from soil pores too fine for tree roots to penetrate. Isotope tracing experiments revealed that shaded seedlings thriving under dense canopies often receive supplemental carbon from older sunlit trees. Some botanists nevertheless urge caution, noting that fungi retain a substantial share of nutrients to advance their own reproductive survival.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Far from competing in isolation, forest trees exchange carbon, nitrogen, and chemical warning signals through microscopic fungal threads known as mycorrhizae.",
+          "translation": "森林树木远非孤立竞争，而是通过被称为菌根的微观真菌丝交换碳、氮及化学预警信号。"
+        },
+        {
+          "id": "s2",
+          "text": "In return for sugars produced by trees via photosynthesis, the fungi supply phosphorus and water extracted from soil pores too fine for tree roots to penetrate.",
+          "translation": "作为对树木光合作用所产糖分的回报，真菌提供从树根无法穿透的微小土壤孔隙中汲取的磷和水分。"
+        },
+        {
+          "id": "s3",
+          "text": "Isotope tracing experiments revealed that shaded seedlings thriving under dense canopies often receive supplemental carbon from older sunlit trees.",
+          "translation": "同位素追踪实验揭示，在浓密树冠下生长的遮阴幼苗常从阳光充足的老树那里获得补充碳源。"
+        },
+        {
+          "id": "s4",
+          "text": "Some botanists nevertheless urge caution, noting that fungi retain a substantial share of nutrients to advance their own reproductive survival.",
+          "translation": "尽管如此，一些植物学家仍呼吁谨慎解读，指出真菌会留存相当比例的养分以服务自身的繁衍生计。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "互利机制",
+          "stem": "What benefit do trees gain from their partnership with mycorrhizal fungi?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Direct protection against forest fires."
+            },
+            {
+              "id": "B",
+              "text": "Access to water and minerals from tiny soil crevices."
+            },
+            {
+              "id": "C",
+              "text": "Increased leaf surface for photosynthesis."
+            },
+            {
+              "id": "D",
+              "text": "Immunity from all insect pests."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句 `supply phosphorus and water extracted from soil pores too fine for tree roots to penetrate` 对应选项 B。"
+        },
+        {
+          "id": "q2",
+          "category": "修辞目的",
+          "stem": "Why does the author mention botanists' caution in the final sentence?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To prove that isotope tracing is scientifically invalid."
+            },
+            {
+              "id": "B",
+              "text": "To qualify the view of fungal networks by showing fungi also act in self-interest."
+            },
+            {
+              "id": "C",
+              "text": "To argue that seedlings grow faster without older trees."
+            },
+            {
+              "id": "D",
+              "text": "To explain how fungi perform photosynthesis."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句补充了植物学家的审慎观点，说明真菌并非纯粹利他，也会留存养分维持自身繁衍，用于平衡前文观点。"
+        }
+      ]
+    }
+  ]
+}

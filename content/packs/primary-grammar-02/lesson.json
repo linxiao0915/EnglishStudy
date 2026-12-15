@@ -1,0 +1,48 @@
+{
+  "id": "primary-grammar-02",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "grammar",
+  "unit_order": 2,
+  "title": "小学语法 Unit 2：一般现在时与第三人称单数",
+  "subtitle": "日常习惯表达 · 动词加 -s/-es 规律 · 即时小测",
+  "items": [
+    {
+      "id": "pg2-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握一般现在时中主语为 he / she / it / 单数人名时，动词词尾的变化规则",
+      "rule_title": "第三人称单数动词变身规则",
+      "explanation": "表达每天经常做的事（every day, usually）用一般现在时。当主语是 he / she / it 或单个名字时，动词要加 -s 或 -es（如 play → plays, watch → watches, study → studies）。",
+      "examples": [
+        { "en": "I read English every morning.", "cn": "我每天早上读英语。", "note": "第一人称 I → 动词原形 read" },
+        { "en": "She reads English every morning.", "cn": "她每天早上读英语。", "note": "第三人称单数 She → reads" }
+      ],
+      "question": "选出正确形式：My brother ___ football after school every Friday.",
+      "options": [
+        { "id": "play", "text": "play" },
+        { "id": "plays", "text": "plays" },
+        { "id": "playing", "text": "playing" }
+      ],
+      "correct_option": "plays",
+      "analysis": "主语 My brother 是第三人称单数，且 every Friday 表示规律习惯，动词 play 应变为 plays。"
+    },
+    {
+      "id": "pg2-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握一般现在时否定句中 doesn't 后面动词要还原的易错点",
+      "rule_title": "否定句：don't / doesn't + 动词原形",
+      "explanation": "第三人称单数变否定借用助动词 doesn't；一旦前面用了 doesn't，后面的实义动词必须变回原形（照妖镜原则）。",
+      "examples": [
+        { "en": "He doesn't like cold milk.", "cn": "他不喜欢凉牛奶。", "note": "doesn't + 原形 like（不能写 likes）" }
+      ],
+      "question": "选出正确句子填空：Lily doesn't ___ TV on school nights.",
+      "options": [
+        { "id": "watch", "text": "watch" },
+        { "id": "watches", "text": "watches" },
+        { "id": "watched", "text": "watched" }
+      ],
+      "correct_option": "watch",
+      "analysis": "助动词 doesn't 已经承担了第三人称单数标记，后面动词必须用原形 watch。"
+    }
+  ]
+}

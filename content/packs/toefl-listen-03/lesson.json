@@ -1,0 +1,65 @@
+{
+  "id": "toefl-listen-03",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "listening",
+  "book": "托福校园与学术讲座精听",
+  "unit_order": 3,
+  "title": "TOEFL Lecture Unit 3：Roman Concrete & Volcanic Ash",
+  "subtitle": "古罗马海港混凝土千年不毁之谜 · 材料科学讲座精听",
+  "items": [
+    {
+      "id": "tl3-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听托福工程材料学讲座片段并精查生词：",
+      "tts_text": "Modern steel-reinforced concrete piers typically corrode in seawater within several decades. Yet Roman harbor breakwaters built two thousand years ago have grown stronger under constant wave impact. Chemical analysis shows that seawater reacts with volcanic ash in the mortar to grow interlocking mineral crystals.",
+      "sentences": [
+        {
+          "id": "tl3-p1-s1",
+          "text": "Modern steel-reinforced concrete piers typically corrode in seawater within several decades.",
+          "translation": "现代钢筋混凝土码头在海水中通常几十年内就会腐蚀。"
+        },
+        {
+          "id": "tl3-p1-s2",
+          "text": "Yet Roman harbor breakwaters built two thousand years ago have grown stronger under constant wave impact.",
+          "translation": "然而两千年前建造的古罗马海港防波堤在海浪持续拍击下反而愈发坚固。"
+        },
+        {
+          "id": "tl3-p1-s3",
+          "text": "Chemical analysis shows that seawater reacts with volcanic ash in the mortar to grow interlocking mineral crystals.",
+          "translation": "化学分析表明，海水与砂浆中的火山灰发生反应，生长出相互咬合的矿物晶体。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "corrode",
+          "phonetic": "/kəˈroʊd/",
+          "meaning": "v. 腐蚀，侵蚀",
+          "source_sentence": "corrode in seawater"
+        },
+        {
+          "word": "mortar",
+          "phonetic": "/ˈmɔːrtər/",
+          "meaning": "n. 砂浆，灰浆",
+          "source_sentence": "volcanic ash in the mortar"
+        }
+      ]
+    },
+    {
+      "id": "tl3-d1",
+      "type": "dictation",
+      "prompt": "托福讲座核心结论句听写：",
+      "tts_text": "Seawater reacts with volcanic ash to grow mineral crystals.",
+      "answer_text": "Seawater reacts with volcanic ash to grow mineral crystals.",
+      "translation": "海水与火山灰发生反应从而生长出矿物晶体。",
+      "vocab": [
+        {
+          "word": "volcanic",
+          "phonetic": "/vɒlˈkænɪk/",
+          "meaning": "adj. 火山的",
+          "source_sentence": "Seawater reacts with volcanic ash to grow mineral crystals."
+        }
+      ]
+    }
+  ]
+}

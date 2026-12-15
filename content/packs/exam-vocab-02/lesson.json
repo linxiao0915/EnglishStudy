@@ -1,0 +1,47 @@
+{
+  "id": "exam-vocab-02",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "vocabulary",
+  "unit_order": 2,
+  "title": "托福 / 雅思学术词书 Unit 2：科技、环境与论证",
+  "subtitle": "学术阅读写作核心词 · 拼写自测 · 汇入复习队列",
+  "items": [
+    {
+      "id": "ev2-1",
+      "type": "vocab_drill",
+      "prompt": "掌握托福/雅思阅读与写作高频论证词并完成拼写检验",
+      "word": "inevitable",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "meaning": "adj. 不可避免的；必然发生的",
+      "example": "Rapid digital transformation has become an inevitable trend in higher education.",
+      "translation": "快速的数字化转型已成为高等教育中不可避免的趋势。",
+      "tts_text": "inevitable. Rapid digital transformation has become an inevitable trend in higher education.",
+      "audio": "audio/ev2-1.mp3"
+    },
+    {
+      "id": "ev2-2",
+      "type": "vocab_drill",
+      "prompt": "掌握四六级/雅思环境类高频词并完成拼写检验",
+      "word": "mitigate",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "meaning": "v. 缓解；减轻（不良影响）",
+      "example": "Expanding green public spaces can mitigate urban heat island effects.",
+      "translation": "扩大城市绿色公共空间可以缓解热岛效应。",
+      "tts_text": "mitigate. Expanding green public spaces can mitigate urban heat island effects.",
+      "audio": "audio/ev2-2.mp3"
+    },
+    {
+      "id": "ev2-3",
+      "type": "vocab_drill",
+      "prompt": "掌握托福听力与学术写作高频词并完成拼写检验",
+      "word": "hypothesis",
+      "phonetic": "/haɪˈpɒθəsɪs/",
+      "meaning": "n. 假设；假说",
+      "example": "Researchers designed a controlled experiment to test their initial hypothesis.",
+      "translation": "研究人员设计了一项对照实验来检验他们最初的假设。",
+      "tts_text": "hypothesis. Researchers designed a controlled experiment to test their initial hypothesis.",
+      "audio": "audio/ev2-3.mp3"
+    }
+  ]
+}

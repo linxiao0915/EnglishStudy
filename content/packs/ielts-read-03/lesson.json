@@ -1,0 +1,95 @@
+{
+  "id": "ielts-read-03",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "reading",
+  "book": "剑桥雅思学术阅读精选",
+  "unit_order": 3,
+  "title": "IELTS Academic Reading Unit 3：Heat-Tolerant Coral Reef Restoration",
+  "subtitle": "海洋生物学话题 · 学者观点匹配与同义替换精练",
+  "items": [
+    {
+      "id": "ir3-1",
+      "type": "reading_comprehension",
+      "prompt": "限时 8 分钟完成雅思学术阅读训练：",
+      "time_limit_sec": 480,
+      "tts_text": "Marine biologists once assumed that transplanting fast-growing coral fragments onto degraded reefs was sufficient to restore coastal ecosystems. Recurring marine heatwaves, however, have bleached many restored plots within three years whenever nursery stock lacked genetic diversity. Teams in northern Australia now cross-breed corals from naturally warm shallow lagoons with colonies from cooler outer reefs. While selective breeding boosts thermal resilience, ecologists caution that it cannot substitute for global reductions in greenhouse gas emissions.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Marine biologists once assumed that transplanting fast-growing coral fragments onto degraded reefs was sufficient to restore coastal ecosystems.",
+          "translation": "海洋生物学家曾以为，将生长迅速的珊瑚断枝移植到退化礁盘上就足以恢复海岸生态系统。"
+        },
+        {
+          "id": "s2",
+          "text": "Recurring marine heatwaves, however, have bleached many restored plots within three years whenever nursery stock lacked genetic diversity.",
+          "translation": "然而，只要苗圃珊瑚株缺乏遗传多样性，反复出现的海洋热浪就会在三年内使许多修复样地再次白化。"
+        },
+        {
+          "id": "s3",
+          "text": "Teams in northern Australia now cross-breed corals from naturally warm shallow lagoons with colonies from cooler outer reefs.",
+          "translation": "澳大利亚北部的研究团队如今将来自天然温暖浅泻湖的珊瑚与较凉爽外礁的种群进行杂交培育。"
+        },
+        {
+          "id": "s4",
+          "text": "While selective breeding boosts thermal resilience, ecologists caution that it cannot substitute for global reductions in greenhouse gas emissions.",
+          "translation": "尽管选育提高了耐热韧性，但生态学家警告说，它不能替代全球温室气体减排。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "原因分析",
+          "stem": "Why did many early coral restoration plots fail during subsequent heatwaves?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The fragments grew too slowly in shallow water."
+            },
+            {
+              "id": "B",
+              "text": "The transplanted corals came from overly uniform genetic stock."
+            },
+            {
+              "id": "C",
+              "text": "Predatory fish destroyed the outer reefs."
+            },
+            {
+              "id": "D",
+              "text": "Local lagoons became too cold in winter."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句 `whenever nursery stock lacked genetic diversity` 对应 `overly uniform genetic stock`。"
+        },
+        {
+          "id": "q2",
+          "category": "作者/专家限定态度",
+          "stem": "What reservation do ecologists express regarding selective coral breeding?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is illegal in northern Australia."
+            },
+            {
+              "id": "B",
+              "text": "It lowers thermal tolerance in lagoons."
+            },
+            {
+              "id": "C",
+              "text": "It must still be accompanied by broader climate mitigation."
+            },
+            {
+              "id": "D",
+              "text": "It only works on artificial concrete reefs."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句指出选育无法替代全球温室气体减排（`cannot substitute for global reductions...`），即仍需配合气候治理。"
+        }
+      ]
+    }
+  ]
+}

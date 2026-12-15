@@ -1,0 +1,105 @@
+{
+  "id": "toefl-grammar-07",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术长难句与语法精解",
+  "unit_order": 7,
+  "title": "托福语法 Unit 7：学术阅读插入语、同位语与破折号拆解",
+  "subtitle": "跨越双逗号/双破折号直击主谓 · 句子简化题核心技巧",
+  "items": [
+    {
+      "id": "tg7-1",
+      "type": "grammar_lesson",
+      "prompt": "训练在托福阅读长句中一键屏蔽插入语与同位语，秒抓主句主谓",
+      "rule_title": "主语 + , [同位语/插入语], + 核心谓语",
+      "explanation": "托福地质、生物与历史文章极爱在主语和谓语之间塞入 15~25 词的同位语或破折号解释。阅读时先括号跳过成对逗号/破折号内容，立刻锁定主干。",
+      "examples": [
+        {
+          "en": "Basalt, a dense volcanic rock formed from rapidly cooling lava, dominates the ocean floor.",
+          "cn": "玄武岩——一种由迅速冷却的熔岩形成的致密火山岩——构成了海底主体。",
+          "note": "主干：Basalt dominates the ocean floor."
+        }
+      ],
+      "question": "请提取核心主谓主干：Tidal marshes—shallow coastal wetlands flooded daily by seawater—filter excess nutrients before runoff reaches open bays.",
+      "options": [
+        {
+          "id": "a",
+          "text": "seawater floods shallow coastal wetlands"
+        },
+        {
+          "id": "b",
+          "text": "Tidal marshes filter excess nutrients"
+        },
+        {
+          "id": "c",
+          "text": "runoff reaches open bays"
+        }
+      ],
+      "correct_option": "b",
+      "analysis": "双破折号内为同位语解释，before 引导时间状语从句；主句核心主谓宾是 Tidal marshes filter excess nutrients。",
+      "formula": "核心主语 + (双逗号 / 双破折号插入解释) + 核心谓语 + 宾语",
+      "pitfall": "句子简化题常把双破折号内的次要定义伪装成主干逻辑来设置干扰项。",
+      "chunks": [
+        {
+          "text": "Tidal marshes",
+          "role": "subject",
+          "label": "主句主语"
+        },
+        {
+          "text": "—shallow coastal wetlands flooded daily by seawater—",
+          "role": "modifier",
+          "label": "破折号同位语插入"
+        },
+        {
+          "text": "filter",
+          "role": "verb",
+          "label": "主句谓语"
+        },
+        {
+          "text": "excess nutrients",
+          "role": "clause",
+          "label": "直接宾语"
+        },
+        {
+          "text": "before runoff reaches open bays.",
+          "role": "clause",
+          "label": "before 时间状语从句"
+        }
+      ]
+    },
+    {
+      "id": "tg7-2",
+      "type": "grammar_lesson",
+      "prompt": "区分同位语从句 that 与定语从句 that/which",
+      "rule_title": "抽象名词（hypothesis / evidence / notion）+ that + 完整句子",
+      "explanation": "托福学术文常用 the hypothesis / evidence / assumption that ... 展开具体论点；that 在同位语从句中不作成分、不可省略、不可换成 which。",
+      "examples": [
+        {
+          "en": "Ice cores provide compelling evidence that atmospheric methane spiked abruptly.",
+          "cn": "冰芯提供了大气甲烷骤增的有力证据。",
+          "note": "that 后句子完整，解释 evidence 内容"
+        }
+      ],
+      "question": "选出正确连接词：Recent excavations challenge the assumption ___ early trade routes were strictly overland.",
+      "options": [
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "what",
+          "text": "what"
+        }
+      ],
+      "correct_option": "that",
+      "analysis": "从句 early trade routes were strictly overland 成分完整，解释抽象名词 assumption 的具体内容，属同位语从句，只能用 that。",
+      "formula": "evidence / hypothesis / assumption / claim + that + 完整主谓宾从句",
+      "pitfall": "同位语从句的 that 绝不能替换为 which！判断标准是看从句内部是否缺主语或宾语。"
+    }
+  ]
+}

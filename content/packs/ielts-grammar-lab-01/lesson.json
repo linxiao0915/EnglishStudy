@@ -1,0 +1,72 @@
+{
+  "id": "ielts-grammar-lab-01",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "雅思 · 图表描述与比较",
+  "subtitle": "情境选择 · 例句与解析",
+  "items": [
+    {
+      "id": "ielts-lab-g0",
+      "type": "grammar_lesson",
+      "prompt": "趋势对比",
+      "rule_title": "趋势对比",
+      "explanation": "连接两个完整且对比的分句，用 whereas。",
+      "examples": [
+        {
+          "en": "The first figure doubled, whereas the second remained stable.",
+          "cn": "第一项数字翻了一番，而第二项保持不变。"
+        }
+      ],
+      "question": "Sales rose in May, ____ costs fell.",
+      "options": [
+        {
+          "id": "A",
+          "text": "whereas"
+        },
+        {
+          "id": "B",
+          "text": "despite"
+        },
+        {
+          "id": "C",
+          "text": "during"
+        }
+      ],
+      "correct_option": "A",
+      "analysis": "连接两个完整且对比的分句，用 whereas。"
+    },
+    {
+      "id": "ielts-lab-g1",
+      "type": "grammar_lesson",
+      "prompt": "数量变化",
+      "rule_title": "数量变化",
+      "explanation": "by 引出变化幅度，to 引出变化后的数值。",
+      "examples": [
+        {
+          "en": "Revenue fell by five percent to 95 million dollars.",
+          "cn": "收入下降了百分之五，降至九千五百万美元。"
+        }
+      ],
+      "question": "The number of visitors increased ____ 20 percent.",
+      "options": [
+        {
+          "id": "A",
+          "text": "at"
+        },
+        {
+          "id": "B",
+          "text": "by"
+        },
+        {
+          "id": "C",
+          "text": "for"
+        }
+      ],
+      "correct_option": "B",
+      "analysis": "by 引出变化幅度，to 引出变化后的数值。"
+    }
+  ]
+}

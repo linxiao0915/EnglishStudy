@@ -1,0 +1,47 @@
+{
+  "id": "toefl-listen-02",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 9,
+  "title": "TOEFL Lecture：Exoplanet Atmosphere Spectroscopy",
+  "subtitle": "托福天文学核心讲座 · 系外行星大气光谱分析法",
+  "items": [
+    {
+      "id": "tl2-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听天文学探测原理，锻炼跨学科背景听力耐力：",
+      "tts_text": "When a distant exoplanet passes directly in front of its host star, a tiny fraction of starlight filters through the planet's atmosphere. By analyzing which wavelengths are absorbed, astronomers can deduce the chemical composition of worlds light-years away.",
+      "sentences": [
+        {
+          "id": "tl2-p1-s1",
+          "text": "When a distant exoplanet passes directly in front of its host star, a tiny fraction of starlight filters through the planet's atmosphere.",
+          "translation": "当遥远的系外行星从其母恒星正前方经过时，极小一部分星光会穿过行星大气层。"
+        },
+        {
+          "id": "tl2-p1-s2",
+          "text": "By analyzing which wavelengths are absorbed, astronomers can deduce the chemical composition of worlds light-years away.",
+          "translation": "通过分析哪些波长被吸收，天文学家就能推导出数光年外星球的化学成分。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "deduce",
+          "phonetic": "/dɪˈdjuːs/",
+          "meaning": "v. 推论；演绎",
+          "source_sentence": "Astronomers can deduce the chemical composition."
+        }
+      ]
+    },
+    {
+      "id": "tl2-d1",
+      "type": "dictation",
+      "prompt": "逐词听写：",
+      "tts_text": "Astronomers can deduce the chemical composition of distant worlds.",
+      "answer_text": "Astronomers can deduce the chemical composition of distant worlds.",
+      "translation": "天文学家可以推导出遥远星球的化学成分。",
+      "vocab": []
+    }
+  ]
+}

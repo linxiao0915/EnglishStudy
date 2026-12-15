@@ -1,0 +1,95 @@
+{
+  "id": "cet4-read-03",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "reading",
+  "book": "四级仔细阅读真题演练",
+  "unit_order": 3,
+  "title": "CET-4 仔细阅读 Unit 3：Campus 'Quiet Hours' & Deep Focus",
+  "subtitle": "大学无手机自习室实验 · 因果定位与态度推断（限时 7 分钟）",
+  "items": [
+    {
+      "id": "c4r3-1",
+      "type": "reading_comprehension",
+      "prompt": "请在 7 分钟内读完短文并完成 2 道四级仔细阅读题（交卷后点击证据定位核对）：",
+      "time_limit_sec": 420,
+      "tts_text": "Even a silent smartphone lying face-down on a desk can drain cognitive capacity, according to a semester-long study at three universities. Students who stored their phones in hallway lockers before entering reading rooms completed problem sets 22% faster than peers who kept phones within reach. Initially, nearly half of the participants reported mild restlessness during the first week without instant notifications. By the third week, however, 78% voluntarily booked the locker-equipped quiet zones for exam preparation.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Even a silent smartphone lying face-down on a desk can drain cognitive capacity, according to a semester-long study at three universities.",
+          "translation": "三所大学开展的一项为期一学期的研究表明，即便把静音手机扣放在桌面上，也会消耗认知注意力。"
+        },
+        {
+          "id": "s2",
+          "text": "Students who stored their phones in hallway lockers before entering reading rooms completed problem sets 22% faster than peers who kept phones within reach.",
+          "translation": "进入阅览室前把手机锁在走廊储物柜里的学生，完成习题集的速度比手机放在手边的同龄人快 22%。"
+        },
+        {
+          "id": "s3",
+          "text": "Initially, nearly half of the participants reported mild restlessness during the first week without instant notifications.",
+          "translation": "起初，近一半参与者在没有即时通知的第一周里报告了轻微的焦躁不安。"
+        },
+        {
+          "id": "s4",
+          "text": "By the third week, however, 78% voluntarily booked the locker-equipped quiet zones for exam preparation.",
+          "translation": "然而到了第三周，78% 的学生主动预约了配有储物柜的无手机静音区来备考。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "实验发现",
+          "stem": "What did the university study find about keeping a silent phone on the desk?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It helps students check dictionaries faster."
+            },
+            {
+              "id": "B",
+              "text": "It still consumes part of students' mental focus."
+            },
+            {
+              "id": "C",
+              "text": "It has no effect once notifications are muted."
+            },
+            {
+              "id": "D",
+              "text": "It improves group discussion efficiency."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s1",
+          "analysis": "第 1 句 `drain cognitive capacity` 对应选项 B `consumes part of students' mental focus`（同义替换）。"
+        },
+        {
+          "id": "q2",
+          "category": "态度转变",
+          "stem": "How did most participants react to the phone-free zones by the third week?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They dropped out of the experiment."
+            },
+            {
+              "id": "B",
+              "text": "They complained to library staff."
+            },
+            {
+              "id": "C",
+              "text": "They actively chose those zones for studying."
+            },
+            {
+              "id": "D",
+              "text": "They asked for louder alarm reminders."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句 `78% voluntarily booked the locker-equipped quiet zones` 对应 `actively chose those zones`。"
+        }
+      ]
+    }
+  ]
+}

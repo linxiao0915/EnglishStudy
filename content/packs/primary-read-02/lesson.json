@@ -1,0 +1,87 @@
+{
+  "id": "primary-read-02",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "reading",
+  "book": "小学分级绘本阅读理解",
+  "unit_order": 2,
+  "title": "小学绘本阅读 Unit 2：A Rainy Day at the Science Museum",
+  "subtitle": "场馆探索故事 · 时间顺序与人物行为理解",
+  "items": [
+    {
+      "id": "pr2-1",
+      "type": "reading_comprehension",
+      "prompt": "阅读博物馆探索短文并找出正确答案：",
+      "time_limit_sec": 180,
+      "tts_text": "Last Sunday it rained heavily, so Tom cancelled his football match. His father drove him to the city science museum instead. On the second floor, a friendly robot answered Tom's questions about space. Tom wrote in his diary that rainy days can bring wonderful surprises.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Last Sunday it rained heavily, so Tom cancelled his football match.",
+          "translation": "上周日下起了大雨，所以汤姆取消了足球比赛。"
+        },
+        {
+          "id": "s2",
+          "text": "His father drove him to the city science museum instead.",
+          "translation": "他爸爸改为开车带他去了市科学博物馆。"
+        },
+        {
+          "id": "s3",
+          "text": "On the second floor, a friendly robot answered Tom's questions about space.",
+          "translation": "在二楼，一个友好的机器人回答了汤姆关于太空的问题。"
+        },
+        {
+          "id": "s4",
+          "text": "Tom wrote in his diary that rainy days can bring wonderful surprises.",
+          "translation": "汤姆在日记里写道：雨天也能带来奇妙的惊喜。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "原因细节",
+          "stem": "Why did Tom cancel his football match?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Because he was tired"
+            },
+            {
+              "id": "B",
+              "text": "Because it rained heavily"
+            },
+            {
+              "id": "C",
+              "text": "Because he lost his ball"
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s1",
+          "analysis": "第 1 句明确指出 `it rained heavily, so Tom cancelled his football match`。"
+        },
+        {
+          "id": "q2",
+          "category": "细节定位",
+          "stem": "Where did Tom talk with the friendly robot?",
+          "options": [
+            {
+              "id": "A",
+              "text": "On the first floor"
+            },
+            {
+              "id": "B",
+              "text": "In the school playground"
+            },
+            {
+              "id": "C",
+              "text": "On the second floor"
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句指出 `On the second floor, a friendly robot answered Tom's questions`。"
+        }
+      ]
+    }
+  ]
+}

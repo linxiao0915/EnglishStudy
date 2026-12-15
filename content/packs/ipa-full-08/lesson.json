@@ -1,0 +1,168 @@
+{
+  "id": "ipa-full-08",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 10,
+  "title": "48 国际音标 Unit 8：舌侧音与半元音（4 个）",
+  "subtitle": "/l/ /r/ /j/ /w/ · 清晰 L 与模糊 L 辨析",
+  "items": [
+    {
+      "id": "ipa-full-08-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /l/（舌侧音 /l/）：先听示范发音，再录音跟读对比",
+      "symbol": "/l/",
+      "rule_title": "舌侧音 /l/",
+      "mouth_tip": "元音前发清晰 /l/（light）；词尾发模糊 /l/，舌尖务必顶上齿龈（school）。",
+      "segments": [
+        "l",
+        "ight"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "light",
+          "phonetic": "/laɪt/",
+          "meaning": "光"
+        },
+        {
+          "word": "level",
+          "phonetic": "/ˈlevl/",
+          "meaning": "水平"
+        },
+        {
+          "word": "school",
+          "phonetic": "/skuːl/",
+          "meaning": "学校"
+        }
+      ],
+      "tts_text": "light, level, school. Level up your English at school.",
+      "vocab": [
+        {
+          "word": "light",
+          "phonetic": "/laɪt/",
+          "meaning": "光",
+          "source_sentence": "light, level, school. Level up your English at school."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-08-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /r/（卷舌音 /r/）：先听示范发音，再录音跟读对比",
+      "symbol": "/r/",
+      "rule_title": "卷舌音 /r/",
+      "mouth_tip": "舌尖向上齿龈后部微微卷起，但不接触上腭，双唇略圆。",
+      "segments": [
+        "r",
+        "ead"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "read",
+          "phonetic": "/riːd/",
+          "meaning": "阅读"
+        },
+        {
+          "word": "right",
+          "phonetic": "/raɪt/",
+          "meaning": "正确的"
+        },
+        {
+          "word": "grammar",
+          "phonetic": "/ˈɡræmə/",
+          "meaning": "语法"
+        }
+      ],
+      "tts_text": "read, right, grammar. Read right through the grammar.",
+      "vocab": [
+        {
+          "word": "read",
+          "phonetic": "/riːd/",
+          "meaning": "阅读",
+          "source_sentence": "read, right, grammar. Read right through the grammar."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-08-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /j/（半元音 /j/）：先听示范发音，再录音跟读对比",
+      "symbol": "/j/",
+      "rule_title": "半元音 /j/",
+      "mouth_tip": "舌前部向硬腭抬起，快速滑向后面元音。",
+      "segments": [
+        "y",
+        "es"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "yes",
+          "phonetic": "/jes/",
+          "meaning": "是的"
+        },
+        {
+          "word": "year",
+          "phonetic": "/jɪə/",
+          "meaning": "年"
+        },
+        {
+          "word": "use",
+          "phonetic": "/juːz/",
+          "meaning": "使用"
+        }
+      ],
+      "tts_text": "yes, year, use. Use English every day this year.",
+      "vocab": [
+        {
+          "word": "yes",
+          "phonetic": "/jes/",
+          "meaning": "是的",
+          "source_sentence": "yes, year, use. Use English every day this year."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-08-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /w/（半元音 /w/）：先听示范发音，再录音跟读对比",
+      "symbol": "/w/",
+      "rule_title": "半元音 /w/",
+      "mouth_tip": "双唇收圆前突如吹哨，快速滑向后元音，注意与 /v/ 区分。",
+      "segments": [
+        "w",
+        "ord"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "word",
+          "phonetic": "/wɜːd/",
+          "meaning": "单词"
+        },
+        {
+          "word": "week",
+          "phonetic": "/wiːk/",
+          "meaning": "周"
+        },
+        {
+          "word": "well",
+          "phonetic": "/wel/",
+          "meaning": "好地"
+        }
+      ],
+      "tts_text": "word, week, well. Learn every word well this week.",
+      "vocab": [
+        {
+          "word": "word",
+          "phonetic": "/wɜːd/",
+          "meaning": "单词",
+          "source_sentence": "word, week, well. Learn every word well this week."
+        }
+      ]
+    }
+  ]
+}

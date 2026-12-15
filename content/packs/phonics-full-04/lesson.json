@@ -1,0 +1,131 @@
+{
+  "id": "phonics-full-04",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "phonetics",
+  "book": "自然拼读 16 大类全集",
+  "unit_order": 4,
+  "title": "自然拼读 Unit 4：长元音字母组合（ai/ay · ee/ea · oa · oo）",
+  "subtitle": "两元音同行，前一个发字母名",
+  "items": [
+    {
+      "id": "phonics-full-04-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 ai / ay → /eɪ/（长元音组合 ai / ay）：先听示范发音，再录音跟读对比",
+      "symbol": "ai / ay → /eɪ/",
+      "rule_title": "长元音组合 ai / ay",
+      "mouth_tip": "ai 常在词中，ay 常在词尾，都发 /eɪ/。",
+      "segments": [
+        "r",
+        "ai",
+        "n"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "rain",
+          "phonetic": "/reɪn/",
+          "meaning": "雨"
+        },
+        {
+          "word": "train",
+          "phonetic": "/treɪn/",
+          "meaning": "火车"
+        },
+        {
+          "word": "play",
+          "phonetic": "/pleɪ/",
+          "meaning": "玩"
+        }
+      ],
+      "tts_text": "rain, train, play. We play after the rain.",
+      "vocab": [
+        {
+          "word": "rain",
+          "phonetic": "/reɪn/",
+          "meaning": "雨",
+          "source_sentence": "rain, train, play. We play after the rain."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-04-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 ee / ea → /iː/（长元音组合 ee / ea）：先听示范发音，再录音跟读对比",
+      "symbol": "ee / ea → /iː/",
+      "rule_title": "长元音组合 ee / ea",
+      "mouth_tip": "嘴角微笑拉长发 /iː/。",
+      "segments": [
+        "tr",
+        "ee"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "tree",
+          "phonetic": "/triː/",
+          "meaning": "树"
+        },
+        {
+          "word": "read",
+          "phonetic": "/riːd/",
+          "meaning": "阅读"
+        },
+        {
+          "word": "green",
+          "phonetic": "/ɡriːn/",
+          "meaning": "绿色的"
+        }
+      ],
+      "tts_text": "tree, read, green. Read under the green tree.",
+      "vocab": [
+        {
+          "word": "tree",
+          "phonetic": "/triː/",
+          "meaning": "树",
+          "source_sentence": "tree, read, green. Read under the green tree."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-04-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 oa / oo → /əʊ/ · /uː/（长元音组合 oa 与 oo）：先听示范发音，再录音跟读对比",
+      "symbol": "oa / oo → /əʊ/ · /uː/",
+      "rule_title": "长元音组合 oa 与 oo",
+      "mouth_tip": "oa 发 /əʊ/（boat），oo 常发长 /uː/（moon）或短 /ʊ/（book）。",
+      "segments": [
+        "b",
+        "oa",
+        "t"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "boat",
+          "phonetic": "/bəʊt/",
+          "meaning": "小船"
+        },
+        {
+          "word": "moon",
+          "phonetic": "/muːn/",
+          "meaning": "月亮"
+        },
+        {
+          "word": "zoo",
+          "phonetic": "/zuː/",
+          "meaning": "动物园"
+        }
+      ],
+      "tts_text": "boat, moon, zoo. A little boat under the moon.",
+      "vocab": [
+        {
+          "word": "boat",
+          "phonetic": "/bəʊt/",
+          "meaning": "小船",
+          "source_sentence": "boat, moon, zoo. A little boat under the moon."
+        }
+      ]
+    }
+  ]
+}

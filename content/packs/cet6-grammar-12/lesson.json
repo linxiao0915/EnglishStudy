@@ -1,0 +1,83 @@
+{
+  "id": "cet6-grammar-12",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 12,
+  "title": "六级语法 Unit 12：复杂状语从句与平行省略结构",
+  "subtitle": "while / whereas 对比 · 状语从句主语省略 · 平行结构一致性",
+  "items": [
+    {
+      "id": "c6g12-1",
+      "type": "grammar_lesson",
+      "prompt": "识别时间、条件、让步状语从句中省略“主语 + be 动词”的紧凑写法",
+      "rule_title": "连词（when / while / if / once / unless / though）+ 分词/形容词",
+      "explanation": "当状语从句主语与主句主语一致（或为 it），且从句含 be 动词时，可省略主语与 be，直接保留分词、形容词或介词短语，使学术行文更精炼。",
+      "examples": [
+        {
+          "en": "Once exposed to ultraviolet light, the polymer loses elasticity.",
+          "cn": "一旦暴露于紫外线下，这种聚合物就会失去弹性。",
+          "note": "省略了 it is"
+        },
+        {
+          "en": "Though modest in scale, the pilot program yielded decisive insights.",
+          "cn": "尽管规模不大，该试点项目却产出了决定性洞见。",
+          "note": "省略了 it was"
+        }
+      ],
+      "question": "选出正确省略结构：Unless ___ with fresh coolant, the turbine overheats within minutes.",
+      "options": [
+        {
+          "id": "supplying",
+          "text": "supplying"
+        },
+        {
+          "id": "supplied",
+          "text": "supplied"
+        },
+        {
+          "id": "to supply",
+          "text": "to supply"
+        }
+      ],
+      "correct_option": "supplied",
+      "analysis": "从句逻辑主语 the turbine 与 supply 为被动关系（Unless it is supplied），省略 it is 后保留过去分词 supplied。",
+      "formula": "When / Once / Unless / Though + (S + be省略) + doing / done / adj.",
+      "pitfall": "使用该省略前必须确认主从句主语一致，否则会产生悬垂修饰语病句。"
+    },
+    {
+      "id": "c6g12-2",
+      "type": "grammar_lesson",
+      "prompt": "利用平行结构（not only...but also / rather than / both...and）拆解长难句",
+      "rule_title": "并列连词前后词性与句法结构对称原则",
+      "explanation": "在长难句中遇到 and, or, than, rather than 时，先向后看紧跟的词性或短语类型，再向前定位对称起点，可迅速理清复杂并列成分。",
+      "examples": [
+        {
+          "en": "The policy aims not to restrict innovation, but to clarify accountability.",
+          "cn": "该政策旨在明确问责，而非限制创新。",
+          "note": "not to do ... but to do 严格平行"
+        }
+      ],
+      "question": "选出满足平行结构要求的选项：Effective mentorship involves listening attentively, offering concrete feedback, and ___.",
+      "options": [
+        {
+          "id": "to encourage autonomy",
+          "text": "to encourage autonomy"
+        },
+        {
+          "id": "encouraging autonomy",
+          "text": "encouraging autonomy"
+        },
+        {
+          "id": "autonomy is encouraged",
+          "text": "autonomy is encouraged"
+        }
+      ],
+      "correct_option": "encouraging autonomy",
+      "analysis": "involves 后接三个并列动名词短语：listening..., offering..., and encouraging...，词性必须一致。",
+      "formula": "A, B, and C 须保持同一语法层级（同为动名词/不定式/名词短语/从句）",
+      "pitfall": "写作中常出现动名词与不定式混排，破坏平行节奏并被扣语法分。"
+    }
+  ]
+}

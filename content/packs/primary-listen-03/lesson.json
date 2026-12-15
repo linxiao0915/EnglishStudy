@@ -1,0 +1,52 @@
+{
+  "id": "primary-listen-03",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "listening",
+  "book": "小学情景三阶精听 6 讲",
+  "unit_order": 3,
+  "title": "小学情景听力 Unit 3：Healthy Meals & Fruit（一日三餐）",
+  "subtitle": "早餐与水果词汇精听 · 礼貌表达喜好",
+  "items": [
+    {
+      "id": "pl3-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听猜测小主人公早餐吃了什么，再点词核对：",
+      "tts_text": "Breakfast is the most important meal of the day. I usually drink warm milk and eat two eggs every morning. Fresh apples and bananas keep us strong and healthy.",
+      "sentences": [
+        {
+          "id": "pl3-p1-s1",
+          "text": "Breakfast is the most important meal of the day.",
+          "translation": "早餐是一天中最重要的一餐。"
+        },
+        {
+          "id": "pl3-p1-s2",
+          "text": "I usually drink warm milk and eat two eggs every morning.",
+          "translation": "我每天早上通常喝温牛奶、吃两个鸡蛋。"
+        },
+        {
+          "id": "pl3-p1-s3",
+          "text": "Fresh apples and bananas keep us strong and healthy.",
+          "translation": "新鲜的苹果和香蕉让我们强壮又健康。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "healthy",
+          "phonetic": "/ˈhelθi/",
+          "meaning": "adj. 健康的",
+          "source_sentence": "Fresh apples keep us healthy."
+        }
+      ]
+    },
+    {
+      "id": "pl3-d1",
+      "type": "dictation",
+      "prompt": "听音逐词听写：",
+      "tts_text": "I drink warm milk every morning.",
+      "answer_text": "I drink warm milk every morning.",
+      "translation": "我每天早上喝温牛奶。",
+      "vocab": []
+    }
+  ]
+}

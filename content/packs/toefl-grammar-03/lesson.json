@@ -1,0 +1,74 @@
+{
+  "id": "toefl-grammar-03",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术阅读长难句精讲",
+  "unit_order": 3,
+  "title": "托福语法 Unit 3：独立主格结构与自然科学描写长句",
+  "subtitle": "逻辑主语 + 分词/形容词/介词短语（前后主语不同时的伴随结构）",
+  "items": [
+    {
+      "id": "tg3-1",
+      "type": "grammar_lesson",
+      "prompt": "看懂没有连词却多出一组『名词 + 分词』的独立主格",
+      "rule_title": "名词 A + V-ing/V-ed, 主句主语 B + 谓语",
+      "explanation": "当状语部分的逻辑主语与主句主语不同时，保留该逻辑主语并把动词变为分词，即为独立主格结构。",
+      "examples": [
+        {
+          "en": "The glacier having retreated, pioneer mosses colonized the bare rock.",
+          "cn": "冰川消退之后，先锋苔藓在裸岩上定居下来。",
+          "note": "The glacier having retreated 为独立主格表时间/原因"
+        }
+      ],
+      "question": "选出正确形式补全独立主格：All surface water ___ up, the amphibians burrowed deep into the mud.",
+      "options": [
+        {
+          "id": "dried",
+          "text": "dried"
+        },
+        {
+          "id": "having dried",
+          "text": "having dried"
+        },
+        {
+          "id": "was dried",
+          "text": "was dried"
+        }
+      ],
+      "correct_option": "having dried",
+      "analysis": "逗号连接两套主语且无连词，不能用完整谓语 was dried；water 与 dry up 为主动先后完成关系，用 having dried。"
+    },
+    {
+      "id": "tg3-2",
+      "type": "grammar_lesson",
+      "prompt": "识别独立主格中的 being 省略现象",
+      "rule_title": "名词 + 形容词短语 / 介词短语（省略了 being）",
+      "explanation": "托福生物/地理文章常在主句后跟 `each + 形容词/介词短语` 对前文复数事物作补充细分说明。",
+      "examples": [
+        {
+          "en": "The reef hosts fifty fish species, many of them endemic to this lagoon.",
+          "cn": "该礁区栖息着 50 种鱼类，其中许多是该泻湖特有的。",
+          "note": "many of them (being) endemic..."
+        }
+      ],
+      "question": "选出正确形式：The crater contains three mineral layers, the oldest ___ back four billion years.",
+      "options": [
+        {
+          "id": "dates",
+          "text": "dates"
+        },
+        {
+          "id": "dating",
+          "text": "dating"
+        },
+        {
+          "id": "dated by",
+          "text": "dated by"
+        }
+      ],
+      "correct_option": "dating",
+      "analysis": "无连词连接逗号后的分句，不能用谓语动词 dates；date back（追溯到）为不及物主动用法，用现在分词 dating 构成独立主格。"
+    }
+  ]
+}

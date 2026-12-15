@@ -1,0 +1,82 @@
+{
+  "id": "ielts-listen-04",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 4,
+  "title": "IELTS 学术精听 Unit 4：Museum Conservation & Multispectral Imaging",
+  "subtitle": "雅思 Section 4 学术独白 · 无损文物检测与信号词捕捉",
+  "items": [
+    {
+      "id": "il4-p1",
+      "type": "passage_tap_word",
+      "prompt": "按雅思 Section 4 节奏盲听学术独白，重点捕捉转折与因果信号词：",
+      "tts_text": "Art conservators face a delicate dilemma whenever they examine centuries-old manuscripts. Traditional chemical testing can identify historic pigments accurately, yet it requires scraping tiny paint samples off the surface. Multispectral imaging overcomes this drawback by illuminating artworks under narrow bands of ultraviolet and infrared light. Because each mineral reflects light at a distinct wavelength, researchers can reveal faded underdrawings without touching the canvas.",
+      "sentences": [
+        {
+          "id": "il4-p1-s1",
+          "text": "Art conservators face a delicate dilemma whenever they examine centuries-old manuscripts.",
+          "translation": "每当文物修复师检验数百年历史的古籍手稿时，都会面临棘手的两难困境。"
+        },
+        {
+          "id": "il4-p1-s2",
+          "text": "Traditional chemical testing can identify historic pigments accurately, yet it requires scraping tiny paint samples off the surface.",
+          "translation": "传统化学检测虽能准确识别历史颜料，却需要从表面刮取微小的颜料样本。"
+        },
+        {
+          "id": "il4-p1-s3",
+          "text": "Multispectral imaging overcomes this drawback by illuminating artworks under narrow bands of ultraviolet and infrared light.",
+          "translation": "多光谱成像通过在窄波段紫外光与红外光下照射艺术品克服了这一缺点。"
+        },
+        {
+          "id": "il4-p1-s4",
+          "text": "Because each mineral reflects light at a distinct wavelength, researchers can reveal faded underdrawings without touching the canvas.",
+          "translation": "由于每种矿物都以独特波长反射光线，研究人员无需触碰画布即可显现褪色的底稿草图。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "dilemma",
+          "phonetic": "/dɪˈlemə/",
+          "meaning": "n. 进退两难的困境",
+          "source_sentence": "Art conservators face a delicate dilemma."
+        },
+        {
+          "word": "pigment",
+          "phonetic": "/ˈpɪɡmənt/",
+          "meaning": "n. 颜料；色素",
+          "source_sentence": "Traditional chemical testing can identify historic pigments."
+        },
+        {
+          "word": "illuminate",
+          "phonetic": "/ɪˈluːmɪneɪt/",
+          "meaning": "v. 照明；照射",
+          "source_sentence": "Multispectral imaging illuminates artworks under narrow bands of light."
+        }
+      ]
+    },
+    {
+      "id": "il4-d1",
+      "type": "dictation",
+      "prompt": "雅思 Section 4 核心句听写：",
+      "tts_text": "Researchers can reveal faded underdrawings without touching the canvas.",
+      "answer_text": "Researchers can reveal faded underdrawings without touching the canvas.",
+      "translation": "研究人员无需触碰画布即可显现褪色的底稿草图。",
+      "vocab": [
+        {
+          "word": "reveal",
+          "phonetic": "/rɪˈviːl/",
+          "meaning": "v. 揭示；显现",
+          "source_sentence": "Researchers can reveal faded underdrawings without touching the canvas."
+        },
+        {
+          "word": "canvas",
+          "phonetic": "/ˈkænvəs/",
+          "meaning": "n. 画布",
+          "source_sentence": "Researchers can reveal faded underdrawings without touching the canvas."
+        }
+      ]
+    }
+  ]
+}

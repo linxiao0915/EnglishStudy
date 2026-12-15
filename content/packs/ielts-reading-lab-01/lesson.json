@@ -1,0 +1,119 @@
+{
+  "id": "ielts-reading-lab-01",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "reading",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "雅思 · A Map of Missing Trees",
+  "subtitle": "原创分级短文 · 证据定位与推理",
+  "items": [
+    {
+      "id": "ielts-lab-r1",
+      "type": "reading_comprehension",
+      "prompt": "读完短文，找到能支持你选择的那句话。",
+      "time_limit_sec": 240,
+      "tts_text": "To reconstruct the history of an orchard, researchers compared a century of family photographs with a recent aerial survey. A preliminary map suggested that fruit trees had once been concentrated almost entirely around the farmhouse. However, household accounts recorded purchases of irrigation pipes for plots well beyond the buildings. The apparent discrepancy prompted the team to examine where the photographers had stood. Most pictures had been taken from the porch during celebrations, leaving the distant plots outside the frame. The revised map distinguishes land known to have been bare from land for which no visual evidence survives.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "To reconstruct the history of an orchard, researchers compared a century of family photographs with a recent aerial survey.",
+          "translation": "为还原一片果园的历史，研究人员把一个世纪的家庭照片与近期航拍数据进行比较。"
+        },
+        {
+          "id": "s2",
+          "text": "A preliminary map suggested that fruit trees had once been concentrated almost entirely around the farmhouse.",
+          "translation": "初步地图显示，果树过去几乎都集中在农舍周围。"
+        },
+        {
+          "id": "s3",
+          "text": "However, household accounts recorded purchases of irrigation pipes for plots well beyond the buildings.",
+          "translation": "然而，家庭账簿记载了为远离建筑的地块购买灌溉管道的支出。"
+        },
+        {
+          "id": "s4",
+          "text": "The apparent discrepancy prompted the team to examine where the photographers had stood.",
+          "translation": "这种表面上的矛盾促使团队研究拍摄者所处的位置。"
+        },
+        {
+          "id": "s5",
+          "text": "Most pictures had been taken from the porch during celebrations, leaving the distant plots outside the frame.",
+          "translation": "多数照片是在庆祝活动中从门廊拍摄的，远处地块没有入镜。"
+        },
+        {
+          "id": "s6",
+          "text": "The revised map distinguishes land known to have been bare from land for which no visual evidence survives.",
+          "translation": "修订后的地图将确定没有树木的地块与缺少影像证据的地块区分开来。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "定位",
+          "stem": "What led the team to question the original map?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A new species of tree."
+            },
+            {
+              "id": "B",
+              "text": "The sale of the farmhouse."
+            },
+            {
+              "id": "C",
+              "text": "Records of irrigation purchases."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s3",
+          "analysis": "账簿中的灌溉管道用途提示远处地块可能也有种植。"
+        },
+        {
+          "id": "q2",
+          "category": "判断",
+          "stem": "The old photographs covered all parts of the orchard equally.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            },
+            {
+              "id": "C",
+              "text": "Not Given"
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "远处地块不在画面中，与均匀覆盖相矛盾。"
+        },
+        {
+          "id": "q3",
+          "category": "判断",
+          "stem": "The household bought the pipes from a local supplier.",
+          "options": [
+            {
+              "id": "A",
+              "text": "True"
+            },
+            {
+              "id": "B",
+              "text": "False"
+            },
+            {
+              "id": "C",
+              "text": "Not Given"
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s3",
+          "analysis": "账簿提到管道的用途，没有说明供应商的位置。"
+        }
+      ]
+    }
+  ]
+}

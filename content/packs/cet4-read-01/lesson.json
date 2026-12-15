@@ -1,0 +1,126 @@
+{
+  "id": "cet4-read-01",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 1,
+  "title": "CET-4 仔细阅读 Unit 1：Attention Fragmentation in the Smartphone Era",
+  "subtitle": "四级真题级议论文 · 限时 8 分钟 · 同义替换与出题证据句定位",
+  "items": [
+    {
+      "id": "c4r1-1",
+      "type": "reading_comprehension",
+      "prompt": "建议开启右上角倒计时（8 分钟），先通读定位再作答；提交后原文将自动高亮每题的出题证据句：",
+      "time_limit_sec": 480,
+      "tts_text": "Most college students believe they can check instant messages during a lecture without missing crucial concepts. Yet cognitive psychologists warn that the human brain does not truly multitask; instead, it switches rapidly between competing targets. Each switch carries a hidden mental tax, requiring up to twenty seconds to regain full analytical depth. In a controlled campus experiment, participants who left their phones in another room scored significantly higher on reasoning tests—even compared with peers whose phones were silent on the desk. Researchers conclude that the mere visible presence of a smartphone drains working memory reserved for problem solving.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Most college students believe they can check instant messages during a lecture without missing crucial concepts.",
+          "translation": "大多数大学生认为自己可以在听课期间查看即时消息而不漏掉关键概念。"
+        },
+        {
+          "id": "s2",
+          "text": "Yet cognitive psychologists warn that the human brain does not truly multitask; instead, it switches rapidly between competing targets.",
+          "translation": "然而认知心理学家警告说，人类大脑并非真正的多任务并行，而是在竞争目标之间快速切换。"
+        },
+        {
+          "id": "s3",
+          "text": "Each switch carries a hidden mental tax, requiring up to twenty seconds to regain full analytical depth.",
+          "translation": "每次切换都会带来隐性的脑力损耗，往往需要长达二十秒才能重新进入深度分析状态。"
+        },
+        {
+          "id": "s4",
+          "text": "In a controlled campus experiment, participants who left their phones in another room scored significantly higher on reasoning tests—even compared with peers whose phones were silent on the desk.",
+          "translation": "在一项受控校园实验中，把手机放在另一个房间的受试者在推理测试中得分显著更高——甚至高于手机静音放在桌上的同伴。"
+        },
+        {
+          "id": "s5",
+          "text": "Researchers conclude that the mere visible presence of a smartphone drains working memory reserved for problem solving.",
+          "translation": "研究人员得出结论：仅仅是智能手机出现在视线范围内，就会消耗本应用于解决问题的工作记忆。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "细节同义替换",
+          "stem": "According to cognitive psychologists, what actually happens when students try to multitask?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Their brains process two streams of audio simultaneously."
+            },
+            {
+              "id": "B",
+              "text": "Their brains shift back and forth quickly between tasks."
+            },
+            {
+              "id": "C",
+              "text": "Their long-term memory capacity expands under pressure."
+            },
+            {
+              "id": "D",
+              "text": "They immediately filter out irrelevant notifications."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "原文第 2 句 `switches rapidly between competing targets` 同义替换为选项 B 中的 `shift back and forth quickly between tasks`。"
+        },
+        {
+          "id": "q2",
+          "category": "实验结论题",
+          "stem": "What did the campus experiment reveal about a silent phone placed on the desk?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It had exactly the same benefit as leaving the phone in another room."
+            },
+            {
+              "id": "B",
+              "text": "It improved participants' speed on simple arithmetic tasks."
+            },
+            {
+              "id": "C",
+              "text": "It still reduced reasoning performance compared with removing it from sight."
+            },
+            {
+              "id": "D",
+              "text": "It bothered teachers far more than the students themselves."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4–5 句对比表明：即使手机静音放桌上，推理表现仍不如把手机放到另一间看不见的屋子。"
+        },
+        {
+          "id": "q3",
+          "category": "主旨归纳题",
+          "stem": "What is the main takeaway of the passage?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Physical separation from smartphones protects deep cognitive focus."
+            },
+            {
+              "id": "B",
+              "text": "Universities should ban all laptops from lecture halls."
+            },
+            {
+              "id": "C",
+              "text": "Instant messaging apps help students collaborate during lectures."
+            },
+            {
+              "id": "D",
+              "text": "Twenty seconds of rest is enough to cure mental fatigue."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s5",
+          "analysis": "全文围绕注意力切换损耗与实验结论（第 5 句）展开：将手机移出视线能保护深度认知与工作记忆。"
+        }
+      ]
+    }
+  ]
+}

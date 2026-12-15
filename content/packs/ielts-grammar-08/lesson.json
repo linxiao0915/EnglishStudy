@@ -1,0 +1,105 @@
+{
+  "id": "ielts-grammar-08",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思高分语法与学术句型精讲",
+  "unit_order": 8,
+  "title": "雅思语法 Unit 8：大作文让步反驳与因果长难句",
+  "subtitle": "Task 2 辩证论证 · While/Albeit 让步 · 抽象名词主语",
+  "items": [
+    {
+      "id": "ig8-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握“先让步肯定对方合理性，再主句反驳立论”的辩证复合句",
+      "rule_title": "While / Granted that + 让步分句, 主句核心反驳",
+      "explanation": "雅思 Task 2 论证忌绝对化，使用 While/Although 引导让步从句承认反方部分合理性，再用主句提出更深层权衡，是 7.5+ 范文标配结构。",
+      "examples": [
+        {
+          "en": "While automation displaces routine jobs, it simultaneously creates demand for technical oversight.",
+          "cn": "尽管自动化取代了常规岗位，它同时也创造了技术监管需求。",
+          "note": "While 置于句首引导让步"
+        },
+        {
+          "en": "The subsidy lowered ticket prices, albeit at a considerable fiscal cost.",
+          "cn": "补贴降低了票价，尽管付出了可观的财政代价。",
+          "note": "albeit + 介词/形容词短语（不接完整句子）"
+        }
+      ],
+      "question": "选出语法正确的让步表达：Remote work boosts daily flexibility, ___ with potential risks to team cohesion.",
+      "options": [
+        {
+          "id": "although",
+          "text": "although"
+        },
+        {
+          "id": "albeit",
+          "text": "albeit"
+        },
+        {
+          "id": "despite",
+          "text": "despite"
+        }
+      ],
+      "correct_option": "albeit",
+      "analysis": "albeit（尽管）专门用于引出介词短语、形容词或副词短语（albeit with...），简洁优雅；despite 后不接 with。",
+      "formula": "While [完整让步从句], [主句反驳] / 主句, albeit + 形容词或介词短语",
+      "pitfall": "切勿在 While/Although 后再加 but！英文连词二选一。",
+      "chunks": [
+        {
+          "text": "While automation displaces routine jobs,",
+          "role": "clause",
+          "label": "While 让步状语从句"
+        },
+        {
+          "text": "it",
+          "role": "subject",
+          "label": "主句主语"
+        },
+        {
+          "text": "simultaneously creates",
+          "role": "verb",
+          "label": "主句谓语"
+        },
+        {
+          "text": "demand for technical oversight.",
+          "role": "clause",
+          "label": "核心反驳宾语"
+        }
+      ]
+    },
+    {
+      "id": "ig8-2",
+      "type": "grammar_lesson",
+      "prompt": "使用无灵主语（抽象名词 + 因果动词）提升学术客观感",
+      "rule_title": "Prolonged exposure / Chronic underfunding + triggers / undermines / fosters",
+      "explanation": "减少过多 We should / People think，改用抽象名词短语作主语搭配精准因果动词（trigger, exacerbate, mitigate, foster），立刻呈现学术语域。",
+      "examples": [
+        {
+          "en": "Chronic underfunding of public transit exacerbates suburban car dependency.",
+          "cn": "公共交通长期资金不足加剧了郊区对私家车的依赖。",
+          "note": "抽象名词主语 + exacerbate"
+        }
+      ],
+      "question": "选出最具学术客观感的动词搭配：Excessive screen exposure before bedtime often ___ sleep quality among adolescents.",
+      "options": [
+        {
+          "id": "undermines",
+          "text": "undermines"
+        },
+        {
+          "id": "makes bad",
+          "text": "makes bad"
+        },
+        {
+          "id": "breaks down to",
+          "text": "breaks down to"
+        }
+      ],
+      "correct_option": "undermines",
+      "analysis": "undermine 表示“逐渐削弱、损害”，与 sleep quality / public trust / credibility 等抽象名词高度契合。",
+      "formula": "抽象现象名词短语 + undermines / fosters / mitigates / exacerbates + 目标概念",
+      "pitfall": "注意抽象不可数名词或动名词短语作主语时，谓语动词必须用第三人称单数。"
+    }
+  ]
+}

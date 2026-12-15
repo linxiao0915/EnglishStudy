@@ -1,0 +1,83 @@
+{
+  "id": "ielts-grammar-07",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思高分语法与学术句型精讲",
+  "unit_order": 7,
+  "title": "雅思语法 Unit 7：学术小作文动态对比与倍数表达",
+  "subtitle": "Task 1 趋势描述 · 倍数/占比句型 · 非限制性定语从句补充数据",
+  "items": [
+    {
+      "id": "ig7-1",
+      "type": "grammar_lesson",
+      "prompt": "用倍数与占比高级句型替代单一的 more than / higher than",
+      "rule_title": "twice as + adj./adv. + as · account for · outstrip / surpass",
+      "explanation": "雅思 Task 1 要拿到 7+ 语法多样性分数，需交替使用“主语变化 + 介词数据”“倍数比较”与“which 非限制性定语从句”整合相邻数据点。",
+      "examples": [
+        {
+          "en": "Solar capacity in 2024 was nearly three times as high as that in 2015.",
+          "cn": "2024 年光伏装机量几乎是 2015 年的三倍。",
+          "note": "用 that 指代不可数名词 capacity"
+        },
+        {
+          "en": "Wind power accounted for 28% of electricity output, compared with 12% for hydro.",
+          "cn": "风电占发电量的 28%，而水电为 12%。",
+          "note": "compared with 引出简洁对比"
+        }
+      ],
+      "question": "选出语法最精准的对比句：The average commute time in City A was almost twice as long as ___ in City B.",
+      "options": [
+        {
+          "id": "it",
+          "text": "it"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "those",
+          "text": "those"
+        }
+      ],
+      "correct_option": "that",
+      "analysis": "同类事物异地/异时比较中，指代前面单数或不可数名词（commute time）必须用 that，复数名词用 those。",
+      "formula": "A is twice / three times as + adj. + as that / those of B",
+      "pitfall": "切忌用 it 替代同类异物比较对象（it 指代同一事物本身），也不可漏掉比较对象写成 twice as long as City B！"
+    },
+    {
+      "id": "ig7-2",
+      "type": "grammar_lesson",
+      "prompt": "使用分词短语与 which 定语从句合并连续趋势",
+      "rule_title": "主句描述主趋势 + , peaking at / before declining to / , which ...",
+      "explanation": "将两句平铺直叙的“先升后降”合并为一句复合结构，显著提升学术连贯性。",
+      "examples": [
+        {
+          "en": "Enrollment climbed steadily from 2010, peaking at 4,200 students in 2018.",
+          "cn": "入学人数自 2010 年稳步攀升，并于 2018 年达到 4,200 人的峰值。",
+          "note": "peaking at 伴随结果分词"
+        }
+      ],
+      "question": "选出最地道的趋势合并句：Paper consumption rose sharply until 2012, ___ a gradual decline over the next decade.",
+      "options": [
+        {
+          "id": "followed by",
+          "text": "followed by"
+        },
+        {
+          "id": "following by",
+          "text": "following by"
+        },
+        {
+          "id": "which followed",
+          "text": "which followed"
+        }
+      ],
+      "correct_option": "followed by",
+      "analysis": "过去分词短语 followed by 表示“紧接着出现……”，是雅思小作文描述转折趋势的高频高分结构。",
+      "formula": "主句趋势, followed by + 后续名词短语 / , peaking at + 极值",
+      "pitfall": "followed by 前面是逗号而非完整分句，不可误写成主动形式 following by。"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "toefl-grammar-04",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术阅读长难句精讲",
+  "unit_order": 4,
+  "title": "托福语法 Unit 4：强调句型（It is... that）与形式宾语结构",
+  "subtitle": "剥离 It was not until... that... · make/render it + adj. + to do",
+  "items": [
+    {
+      "id": "tg4-1",
+      "type": "grammar_lesson",
+      "prompt": "用『删壳法』一秒区分强调句与形式主语从句",
+      "rule_title": "去掉 It is/was 与 that 后若剩余部分仍是完整句 → 强调句",
+      "explanation": "托福阅读句子简化题必考：It was the rise of steamships that transformed Atlantic trade — 焦点在被强调的原因 the rise of steamships。",
+      "examples": [
+        {
+          "en": "It was not until the 1960s that plate tectonics gained wide acceptance.",
+          "cn": "直到 20 世纪 60 年代，板块构造学说才获得广泛认可。",
+          "note": "强调时间状语 not until the 1960s"
+        }
+      ],
+      "question": "选出正确连接词：It was precisely because tin was scarce ___ Bronze Age kingdoms established long trade routes.",
+      "options": [
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "so",
+          "text": "so"
+        }
+      ],
+      "correct_option": "that",
+      "analysis": "It was + 被强调原因状语从句 + that + 主句其余部分，强调句固定搭配用 that。"
+    },
+    {
+      "id": "tg4-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握托福高频形式宾语 make / render it possible to do",
+      "rule_title": "动词 + it（形式宾语）+ 形容词宾补 + (for sb.) + to do / that 从句",
+      "explanation": "当真正宾语是不定式或 that 从句且后面带有宾补时，英语必须先放形式宾语 it，再写宾补，最后放真宾语。",
+      "examples": [
+        {
+          "en": "Satellite radar makes it possible to map subglacial lakes beneath Antarctica.",
+          "cn": "卫星雷达使绘制南极冰下湖泊地图成为可能。",
+          "note": "it 指代后面的 to map..."
+        }
+      ],
+      "question": "选出语法正确的表达： lighter composite materials made ___ to fly farther on less fuel.",
+      "options": [
+        {
+          "id": "aircraft possible",
+          "text": "aircraft possible"
+        },
+        {
+          "id": "it possible for aircraft",
+          "text": "it possible for aircraft"
+        },
+        {
+          "id": "possible for aircraft",
+          "text": "possible for aircraft"
+        }
+      ],
+      "correct_option": "it possible for aircraft",
+      "analysis": "make + it（形式宾语）+ possible（宾补）+ for aircraft to fly...，形式宾语 it 绝对不能省略。"
+    }
+  ]
+}

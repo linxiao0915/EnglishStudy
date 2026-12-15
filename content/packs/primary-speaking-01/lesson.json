@@ -1,0 +1,45 @@
+{
+  "id": "primary-speaking-01",
+  "version": "1.0.1",
+  "stage": "primary",
+  "module": "speaking",
+  "unit_order": 1,
+  "title": "小学口语 Unit 1：课堂问候与礼貌借文具",
+  "subtitle": "高频场景对话 · 逐句跟读 · 录音回听自查",
+  "items": [
+    {
+      "id": "ps-1",
+      "type": "sentence_shadow",
+      "prompt": "场景：早上见到老师打招呼。先听原声，再录音回听自己的语调",
+      "text": "Good morning! How are you today?",
+      "translation": "早上好！您今天好吗？",
+      "tts_text": "Good morning! How are you today?",
+      "audio": "audio/ps-1.mp3",
+      "vocab": [
+        {
+          "word": "today",
+          "phonetic": "/təˈdeɪ/",
+          "meaning": "adv. 今天",
+          "source_sentence": "Good morning! How are you today?"
+        }
+      ]
+    },
+    {
+      "id": "ps-2",
+      "type": "sentence_shadow",
+      "prompt": "场景：向同学礼貌借用铅笔。注意 borrow 的重音与升调",
+      "text": "May I borrow your pencil, please?",
+      "translation": "请问我可以借用一下你的铅笔吗？",
+      "tts_text": "May I borrow your pencil, please?",
+      "audio": "audio/ps-2.mp3",
+      "vocab": [
+        {
+          "word": "borrow",
+          "phonetic": "/ˈbɒrəʊ/",
+          "meaning": "v. 借用",
+          "source_sentence": "May I borrow your pencil, please?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "primary-speak-03",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "speaking",
+  "book": "小学日常口语交际 6 讲",
+  "unit_order": 3,
+  "title": "小学口语交际 Unit 3：Ordering Food & Drinks（点餐与表达喜好）",
+  "subtitle": "Would you like... 与 I'd like... 地道日常对答",
+  "items": [
+    {
+      "id": "ps3-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读礼貌点餐句型：",
+      "tts_text": "I would like a sandwich and a glass of orange juice, please.",
+      "text": "I would like a sandwich and a glass of orange juice, please.",
+      "translation": "我想要一个三明治和一杯橙汁，谢谢。",
+      "vocab": []
+    },
+    {
+      "id": "ps3-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读表达喜欢的食物：",
+      "tts_text": "Strawberries are my favorite fruit because they are sweet.",
+      "text": "Strawberries are my favorite fruit because they are sweet.",
+      "translation": "草莓是我最喜欢的水果，因为它们很甜。",
+      "vocab": []
+    }
+  ]
+}

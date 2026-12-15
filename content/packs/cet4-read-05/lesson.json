@@ -1,0 +1,126 @@
+{
+  "id": "cet4-read-05",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 5,
+  "title": "CET-4 阅读实战：Digital Detox & the Attention Economy",
+  "subtitle": "四级社会心理题材 · 限时 7 分钟 · 主旨推断与细节定位",
+  "items": [
+    {
+      "id": "c4r5-1",
+      "type": "reading_comprehension",
+      "prompt": "限时完成四级社会热点阅读，遇到生词可直接点击查词并收藏至 FSRS：",
+      "time_limit_sec": 420,
+      "tts_text": "Modern smartphones are engineered to capture human attention through unpredictable notifications and endless scrolling feeds. A recent university survey found that undergraduates check their screens an average of 96 times per day, fragmenting deep study sessions. Surprisingly, simply placing a phone face down on the desk still drains cognitive capacity because the brain works to resist checking it. In response, several campuses have piloted phone-free reading lounges where students lock devices in timed lockers for ninety minutes. Participants reported not only faster reading comprehension but also noticeably lower evening anxiety after just two weeks.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Modern smartphones are engineered to capture human attention through unpredictable notifications and endless scrolling feeds.",
+          "translation": "现代智能手机通过不可预测的通知和无休止的信息流精心设计以捕获人类注意力。"
+        },
+        {
+          "id": "s2",
+          "text": "A recent university survey found that undergraduates check their screens an average of 96 times per day, fragmenting deep study sessions.",
+          "translation": "近期一项大学调查发现，本科生平均每天查看屏幕 96 次，把深度自习切得支离破碎。"
+        },
+        {
+          "id": "s3",
+          "text": "Surprisingly, simply placing a phone face down on the desk still drains cognitive capacity because the brain works to resist checking it.",
+          "translation": "令人惊讶的是，仅仅把手机扣在桌上依然消耗认知资源，因为大脑需要费力克制查看冲动。"
+        },
+        {
+          "id": "s4",
+          "text": "In response, several campuses have piloted phone-free reading lounges where students lock devices in timed lockers for ninety minutes.",
+          "translation": "作为回应，多所高校试点无手机阅览室，学生在那里将设备锁入定时储物柜 90 分钟。"
+        },
+        {
+          "id": "s5",
+          "text": "Participants reported not only faster reading comprehension but also noticeably lower evening anxiety after just two weeks.",
+          "translation": "参与者反馈，仅仅两周后不仅阅读理解速度提升，晚间的焦虑感也明显下降。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "细节定位",
+          "stem": "Why does leaving a phone face down on a desk still affect concentration?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Its screen brightness distracts nearby readers."
+            },
+            {
+              "id": "B",
+              "text": "The brain expends effort resisting the urge to check it."
+            },
+            {
+              "id": "C",
+              "text": "Notifications sound louder on wooden tables."
+            },
+            {
+              "id": "D",
+              "text": "Students forget to turn on airplane mode."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句明确指出 `because the brain works to resist checking it`，故选 B。"
+        },
+        {
+          "id": "q2",
+          "category": "措施定位",
+          "stem": "How do the pilot reading lounges help students stay focused?",
+          "options": [
+            {
+              "id": "A",
+              "text": "By banning all laptops on campus permanently."
+            },
+            {
+              "id": "B",
+              "text": "By locking phones in timed lockers for 90 minutes."
+            },
+            {
+              "id": "C",
+              "text": "By reducing daily homework assignments."
+            },
+            {
+              "id": "D",
+              "text": "By turning off campus Wi-Fi after midnight."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句 `lock devices in timed lockers for ninety minutes` 对应 B。"
+        },
+        {
+          "id": "q3",
+          "category": "结果推断",
+          "stem": "What double benefit did participants notice after two weeks?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Higher test scores and longer battery life."
+            },
+            {
+              "id": "B",
+              "text": "Faster reading comprehension and reduced evening anxiety."
+            },
+            {
+              "id": "C",
+              "text": "More social media followers and better sleep."
+            },
+            {
+              "id": "D",
+              "text": "Fewer library fines and shorter commutes."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句 `not only faster reading comprehension but also noticeably lower evening anxiety` 对应 B。"
+        }
+      ]
+    }
+  ]
+}

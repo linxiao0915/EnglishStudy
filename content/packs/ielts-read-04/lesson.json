@@ -1,0 +1,126 @@
+{
+  "id": "ielts-read-04",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 4,
+  "title": "IELTS Academic Reading：Biomimicry in Sustainable Architecture",
+  "subtitle": "雅思学术阅读 Passage 2 难度 · 仿生建筑机制与同义替换核对",
+  "items": [
+    {
+      "id": "ir4-1",
+      "type": "reading_comprehension",
+      "prompt": "雅思学术阅读同义替换精训（限时 9 分钟），作答后可查看每题原文证据句：",
+      "time_limit_sec": 540,
+      "tts_text": "Rather than overpowering local climates with energy-intensive air conditioning, biomimetic architects study how organisms regulate heat passively. A celebrated landmark in Harare, Zimbabwe, modeled its ventilation shaft network on African termite mounds that maintain a steady internal temperature despite scorching days and chilly nights. Concrete slabs inside the building absorb excess daytime warmth, and cool night air drawn through base vents flushes that stored heat upward out of rooftop chimneys. As a result, the complex consumes roughly ten percent of the energy required by a conventional office block of comparable floor area. Critics note that passive cooling performs best in climates with wide day-night temperature swings, meaning humid equatorial cities still require hybrid dehumidification systems.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Rather than overpowering local climates with energy-intensive air conditioning, biomimetic architects study how organisms regulate heat passively.",
+          "translation": "仿生建筑师不再用高耗能空调硬抗当地气候，而是研究生物体如何被动调节热量。"
+        },
+        {
+          "id": "s2",
+          "text": "A celebrated landmark in Harare, Zimbabwe, modeled its ventilation shaft network on African termite mounds that maintain a steady internal temperature despite scorching days and chilly nights.",
+          "translation": "津巴布韦哈拉雷一座著名地标仿照非洲白蚁丘设计了通风井网络——白蚁丘在酷热白昼与寒冷夜晚之间仍能维持恒定内部温度。"
+        },
+        {
+          "id": "s3",
+          "text": "Concrete slabs inside the building absorb excess daytime warmth, and cool night air drawn through base vents flushes that stored heat upward out of rooftop chimneys.",
+          "translation": "建筑内部的混凝土楼板在白天吸收多余热量，夜间经底部通风口引入的凉空气再将蓄热向上排出屋顶烟囱。"
+        },
+        {
+          "id": "s4",
+          "text": "As a result, the complex consumes roughly ten percent of the energy required by a conventional office block of comparable floor area.",
+          "translation": "因此，该综合体仅消耗同等面积传统写字楼约 10% 的能源。"
+        },
+        {
+          "id": "s5",
+          "text": "Critics note that passive cooling performs best in climates with wide day-night temperature swings, meaning humid equatorial cities still require hybrid dehumidification systems.",
+          "translation": "评论者指出，被动降温在昼夜温差大的气候中表现最佳，这意味着潮湿的赤道城市仍需混合除湿系统。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "同义替换",
+          "stem": "What natural model inspired the ventilation layout of the Harare landmark?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Underground river channels in southern Africa."
+            },
+            {
+              "id": "B",
+              "text": "African termite mounds that stabilize interior temperatures."
+            },
+            {
+              "id": "C",
+              "text": "Desert cacti that store rainwater overnight."
+            },
+            {
+              "id": "D",
+              "text": "Migratory bird formations that reduce wind drag."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句 `modeled its ventilation shaft network on African termite mounds` 与 B 构成同义替换。"
+        },
+        {
+          "id": "q2",
+          "category": "过程原理",
+          "stem": "What happens to the heat stored in the concrete slabs overnight?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is converted into solar electricity for lighting."
+            },
+            {
+              "id": "B",
+              "text": "Cool night air enters from below and pushes it out through rooftop chimneys."
+            },
+            {
+              "id": "C",
+              "text": "Mechanical compressors pump it into underground tanks."
+            },
+            {
+              "id": "D",
+              "text": "It remains trapped inside the slabs to warm the next afternoon."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句 `cool night air drawn through base vents flushes that stored heat upward out of rooftop chimneys` 对应 B。"
+        },
+        {
+          "id": "q3",
+          "category": "局限条件",
+          "stem": "Why do humid equatorial cities struggle to rely solely on this passive design?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Concrete is unavailable in tropical regions."
+            },
+            {
+              "id": "B",
+              "text": "Passive cooling depends on wide diurnal temperature differences and cannot handle high humidity alone."
+            },
+            {
+              "id": "C",
+              "text": "Rooftop chimneys are prohibited by urban zoning laws."
+            },
+            {
+              "id": "D",
+              "text": "Office buildings there have smaller floor areas."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句指出被动降温依赖大昼夜温差，潮湿赤道城市仍需混合除湿系统，对应 B。"
+        }
+      ]
+    }
+  ]
+}

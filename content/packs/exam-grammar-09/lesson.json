@@ -1,0 +1,83 @@
+{
+  "id": "exam-grammar-09",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 9,
+  "title": "进阶语法 Unit 9：倒装句、强调句与分隔结构",
+  "subtitle": "Not only...but also 部分倒装 · Only + 状语倒装 · It is...that... 强调句",
+  "items": [
+    {
+      "id": "eg9-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握否定副词 / Only + 状语置于句首时的部分倒装规则",
+      "rule_title": "Not only / Never / Seldom / Rarely / Only + 状语放句首 → 助动词提前",
+      "explanation": "把一般疑问句语序（do/does/did/can/has 提前到主语前）用于主句即可；注意 Not only...but also... 只倒装前半句，后半句保持正常语序。",
+      "examples": [
+        {
+          "en": "Not only does shadowing improve pronunciation, but it also sharpens listening.",
+          "cn": "跟读不仅改善发音，还能磨砺听力。",
+          "note": "Not only + does + 主语 + 原形"
+        },
+        {
+          "en": "Never before have learners had such rich open-source tools.",
+          "cn": "学习者从未拥有过如此丰富的开源工具。",
+          "note": "Never + have + 主语 + done"
+        }
+      ],
+      "question": "选出最佳选项：Only through consistent daily input ___ real fluency in a foreign language.",
+      "options": [
+        {
+          "id": "you can develop",
+          "text": "you can develop"
+        },
+        {
+          "id": "can you develop",
+          "text": "can you develop"
+        },
+        {
+          "id": "you develop",
+          "text": "you develop"
+        }
+      ],
+      "correct_option": "can you develop",
+      "analysis": "Only + 介词状语 through consistent daily input 位于句首，主句必须部分倒装，情态动词 can 提到主语 you 前。",
+      "formula": "Not only / Never / Seldom / Only + 状语 + 助动词/情态动词 + 主语 + 动词",
+      "pitfall": "Only 修饰主语本身（如 Only he knows the truth）时不倒装！只有 Only 修饰状语放句首才倒装。"
+    },
+    {
+      "id": "eg9-2",
+      "type": "grammar_lesson",
+      "prompt": "一秒识别 It is/was ... that ... 强调句（与主语从句区分）",
+      "rule_title": "去掉 It is ... that 后，剩下部分依然是完整句子 → 就是强调句",
+      "explanation": "强调句可以强调主语、宾语或状语（不能直接强调谓语动词）。写作中用来突出核心论点或原因（It is daily consistency that...）非常加分。",
+      "examples": [
+        {
+          "en": "It is active recall rather than passive rereading that builds memory.",
+          "cn": "建立记忆的正是主动回忆，而不是被动重读。",
+          "note": "去掉 It is...that 后句子完整"
+        }
+      ],
+      "question": "选出正确填空：It was not until she started speaking aloud ___ she noticed her pronunciation habits.",
+      "options": [
+        {
+          "id": "when",
+          "text": "when"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "which",
+          "text": "which"
+        }
+      ],
+      "correct_option": "that",
+      "analysis": "固定高分句型 It is/was not until ... that ...（直到……才……），强调时间状语，连接词必须用 that（绝不能用 when）。",
+      "formula": "It is/was + [被强调部分] + that/who + 句子其余部分",
+      "pitfall": "看到 not until 里有时间，极容易误选 when！记住强调句的骨架永远是 It is/was ... that ...。"
+    }
+  ]
+}

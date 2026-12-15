@@ -1,0 +1,74 @@
+{
+  "id": "ielts-grammar-06",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思学术语法与高分句式",
+  "unit_order": 6,
+  "title": "雅思语法 Unit 6：虚拟语气与情态动词过去推测",
+  "subtitle": "Without / But for 含蓄虚拟 · could/might/must have done",
+  "items": [
+    {
+      "id": "ig6-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握 Without / Were it not for 含蓄虚拟句式",
+      "rule_title": "Without A, B would have + 过去分词",
+      "explanation": "论证某项政策或发明的不可替代性时，用 Without / But for + 名词短语，主句用 would (not) have done（与过去相反）或 would do（与现在相反）。",
+      "examples": [
+        {
+          "en": "Without strict wetland protection, migratory birds would have lost their winter refuge.",
+          "cn": "若没有严格的湿地保护，候鸟早已失去越冬栖息地。",
+          "note": "与过去事实相反 → would have lost"
+        }
+      ],
+      "question": "选出正确形式：Without cold-chain logistics, fresh vaccines ___ remote clinics in time last winter.",
+      "options": [
+        {
+          "id": "cannot reach",
+          "text": "cannot reach"
+        },
+        {
+          "id": "could not have reached",
+          "text": "could not have reached"
+        },
+        {
+          "id": "will not reach",
+          "text": "will not reach"
+        }
+      ],
+      "correct_option": "could not have reached",
+      "analysis": "last winter 表明与过去事实相反，主句用 could not have + 过去分词 reached。"
+    },
+    {
+      "id": "ig6-2",
+      "type": "grammar_lesson",
+      "prompt": "区分 must have done 与 should have done",
+      "rule_title": "对过去的肯定推测 vs 本该做却未做的责备/遗憾",
+      "explanation": "must have done = 过去一定做过（推测）；should / ought to have done = 过去本应该做（实际没做）。",
+      "examples": [
+        {
+          "en": " urban planners should have preserved more green corridors decades ago.",
+          "cn": "城市规划者几十年前本该保留更多绿色廊道。",
+          "note": "实际未保留的遗憾"
+        }
+      ],
+      "question": "选出符合句意的情态结构：The stone tools match coastal quarries, so ancient traders ___ them by boat.",
+      "options": [
+        {
+          "id": "should have carried",
+          "text": "should have carried"
+        },
+        {
+          "id": "must have transported",
+          "text": "must have transported"
+        },
+        {
+          "id": "needn't have taken",
+          "text": "needn't have taken"
+        }
+      ],
+      "correct_option": "must have transported",
+      "analysis": "根据考古证据对过去事实作出有把握的逻辑推断，用 must have transported（当年一定是通过船运的）。"
+    }
+  ]
+}

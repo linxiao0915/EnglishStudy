@@ -1,0 +1,47 @@
+{
+  "id": "cet6-listen-02",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 5,
+  "title": "CET-6 深度精听 Unit 5：Remote Work & Regional Economies",
+  "subtitle": "六级商业经济访谈 · 转折信号词后的核心论点捕捉",
+  "items": [
+    {
+      "id": "c6l2-p1",
+      "type": "passage_tap_word",
+      "prompt": "重点听 While 转折句后半段的核心结论：",
+      "tts_text": "While downtown commercial landlords face rising vacancy rates, suburban neighborhoods are experiencing a revival of small cafes and shared studios. Flexible schedules allow skilled professionals to balance demanding careers with family responsibilities.",
+      "sentences": [
+        {
+          "id": "c6l2-p1-s1",
+          "text": "While downtown commercial landlords face rising vacancy rates, suburban neighborhoods are experiencing a revival of small cafes and shared studios.",
+          "translation": "尽管市中心商业房东面临不断上升的空置率，但郊区社区正在经历小型咖啡馆与共享工作室的复兴。"
+        },
+        {
+          "id": "c6l2-p1-s2",
+          "text": "Flexible schedules allow skilled professionals to balance demanding careers with family responsibilities.",
+          "translation": "弹性日程使专业人才得以兼顾高要求职业与家庭责任。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "revival",
+          "phonetic": "/rɪˈvaɪvl/",
+          "meaning": "n. 复兴；复苏",
+          "source_sentence": "Suburban neighborhoods are experiencing a revival."
+        }
+      ]
+    },
+    {
+      "id": "c6l2-d1",
+      "type": "dictation",
+      "prompt": "逐词听写：",
+      "tts_text": "Flexible schedules allow professionals to balance careers with family.",
+      "answer_text": "Flexible schedules allow professionals to balance careers with family.",
+      "translation": "弹性日程让专业人士能够平衡事业与家庭。",
+      "vocab": []
+    }
+  ]
+}

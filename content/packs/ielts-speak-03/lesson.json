@@ -1,0 +1,30 @@
+{
+  "id": "ielts-speak-03",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "speaking",
+  "book": "四六级 / 雅思托福高分口语跟读",
+  "unit_order": 5,
+  "title": "IELTS Speaking Part 2：A Skill You Learned Recently",
+  "subtitle": "雅思口语 2 分钟个人长陈述高分地道示范句",
+  "items": [
+    {
+      "id": "is3-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读故事背景切入句：",
+      "tts_text": "One practical skill I picked up over the past year is touch-typing English vocabulary without looking at the keyboard.",
+      "text": "One practical skill I picked up over the past year is touch-typing English vocabulary without looking at the keyboard.",
+      "translation": "过去一年我掌握的一项实用技能是不看键盘盲打英语词汇。",
+      "vocab": []
+    },
+    {
+      "id": "is3-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读收获与感受句：",
+      "tts_text": "At first my fingers felt clumsy, yet twenty minutes of daily practice gradually built effortless muscle memory.",
+      "text": "At first my fingers felt clumsy, yet twenty minutes of daily practice gradually built effortless muscle memory.",
+      "translation": "起初我的手指很笨拙，但每天二十分钟的练习逐渐建立了轻松的肌肉记忆。",
+      "vocab": []
+    }
+  ]
+}

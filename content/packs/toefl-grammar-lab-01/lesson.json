@@ -1,0 +1,72 @@
+{
+  "id": "toefl-grammar-lab-01",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "托福 · 学术句式",
+  "subtitle": "情境选择 · 例句与解析",
+  "items": [
+    {
+      "id": "toefl-lab-g0",
+      "type": "grammar_lesson",
+      "prompt": "过去分词作定语",
+      "rule_title": "过去分词作定语",
+      "explanation": "样本和采集是被动关系，用过去分词修饰 samples。",
+      "examples": [
+        {
+          "en": "The bones found in the cave were fragile.",
+          "cn": "洞穴中找到的骨头很脆弱。"
+        }
+      ],
+      "question": "The samples ____ in June were frozen.",
+      "options": [
+        {
+          "id": "A",
+          "text": "collect"
+        },
+        {
+          "id": "B",
+          "text": "collecting"
+        },
+        {
+          "id": "C",
+          "text": "collected"
+        }
+      ],
+      "correct_option": "C",
+      "analysis": "样本和采集是被动关系，用过去分词修饰 samples。"
+    },
+    {
+      "id": "toefl-lab-g1",
+      "type": "grammar_lesson",
+      "prompt": "名词性从句",
+      "rule_title": "名词性从句",
+      "explanation": "从句主谓宾完整，用不充当句子成分的 that 引导。",
+      "examples": [
+        {
+          "en": "The data indicate that the climate changed rapidly.",
+          "cn": "数据表明当时气候变化迅速。"
+        }
+      ],
+      "question": "The results suggest ____ light affects growth.",
+      "options": [
+        {
+          "id": "A",
+          "text": "that"
+        },
+        {
+          "id": "B",
+          "text": "what"
+        },
+        {
+          "id": "C",
+          "text": "which"
+        }
+      ],
+      "correct_option": "A",
+      "analysis": "从句主谓宾完整，用不充当句子成分的 that 引导。"
+    }
+  ]
+}

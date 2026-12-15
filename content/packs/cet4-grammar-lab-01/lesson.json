@@ -1,0 +1,72 @@
+{
+  "id": "cet4-grammar-lab-01",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "四级 · 时态与一致性",
+  "subtitle": "情境选择 · 例句与解析",
+  "items": [
+    {
+      "id": "cet4-lab-g0",
+      "type": "grammar_lesson",
+      "prompt": "一般过去时",
+      "rule_title": "一般过去时",
+      "explanation": "last May 是明确的过去时间，使用一般过去时。",
+      "examples": [
+        {
+          "en": "Tom joined our team in April.",
+          "cn": "汤姆四月加入了我们队。"
+        }
+      ],
+      "question": "The club ____ a reading room last May.",
+      "options": [
+        {
+          "id": "A",
+          "text": "opens"
+        },
+        {
+          "id": "B",
+          "text": "opened"
+        },
+        {
+          "id": "C",
+          "text": "has opened"
+        }
+      ],
+      "correct_option": "B",
+      "analysis": "last May 是明确的过去时间，使用一般过去时。"
+    },
+    {
+      "id": "cet4-lab-g1",
+      "type": "grammar_lesson",
+      "prompt": "主谓一致",
+      "rule_title": "主谓一致",
+      "explanation": "主语中心词 each 是单数，of 后面的复数不改变谓语。",
+      "examples": [
+        {
+          "en": "Each of the students owns a dictionary.",
+          "cn": "每位同学都有一本词典。"
+        }
+      ],
+      "question": "Each of the rooms ____ a window.",
+      "options": [
+        {
+          "id": "A",
+          "text": "have"
+        },
+        {
+          "id": "B",
+          "text": "having"
+        },
+        {
+          "id": "C",
+          "text": "has"
+        }
+      ],
+      "correct_option": "C",
+      "analysis": "主语中心词 each 是单数，of 后面的复数不改变谓语。"
+    }
+  ]
+}

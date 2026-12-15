@@ -1,0 +1,65 @@
+{
+  "id": "cet4-listen-05",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "listening",
+  "book": "四级新闻与讲座精听",
+  "unit_order": 5,
+  "title": "CET-4 新闻精听 Unit 5：Nighttime Community Libraries",
+  "subtitle": "城市 24 小时社区书房报道 · 三阶盲听 + Earthworm 听写",
+  "items": [
+    {
+      "id": "c4l5-p1",
+      "type": "passage_tap_word",
+      "prompt": "先盲听新闻播报大意，再展开字幕点查重点词汇：",
+      "tts_text": "More than sixty neighborhood libraries have extended their opening hours until midnight this autumn. Young commuters and graduate students use the quiet desks to prepare for professional certificates after work. Self-service card readers allow residents to borrow books safely without increasing late-night staffing costs.",
+      "sentences": [
+        {
+          "id": "c4l5-p1-s1",
+          "text": "More than sixty neighborhood libraries have extended their opening hours until midnight this autumn.",
+          "translation": "今年秋天，超过六十家社区图书馆将开放时间延长到了午夜。"
+        },
+        {
+          "id": "c4l5-p1-s2",
+          "text": "Young commuters and graduate students use the quiet desks to prepare for professional certificates after work.",
+          "translation": "年轻上班族和研究生在下班后利用这些安静的书桌备考职业证书。"
+        },
+        {
+          "id": "c4l5-p1-s3",
+          "text": "Self-service card readers allow residents to borrow books safely without increasing late-night staffing costs.",
+          "translation": "自助刷卡机让居民能够安全借书，同时不增加夜间人力成本。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "commuters",
+          "phonetic": "/kəˈmjuːtərz/",
+          "meaning": "n. 通勤者，上班族",
+          "source_sentence": "Young commuters use the quiet desks."
+        },
+        {
+          "word": "certificates",
+          "phonetic": "/sərˈtɪfɪkəts/",
+          "meaning": "n. 证书，资格证",
+          "source_sentence": "prepare for professional certificates"
+        }
+      ]
+    },
+    {
+      "id": "c4l5-d1",
+      "type": "dictation",
+      "prompt": "核心新闻句逐词听写（按 Alt+R 可随时重播）：",
+      "tts_text": "Self-service card readers allow residents to borrow books safely.",
+      "answer_text": "Self-service card readers allow residents to borrow books safely.",
+      "translation": "自助读卡器让居民能够安全地借阅图书。",
+      "vocab": [
+        {
+          "word": "residents",
+          "phonetic": "/ˈrezɪdənts/",
+          "meaning": "n. 居民",
+          "source_sentence": "Self-service card readers allow residents to borrow books safely."
+        }
+      ]
+    }
+  ]
+}

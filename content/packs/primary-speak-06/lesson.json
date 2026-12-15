@@ -1,0 +1,30 @@
+{
+  "id": "primary-speak-06",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "speaking",
+  "book": "小学日常口语交际 6 讲",
+  "unit_order": 6,
+  "title": "小学口语交际 Unit 6：My Weekend & Holiday Plan（周末假期计划）",
+  "subtitle": "be going to 将来计划完整口语表达",
+  "items": [
+    {
+      "id": "ps6-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读周末计划：",
+      "tts_text": "I am going to visit my grandparents in the countryside this Sunday.",
+      "text": "I am going to visit my grandparents in the countryside this Sunday.",
+      "translation": "这周日我打算去乡下看望爷爷奶奶。",
+      "vocab": []
+    },
+    {
+      "id": "ps6-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读分享阅读计划：",
+      "tts_text": "We are going to practice English stories together after dinner.",
+      "text": "We are going to practice English stories together after dinner.",
+      "translation": "晚饭后我们打算一起练习英语故事。",
+      "vocab": []
+    }
+  ]
+}

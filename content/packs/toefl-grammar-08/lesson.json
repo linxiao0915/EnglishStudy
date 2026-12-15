@@ -1,0 +1,78 @@
+{
+  "id": "toefl-grammar-08",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术长难句与语法精解",
+  "unit_order": 8,
+  "title": "托福语法 Unit 8：综合写作客观转述与条件假设结构",
+  "subtitle": "反驳转述动词矩阵 · Had/Should/Were 倒装条件句",
+  "items": [
+    {
+      "id": "tg8-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握托福综合写作中精准区分“阅读主张”与“教授反驳”的转述句式",
+      "rule_title": "The reading posits that ..., whereas the lecturer casts doubt on this claim by noting that ...",
+      "explanation": "综合写作要求准确呈现听读对立关系：使用 posit / contend / attribute ... to 引出阅读，用 refute / undermine / cast doubt on 引出听力反驳。",
+      "examples": [
+        {
+          "en": "The lecturer refutes this hypothesis by pointing out that the fossil layer predates the impact.",
+          "cn": "教授指出该化石层早于撞击事件，从而反驳了这一假说。",
+          "note": "by pointing out that 衔接具体证据"
+        }
+      ],
+      "question": "选出最符合托福综合写作反驳语境的表达：The professor ___ the passage's claim by citing recent satellite measurements.",
+      "options": [
+        {
+          "id": "casts doubt on",
+          "text": "casts doubt on"
+        },
+        {
+          "id": "agrees to deny",
+          "text": "agrees to deny"
+        },
+        {
+          "id": "argues into",
+          "text": "argues into"
+        }
+      ],
+      "correct_option": "casts doubt on",
+      "analysis": "cast doubt on + claim/theory 表示“对某主张提出质疑”，是托福综合写作最自然地道的学术转述短语。",
+      "formula": "The lecturer refutes / challenges / casts doubt on X by pointing out / citing Y.",
+      "pitfall": "avoid 重复使用 say/talk about；注意第三人称单数 casts / refutes / contends。"
+    },
+    {
+      "id": "tg8-2",
+      "type": "grammar_lesson",
+      "prompt": "识别托福阅读与听力中的省略 if 倒装虚拟条件句",
+      "rule_title": "Had + 主语 + done / Were + 主语 + to do / Should + 主语 + do",
+      "explanation": "当虚拟条件句含 had, were, should 时，可省略 if 并将这三个词提至句首构成倒装，常出现在历史因果推理与科学假设段落中。",
+      "examples": [
+        {
+          "en": "Had the canal not been widened, regional shipping would have stalled.",
+          "cn": "若运河当初没有拓宽，区域航运本会停滞。",
+          "note": "等同于 If the canal had not been widened"
+        }
+      ],
+      "question": "选出与原句等价的倒装虚拟结构：___ warmer currents shifted earlier, the glacier would have retreated decades sooner.",
+      "options": [
+        {
+          "id": "Had",
+          "text": "Had"
+        },
+        {
+          "id": "If had",
+          "text": "If had"
+        },
+        {
+          "id": "Having",
+          "text": "Having"
+        }
+      ],
+      "correct_option": "Had",
+      "analysis": "主句 would have retreated 提示与过去事实相反，从句为 If warmer currents had shifted...，省略 if 后将 Had 提至句首。",
+      "formula": "Had + S + done, S + would have done（与过去事实相反）",
+      "pitfall": "省略 if 倒装后绝对不能再保留 if，也不能把 not 提至主语前（应为 Had it not been...）。"
+    }
+  ]
+}

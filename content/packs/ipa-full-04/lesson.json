@@ -1,0 +1,246 @@
+{
+  "id": "ipa-full-04",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 6,
+  "title": "48 国际音标 Unit 4：爆破音（6 个）",
+  "subtitle": "/p/ /b/ /t/ /d/ /k/ /ɡ/ · 清浊成对与送气控制",
+  "items": [
+    {
+      "id": "ipa-full-04-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /p/（清爆破音 /p/）：先听示范发音，再录音跟读对比",
+      "symbol": "/p/",
+      "rule_title": "清爆破音 /p/",
+      "mouth_tip": "双唇紧闭后突然张开送气，声带不振动。",
+      "segments": [
+        "p",
+        "en"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "pen",
+          "phonetic": "/pen/",
+          "meaning": "钢笔"
+        },
+        {
+          "word": "paper",
+          "phonetic": "/ˈpeɪpə/",
+          "meaning": "纸"
+        },
+        {
+          "word": "top",
+          "phonetic": "/tɒp/",
+          "meaning": "顶部"
+        }
+      ],
+      "tts_text": "pen, paper, top. Put the pen on top of the paper.",
+      "vocab": [
+        {
+          "word": "pen",
+          "phonetic": "/pen/",
+          "meaning": "钢笔",
+          "source_sentence": "pen, paper, top. Put the pen on top of the paper."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-04-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /b/（浊爆破音 /b/）：先听示范发音，再录音跟读对比",
+      "symbol": "/b/",
+      "rule_title": "浊爆破音 /b/",
+      "mouth_tip": "口型同 /p/，但声带明显振动、送气较弱。",
+      "segments": [
+        "b",
+        "ook"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "book",
+          "phonetic": "/bʊk/",
+          "meaning": "书"
+        },
+        {
+          "word": "best",
+          "phonetic": "/best/",
+          "meaning": "最好的"
+        },
+        {
+          "word": "club",
+          "phonetic": "/klʌb/",
+          "meaning": "社团"
+        }
+      ],
+      "tts_text": "book, best, club. The best book club.",
+      "vocab": [
+        {
+          "word": "book",
+          "phonetic": "/bʊk/",
+          "meaning": "书",
+          "source_sentence": "book, best, club. The best book club."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-04-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /t/（清爆破音 /t/）：先听示范发音，再录音跟读对比",
+      "symbol": "/t/",
+      "rule_title": "清爆破音 /t/",
+      "mouth_tip": "舌尖抵上齿龈后弹开送气，声带不振。",
+      "segments": [
+        "t",
+        "ime"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "time",
+          "phonetic": "/taɪm/",
+          "meaning": "时间"
+        },
+        {
+          "word": "test",
+          "phonetic": "/test/",
+          "meaning": "测验"
+        },
+        {
+          "word": "note",
+          "phonetic": "/nəʊt/",
+          "meaning": "笔记"
+        }
+      ],
+      "tts_text": "time, test, note. Take a note before the test.",
+      "vocab": [
+        {
+          "word": "time",
+          "phonetic": "/taɪm/",
+          "meaning": "时间",
+          "source_sentence": "time, test, note. Take a note before the test."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-04-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /d/（浊爆破音 /d/）：先听示范发音，再录音跟读对比",
+      "symbol": "/d/",
+      "rule_title": "浊爆破音 /d/",
+      "mouth_tip": "口型同 /t/，声带振动，避免拖带多余元音。",
+      "segments": [
+        "d",
+        "ay"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "day",
+          "phonetic": "/deɪ/",
+          "meaning": "天"
+        },
+        {
+          "word": "deep",
+          "phonetic": "/diːp/",
+          "meaning": "深的"
+        },
+        {
+          "word": "read",
+          "phonetic": "/riːd/",
+          "meaning": "阅读"
+        }
+      ],
+      "tts_text": "day, deep, read. Deep reading every day.",
+      "vocab": [
+        {
+          "word": "day",
+          "phonetic": "/deɪ/",
+          "meaning": "天",
+          "source_sentence": "day, deep, read. Deep reading every day."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-04-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /k/（清爆破音 /k/）：先听示范发音，再录音跟读对比",
+      "symbol": "/k/",
+      "rule_title": "清爆破音 /k/",
+      "mouth_tip": "舌后部抵软腭后爆破送气，声带不振。",
+      "segments": [
+        "k",
+        "ey"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "key",
+          "phonetic": "/kiː/",
+          "meaning": "钥匙；关键"
+        },
+        {
+          "word": "class",
+          "phonetic": "/klɑːs/",
+          "meaning": "课堂"
+        },
+        {
+          "word": "check",
+          "phonetic": "/tʃek/",
+          "meaning": "核对"
+        }
+      ],
+      "tts_text": "key, class, check. Check the key points in class.",
+      "vocab": [
+        {
+          "word": "key",
+          "phonetic": "/kiː/",
+          "meaning": "钥匙；关键",
+          "source_sentence": "key, class, check. Check the key points in class."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-04-i6",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɡ/（浊爆破音 /ɡ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɡ/",
+      "rule_title": "浊爆破音 /ɡ/",
+      "mouth_tip": "口型同 /k/，声带振动发出浑厚 /ɡ/。",
+      "segments": [
+        "g",
+        "oal"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "goal",
+          "phonetic": "/ɡəʊl/",
+          "meaning": "目标"
+        },
+        {
+          "word": "grade",
+          "phonetic": "/ɡreɪd/",
+          "meaning": "成绩"
+        },
+        {
+          "word": "big",
+          "phonetic": "/bɪɡ/",
+          "meaning": "大的"
+        }
+      ],
+      "tts_text": "goal, grade, big. Set a clear goal for a better grade.",
+      "vocab": [
+        {
+          "word": "goal",
+          "phonetic": "/ɡəʊl/",
+          "meaning": "目标",
+          "source_sentence": "goal, grade, big. Set a clear goal for a better grade."
+        }
+      ]
+    }
+  ]
+}

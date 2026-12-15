@@ -1,0 +1,30 @@
+{
+  "id": "toefl-speak-01",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "speaking",
+  "book": "四六级 / 雅思托福高分口语跟读",
+  "unit_order": 7,
+  "title": "TOEFL Independent Speaking：Group Study vs Studying Alone",
+  "subtitle": "托福独立口语 45 秒计时冲刺 · 开门见山主旨句 + 细节支撑",
+  "items": [
+    {
+      "id": "ts1-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读 15 秒准备后的强力破题句：",
+      "tts_text": "When preparing for demanding exams, I definitely prefer studying alone in a quiet room rather than joining a large group.",
+      "text": "When preparing for demanding exams, I definitely prefer studying alone in a quiet room rather than joining a large group.",
+      "translation": "在准备高难度考试时，我绝对更喜欢在安静房间里独自学习，而不是加入大团队。",
+      "vocab": []
+    },
+    {
+      "id": "ts1-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读具体论据支撑句：",
+      "tts_text": "Studying independently allows me to focus entirely on my weakest grammar points at my own pace.",
+      "text": "Studying independently allows me to focus entirely on my weakest grammar points at my own pace.",
+      "translation": "独立学习让我能够按照自己的节奏，把全部精力集中在最薄弱的语法点上。",
+      "vocab": []
+    }
+  ]
+}

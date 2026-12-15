@@ -1,0 +1,110 @@
+{
+  "id": "exam-grammar-02",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 2,
+  "title": "进阶语法 Unit 2：五大基本简单句型与长难句找主干",
+  "subtitle": "旋元佑单句逻辑 · SV / SVP / SVO / SVOO / SVOC · 剥离介词短语抓主谓一致",
+  "items": [
+    {
+      "id": "eg2-1",
+      "type": "grammar_lesson",
+      "prompt": "学会在长难句中剥离“介词短语/插入语”，锁定真正的主语和谓语动词",
+      "rule_title": "主干提取法：先划掉介词短语与双逗号插入语",
+      "explanation": "英文长句再长，核心骨架也离不开五种基本句型（SV / SVP / SVO / SVOO / SVOC）。介词短语（of/with/in/from...）永远不能作主语或谓语。",
+      "examples": [
+        {
+          "en": "The impact (of digital tools) (on young learners) remains debated.",
+          "cn": "数字工具对年轻学习者的影响仍存争议。",
+          "note": "主干仅：The impact remains debated. (SVP)"
+        },
+        {
+          "en": "Professor Lin, along with her assistants, conducts longitudinal studies.",
+          "cn": "林教授和她的助手们一起开展纵向研究。",
+          "note": "双逗号插入语不改变单数主语"
+        }
+      ],
+      "question": "找出主谓一致正确选项：A growing body of evidence from recent studies ___ that regular review beats cramming.",
+      "options": [
+        {
+          "id": "suggest",
+          "text": "suggest"
+        },
+        {
+          "id": "suggests",
+          "text": "suggests"
+        },
+        {
+          "id": "suggesting",
+          "text": "suggesting"
+        }
+      ],
+      "correct_option": "suggests",
+      "analysis": "划掉介词短语 of evidence 和 from recent studies 后，核心主语是单数 A growing body，谓语用单数 suggests。",
+      "formula": "Core = Subject (名词核心) + Finite Verb (唯一限定谓语) + Object / Complement",
+      "pitfall": "看到 studies 是复数就误选 suggest 是四六级最高频陷阱！务必先括号剥离 of / from 介词短语。",
+      "chunks": [
+        {
+          "text": "A growing body",
+          "role": "subject",
+          "label": "核心主语"
+        },
+        {
+          "text": "of evidence from recent studies",
+          "role": "modifier",
+          "label": "介词短语定语"
+        },
+        {
+          "text": "suggests",
+          "role": "verb",
+          "label": "主句谓语"
+        },
+        {
+          "text": "that regular review beats cramming.",
+          "role": "clause",
+          "label": "宾语从句"
+        }
+      ]
+    },
+    {
+      "id": "eg2-2",
+      "type": "grammar_lesson",
+      "prompt": "区分双宾语（SVOO）与宾语补足语（SVOC），写对雅思/托福高分句型",
+      "rule_title": "SVOO（给某人某物）vs SVOC（使某物变成某状态）",
+      "explanation": "判断方法：在后面两个成分之间加上 be 动词。如果语义通顺（如 the task is manageable），就是 SVOC 宾补结构；如果不通顺（如 students is feedback），就是 SVOO 双宾语。",
+      "examples": [
+        {
+          "en": "Spaced repetition makes vocabulary retention effortless.",
+          "cn": "间隔重复让词汇记忆变得轻松。",
+          "note": "retention is effortless → SVOC"
+        },
+        {
+          "en": "The mentor offered the candidate constructive feedback.",
+          "cn": "导师给了考生建设性反馈。",
+          "note": "candidate ≠ feedback → SVOO"
+        }
+      ],
+      "question": "选出符合 SVOC 结构的地道表达：Consistent listening practice will make complex lectures much easier ___.",
+      "options": [
+        {
+          "id": "understand",
+          "text": "understand"
+        },
+        {
+          "id": "to understand",
+          "text": "to understand"
+        },
+        {
+          "id": "understanding",
+          "text": "understanding"
+        }
+      ],
+      "correct_option": "to understand",
+      "analysis": "make + 宾语 + adj. + to do 是高频 SVOC 句型，不定式用主动形式表被动含义（easier to understand）。",
+      "formula": "SVOC: make / find / consider / keep + O + (adj. / n. / to do / doing / done)",
+      "pitfall": "雅思写作常写 make students can understand（双谓语错误！），应改为 make it easier for students to understand。"
+    }
+  ]
+}

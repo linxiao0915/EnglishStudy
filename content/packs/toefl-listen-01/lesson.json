@@ -1,0 +1,47 @@
+{
+  "id": "toefl-listen-01",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 8,
+  "title": "TOEFL Lecture：Cognitive Psychology & The Testing Effect",
+  "subtitle": "托福心理学课堂讲座 · 为什么主动自测远胜于反复重读笔记",
+  "items": [
+    {
+      "id": "tl1-p1",
+      "type": "passage_tap_word",
+      "prompt": "托福心理学高频考点“测试效应（Testing Effect）”精听：",
+      "tts_text": "Many undergraduates mistakenly assume that highlighting textbooks repeatedly guarantees mastery of complex concepts. Cognitive experiments consistently demonstrate that retrieving information from memory strengthens neural pathways far more effectively than passive rereading.",
+      "sentences": [
+        {
+          "id": "tl1-p1-s1",
+          "text": "Many undergraduates mistakenly assume that highlighting textbooks repeatedly guarantees mastery of complex concepts.",
+          "translation": "许多本科生误以为反复在课本上划重点就能保证掌握复杂概念。"
+        },
+        {
+          "id": "tl1-p1-s2",
+          "text": "Cognitive experiments consistently demonstrate that retrieving information from memory strengthens neural pathways far more effectively than passive rereading.",
+          "translation": "认知实验一致表明，从记忆中主动提取信息比被动重读能更有效地强化神经通路。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "retrieve",
+          "phonetic": "/rɪˈtriːv/",
+          "meaning": "v. 检索；提取；找回",
+          "source_sentence": "Retrieving information strengthens neural pathways."
+        }
+      ]
+    },
+    {
+      "id": "tl1-d1",
+      "type": "dictation",
+      "prompt": "托福学术长句逐词听写：",
+      "tts_text": "Retrieving information from memory strengthens neural pathways effectively.",
+      "answer_text": "Retrieving information from memory strengthens neural pathways effectively.",
+      "translation": "从记忆中提取信息能有效强化神经通路。",
+      "vocab": []
+    }
+  ]
+}

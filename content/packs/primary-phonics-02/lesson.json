@@ -1,0 +1,51 @@
+{
+  "id": "primary-phonics-02",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "phonetics",
+  "unit_order": 2,
+  "title": "自然拼读 Unit 2：魔法 e（a_e / i_e / o_e）长元音规律",
+  "subtitle": "Magic E 规则 · 长短元音对比 · 跟读录音",
+  "items": [
+    {
+      "id": "pp2-1",
+      "type": "phonics_card",
+      "prompt": "记住“魔法 e”口诀：词尾不发音的 e 会让前面的元音字母读出自己的字母名！",
+      "symbol": "a_e → /eɪ/",
+      "rule_title": "Magic E：a_e 发字母 A 的本音 /eɪ/",
+      "mouth_tip": "对比 cap (/æ/) 与 cape (/eɪ/)：加上词尾静音 e 后，a 从短促 /æ/ 变成滑动双元音 /eɪ/。",
+      "segments": ["c", "a", "k", "e"],
+      "highlight_index": 1,
+      "examples": [
+        { "word": "cake", "phonetic": "/keɪk/", "meaning": "蛋糕" },
+        { "word": "name", "phonetic": "/neɪm/", "meaning": "名字" },
+        { "word": "make", "phonetic": "/meɪk/", "meaning": "制作" }
+      ],
+      "tts_text": "cake, name, make. Let us make a birthday cake.",
+      "audio": "audio/pp2-1.mp3",
+      "vocab": [
+        { "word": "cake", "phonetic": "/keɪk/", "meaning": "n. 蛋糕", "source_sentence": "Let us make a birthday cake." }
+      ]
+    },
+    {
+      "id": "pp2-2",
+      "type": "phonics_card",
+      "prompt": "学习 i_e 与 o_e 魔法 e 规律，做到见词直接拼读",
+      "symbol": "i_e → /aɪ/ · o_e → /əʊ/",
+      "rule_title": "Magic E：i_e 与 o_e 长元音",
+      "mouth_tip": "词尾 e 不发音，前面的 i 读 /aɪ/（如 bike, kite），o 读 /əʊ/（如 home, nose）。",
+      "segments": ["b", "i", "k", "e"],
+      "highlight_index": 1,
+      "examples": [
+        { "word": "bike", "phonetic": "/baɪk/", "meaning": "自行车" },
+        { "word": "kite", "phonetic": "/kaɪt/", "meaning": "风筝" },
+        { "word": "home", "phonetic": "/həʊm/", "meaning": "家" }
+      ],
+      "tts_text": "bike, kite, home. I ride my bike home with a kite.",
+      "audio": "audio/pp2-2.mp3",
+      "vocab": [
+        { "word": "kite", "phonetic": "/kaɪt/", "meaning": "n. 风筝", "source_sentence": "I ride my bike home with a kite." }
+      ]
+    }
+  ]
+}

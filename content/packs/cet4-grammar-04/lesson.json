@@ -1,0 +1,75 @@
+{
+  "id": "cet4-grammar-04",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 4,
+  "title": "四级语法 Unit 4：非谓语动词三剑客（doing / done / to do）",
+  "subtitle": "主动用 V-ing · 被动完成用 V-ed · 目的将来用 to V",
+  "items": [
+    {
+      "id": "c4g4-1",
+      "type": "grammar_lesson",
+      "prompt": "通过逻辑主语秒判分词作状语的主被动",
+      "rule_title": "分词作状语黄金法则",
+      "explanation": "看逗号后面的主句主语：主句主语是动作发出者用 V-ing；是动作承受者用过去分词 V-ed。",
+      "examples": [
+        {
+          "en": "Seen from the hilltop, the lake looks like a mirror.",
+          "cn": "从山顶看，湖面宛如明镜。",
+          "note": "the lake 是被看 → Seen"
+        }
+      ],
+      "question": "选出正确形式：___ with traditional textbooks, interactive platforms offer instant audio feedback.",
+      "options": [
+        {
+          "id": "Comparing",
+          "text": "Comparing"
+        },
+        {
+          "id": "Compared",
+          "text": "Compared"
+        },
+        {
+          "id": "To compare",
+          "text": "To compare"
+        }
+      ],
+      "correct_option": "Compared",
+      "analysis": "主句主语 interactive platforms 是『被拿来与传统教材比较』，固定用 Compared with。",
+      "formula": "Compared with A, B + 谓语...（与 A 相比，B……）"
+    },
+    {
+      "id": "c4g4-2",
+      "type": "grammar_lesson",
+      "prompt": "区分不定式作目的状语与出乎意料的结果",
+      "rule_title": "to do / in order to do 与 only to do",
+      "explanation": "句首 To do... 表目的（为了……）；句尾 only to do... 表出乎意料的结果（结果却……）。",
+      "examples": [
+        {
+          "en": "To reduce plastic waste, the cafeteria introduced reusable cups.",
+          "cn": "为了减少塑料垃圾，食堂引入了可重复使用水杯。",
+          "note": "句首 To reduce 表目的"
+        }
+      ],
+      "question": "选出正确填空：___ accuracy in listening, learners should shadow native audio daily.",
+      "options": [
+        {
+          "id": "Improve",
+          "text": "Improve"
+        },
+        {
+          "id": "To improve",
+          "text": "To improve"
+        },
+        {
+          "id": "Improved",
+          "text": "Improved"
+        }
+      ],
+      "correct_option": "To improve",
+      "analysis": "逗号后已有完整主谓句 learners should shadow...，句首用不定式 To improve 作目的状语。"
+    }
+  ]
+}

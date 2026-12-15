@@ -1,0 +1,88 @@
+{
+  "id": "exam-grammar-03",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 3,
+  "title": "进阶语法 Unit 3：16 种时态底层矩阵与学术被动语态",
+  "subtitle": "时间（过/现/将/过将）× 状态（一般/进行/完成/完成进行）· 考场高频 8 大时态",
+  "items": [
+    {
+      "id": "eg3-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握完成时核心视角：站在“参照时间点”回头看之前发生的动作",
+      "rule_title": "现在完成时（have done）vs 过去完成时（had done）",
+      "explanation": "时态 = 时间轴位置 × 动作状态。since + 过去时间点连接过去与现在，用现在完成时；by the time + 过去动作，表示“在过去某点之前已完成”，用过去完成时 had done。",
+      "examples": [
+        {
+          "en": "By the time the exam began, she had finished three mock papers.",
+          "cn": "到考试开始时，她已经做完了三套模拟卷。",
+          "note": "过去的过去 → had finished"
+        },
+        {
+          "en": "Since 2020, remote education has reshaped university classrooms.",
+          "cn": "自2020年以来，远程教育重塑了大学课堂。",
+          "note": "持续至今 → has reshaped"
+        }
+      ],
+      "question": "选出最佳选项：Since the platform launched last year, thousands of learners ___ their vocabulary daily.",
+      "options": [
+        {
+          "id": "review",
+          "text": "review"
+        },
+        {
+          "id": "reviewed",
+          "text": "reviewed"
+        },
+        {
+          "id": "have reviewed",
+          "text": "have reviewed"
+        }
+      ],
+      "correct_option": "have reviewed",
+      "analysis": "Since + 过去时间从句表示从过去持续到现在，主句必须用现在完成时 have reviewed。",
+      "formula": "现在完成: have/has + done | 过去完成: had + done | 将来完成: will have + done",
+      "pitfall": "看到 last year 就误选一般过去时 reviewed！last year 在 since 从句里，主句动作一直持续到现在。"
+    },
+    {
+      "id": "eg3-2",
+      "type": "grammar_lesson",
+      "prompt": "区分完成进行时（have been doing）与学术写作客观被动语态",
+      "rule_title": "现在完成进行时（强调动作仍在进行）与学术被动句（be + done）",
+      "explanation": "have been doing 强调从过去开始、一直持续到现在且尚未停止的动作；雅思/托福学术写作中，当动作执行者不重要或需保持客观时，优先使用被动语态（has been widely recognized that...）。",
+      "examples": [
+        {
+          "en": "Scientists have been monitoring Arctic ice loss for decades.",
+          "cn": "几十年来科学家一直在监测北极冰层融化。",
+          "note": "至今仍在持续 → have been doing"
+        },
+        {
+          "en": "It has been widely acknowledged that early phonics aids reading.",
+          "cn": "人们普遍认为早期自然拼读有助于阅读。",
+          "note": "学术客观被动句"
+        }
+      ],
+      "question": "选出最佳选项：Over the past decade, significant progress ___ in automated speech recognition.",
+      "options": [
+        {
+          "id": "made",
+          "text": "made"
+        },
+        {
+          "id": "has made",
+          "text": "has made"
+        },
+        {
+          "id": "has been made",
+          "text": "has been made"
+        }
+      ],
+      "correct_option": "has been made",
+      "analysis": "Over the past decade 对应现在完成时，且主语 progress 与 make 为被动关系（被取得进展），故用 has been made。",
+      "formula": "完成被动: have/has + been + done | 情态被动: should/must/can + be + done",
+      "pitfall": "千万别把无生命的抽象名词（progress / measures / efforts）写成主动语态 has made！"
+    }
+  ]
+}

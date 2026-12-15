@@ -1,0 +1,113 @@
+{
+  "id": "cet4-campus-01",
+  "version": "1.0.1",
+  "stage": "cet4",
+  "module": "listening",
+  "unit_order": 1,
+  "title": "四级精听 Unit 1：Campus Library & Digital Reading",
+  "subtitle": "原创短文重点词点读 · 单句跟读 · 短句听写",
+  "items": [
+    {
+      "id": "cet4-p1",
+      "type": "passage_tap_word",
+      "prompt": "点击高亮重点词查看人工校对释义并一键收藏到生词本，支持逐句播放离线原声",
+      "tts_text": "Many university libraries now balance quiet print collections with flexible digital study zones. Students often reserve online resources before exams to improve reading efficiency.",
+      "audio": "audio/cet4-p1.mp3",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Many university libraries now balance quiet print collections with flexible digital study zones.",
+          "translation": "如今许多大学图书馆在安静的纸质馆藏与灵活的数字学习区之间寻求平衡。"
+        },
+        {
+          "id": "s2",
+          "text": "Students often reserve online resources before exams to improve reading efficiency.",
+          "translation": "学生们常在考前预约线上资源以提高阅读效率。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "balance",
+          "phonetic": "/ˈbæləns/",
+          "meaning": "v. 权衡；使保持平衡",
+          "source_sentence": "Many university libraries now balance quiet print collections with flexible digital study zones."
+        },
+        {
+          "word": "flexible",
+          "phonetic": "/ˈfleksəbl/",
+          "meaning": "adj. 灵活的；可变通的",
+          "source_sentence": "Many university libraries now balance quiet print collections with flexible digital study zones."
+        },
+        {
+          "word": "reserve",
+          "phonetic": "/rɪˈzɜːrv/",
+          "meaning": "v. 预订；预约",
+          "source_sentence": "Students often reserve online resources before exams to improve reading efficiency."
+        },
+        {
+          "word": "efficiency",
+          "phonetic": "/ɪˈfɪʃnsi/",
+          "meaning": "n. 效率；效能",
+          "source_sentence": "Students often reserve online resources before exams to improve reading efficiency."
+        }
+      ]
+    },
+    {
+      "id": "cet4-s1",
+      "type": "sentence_shadow",
+      "prompt": "单句精听与跟读：注意重音与断句，录音回听对比原声",
+      "text": "A healthy balance between screen time and deep reading helps students stay focused.",
+      "translation": "在屏幕时间与深度阅读之间保持健康平衡有助于学生集中注意力。",
+      "tts_text": "A healthy balance between screen time and deep reading helps students stay focused.",
+      "audio": "audio/cet4-s1.mp3",
+      "vocab": [
+        {
+          "word": "balance",
+          "phonetic": "/ˈbæləns/",
+          "meaning": "n. 平衡；均衡（注意与上文动词用法区分）",
+          "source_sentence": "A healthy balance between screen time and deep reading helps students stay focused."
+        },
+        {
+          "word": "focused",
+          "phonetic": "/ˈfəʊkəst/",
+          "meaning": "adj. 专注的；注意力集中的",
+          "source_sentence": "A healthy balance between screen time and deep reading helps students stay focused."
+        }
+      ]
+    },
+    {
+      "id": "cet4-d1",
+      "type": "dictation",
+      "prompt": "短句听写：播放音频并完整写出英文句子（忽略大小写与末尾标点差异）",
+      "tts_text": "Students often reserve online resources before exams.",
+      "audio": "audio/cet4-d1.mp3",
+      "answer_text": "Students often reserve online resources before exams.",
+      "translation": "学生们常在考前预约线上资源。",
+      "vocab": [
+        {
+          "word": "resources",
+          "phonetic": "/rɪˈsɔːrsɪz/",
+          "meaning": "n. 资源；资料",
+          "source_sentence": "Students often reserve online resources before exams."
+        }
+      ]
+    },
+    {
+      "id": "cet4-d2",
+      "type": "dictation",
+      "prompt": "短句听写：播放音频并完整写出英文句子",
+      "tts_text": "Digital tools can improve reading efficiency.",
+      "audio": "audio/cet4-d2.mp3",
+      "answer_text": "Digital tools can improve reading efficiency.",
+      "translation": "数字工具能够提高阅读效率。",
+      "vocab": [
+        {
+          "word": "improve",
+          "phonetic": "/ɪmˈpruːv/",
+          "meaning": "v. 提高；改善",
+          "source_sentence": "Digital tools can improve reading efficiency."
+        }
+      ]
+    }
+  ]
+}

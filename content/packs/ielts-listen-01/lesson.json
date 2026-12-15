@@ -1,0 +1,47 @@
+{
+  "id": "ielts-listen-01",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 6,
+  "title": "IELTS Listening Section 2： Botanical Garden Audio Tour",
+  "subtitle": "雅思生活场景导览 · 方位、开放时间与设施细节定位",
+  "items": [
+    {
+      "id": "il1-p1",
+      "type": "passage_tap_word",
+      "prompt": "模拟雅思 Section 2 独白导览，建议先用 1.2x 倍速盲听训练抗压感：",
+      "tts_text": "Welcome to the Royal Botanical Conservatory, which houses over three thousand rare tropical plant species. Visitors are advised to start from the medicinal herb pavilion on the east wing before heading toward the glass dome.",
+      "sentences": [
+        {
+          "id": "il1-p1-s1",
+          "text": "Welcome to the Royal Botanical Conservatory, which houses over three thousand rare tropical plant species.",
+          "translation": "欢迎来到皇家植物温室，这里收藏了三千多种珍稀热带植物。"
+        },
+        {
+          "id": "il1-p1-s2",
+          "text": "Visitors are advised to start from the medicinal herb pavilion on the east wing before heading toward the glass dome.",
+          "translation": "建议游客先从东翼的药用草本馆开始参观，随后前往玻璃穹顶。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "conservatory",
+          "phonetic": "/kənˈsɜːvətri/",
+          "meaning": "n. 温室；音乐学院",
+          "source_sentence": "Welcome to the Royal Botanical Conservatory."
+        }
+      ]
+    },
+    {
+      "id": "il1-d1",
+      "type": "dictation",
+      "prompt": "雅思高频考点句逐词听写：",
+      "tts_text": "Visitors are advised to start from the east wing.",
+      "answer_text": "Visitors are advised to start from the east wing.",
+      "translation": "建议游客从东翼开始参观。",
+      "vocab": []
+    }
+  ]
+}

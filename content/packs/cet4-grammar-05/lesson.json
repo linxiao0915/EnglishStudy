@@ -1,0 +1,74 @@
+{
+  "id": "cet4-grammar-05",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 5,
+  "title": "四级语法 Unit 5：定语从句与『介词 + which/whom』精讲",
+  "subtitle": "关系代词 vs 关系副词 · 非限制性定语从句指代整句",
+  "items": [
+    {
+      "id": "c4g5-1",
+      "type": "grammar_lesson",
+      "prompt": "判断定语从句选 which 还是 where",
+      "rule_title": "看从句内部是否缺主语或宾语",
+      "explanation": "先行词是地点名词时，若从句缺主语或宾语仍用 which/that；若从句主谓宾完整、只缺地点状语才用 where（= in/at which）。",
+      "examples": [
+        {
+          "en": "This is the museum which we visited last month.",
+          "cn": "这就是我们上个月参观的博物馆。",
+          "note": "visited 缺宾语 → which"
+        }
+      ],
+      "question": "选出正确关系词：Students prefer study spaces ___ they can discuss projects quietly.",
+      "options": [
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "where",
+          "text": "where"
+        },
+        {
+          "id": "what",
+          "text": "what"
+        }
+      ],
+      "correct_option": "where",
+      "analysis": "从句 they can discuss projects 主谓宾完整，缺地点状语『在那些空间里』，故用 where。"
+    },
+    {
+      "id": "c4g5-2",
+      "type": "grammar_lesson",
+      "prompt": "用『, which...』替代碎句提升四级作文档次",
+      "rule_title": "which 引导非限制性定语从句指代前面整件事",
+      "explanation": "逗号后用 which（绝不能用 that）指代前面整个主句所述事实，常译为『这一点……』。",
+      "examples": [
+        {
+          "en": "More commuters choose subways, which eases rush-hour traffic.",
+          "cn": "更多通勤者选择地铁，这缓解了高峰交通。",
+          "note": ", which 指代前面整句"
+        }
+      ],
+      "question": "选出正确连接词：Daily review strengthens long-term memory, ___ has been confirmed by cognitive tests.",
+      "options": [
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "what",
+          "text": "what"
+        }
+      ],
+      "correct_option": "which",
+      "analysis": "逗号后非限制性定语从句指代前文整句内容，只能用 which（或 as），不能用 that 或 what。"
+    }
+  ]
+}

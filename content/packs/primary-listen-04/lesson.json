@@ -1,0 +1,52 @@
+{
+  "id": "primary-listen-04",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "listening",
+  "book": "小学情景三阶精听 6 讲",
+  "unit_order": 4,
+  "title": "小学情景听力 Unit 4：At the City Zoo（动物朋友）",
+  "subtitle": "动物特征描述与方位表达精听",
+  "items": [
+    {
+      "id": "pl4-p1",
+      "type": "passage_tap_word",
+      "prompt": "先盲听动物特征描述，再逐句跟读理解：",
+      "tts_text": "Look at the tall giraffe near the green trees. It has a very long neck and eats fresh leaves. The cute pandas are eating bamboo slowly under the sun.",
+      "sentences": [
+        {
+          "id": "pl4-p1-s1",
+          "text": "Look at the tall giraffe near the green trees.",
+          "translation": "看绿树旁那只高高的长颈鹿。"
+        },
+        {
+          "id": "pl4-p1-s2",
+          "text": "It has a very long neck and eats fresh leaves.",
+          "translation": "它有长长的脖子，吃新鲜的树叶。"
+        },
+        {
+          "id": "pl4-p1-s3",
+          "text": "The cute pandas are eating bamboo slowly under the sun.",
+          "translation": "可爱的熊猫正在阳光下慢慢吃竹子。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "giraffe",
+          "phonetic": "/dʒəˈrɑːf/",
+          "meaning": "n. 长颈鹿",
+          "source_sentence": "Look at the tall giraffe."
+        }
+      ]
+    },
+    {
+      "id": "pl4-d1",
+      "type": "dictation",
+      "prompt": "听音逐词听写：",
+      "tts_text": "The cute pandas are eating bamboo.",
+      "answer_text": "The cute pandas are eating bamboo.",
+      "translation": "可爱的熊猫正在吃竹子。",
+      "vocab": []
+    }
+  ]
+}

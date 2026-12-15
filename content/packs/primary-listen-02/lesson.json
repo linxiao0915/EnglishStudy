@@ -1,0 +1,59 @@
+{
+  "id": "primary-listen-02",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "listening",
+  "book": "小学情景三阶精听 6 讲",
+  "unit_order": 2,
+  "title": "小学情景听力 Unit 2：My Warm Family（我的家庭）",
+  "subtitle": "三阶精听（盲听 → 英文 → 双语）+ 逐词听写家庭成员与职业",
+  "items": [
+    {
+      "id": "pl2-p1",
+      "type": "passage_tap_word",
+      "prompt": "先盲听两遍短文，再切换查看英文字幕，点击任意不认识的单词即可查词：",
+      "tts_text": "There are four people in my happy family. My father is a doctor and he works in a busy hospital. My mother is an English teacher who loves reading stories.",
+      "sentences": [
+        {
+          "id": "pl2-p1-s1",
+          "text": "There are four people in my happy family.",
+          "translation": "我幸福的家里有四口人。"
+        },
+        {
+          "id": "pl2-p1-s2",
+          "text": "My father is a doctor and he works in a busy hospital.",
+          "translation": "我爸爸是一名医生，他在一家繁忙的医院工作。"
+        },
+        {
+          "id": "pl2-p1-s3",
+          "text": "My mother is an English teacher who loves reading stories.",
+          "translation": "我妈妈是一名喜欢读故事的英语老师。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "hospital",
+          "phonetic": "/ˈhɒspɪtl/",
+          "meaning": "n. 医院",
+          "source_sentence": "He works in a busy hospital."
+        }
+      ]
+    },
+    {
+      "id": "pl2-d1",
+      "type": "dictation",
+      "prompt": "听录音，在词槽中逐词敲出你听到的句子：",
+      "tts_text": "My mother is an English teacher.",
+      "answer_text": "My mother is an English teacher.",
+      "translation": "我的妈妈是一名英语老师。",
+      "vocab": [
+        {
+          "word": "teacher",
+          "phonetic": "/ˈtiːtʃər/",
+          "meaning": "n. 老师",
+          "source_sentence": "My mother is an English teacher."
+        }
+      ]
+    }
+  ]
+}

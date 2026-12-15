@@ -1,0 +1,126 @@
+{
+  "id": "ielts-read-01",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 3,
+  "title": "IELTS Academic Reading：Rewilding Peatlands & Carbon Sequestration",
+  "subtitle": "雅思学术阅读 Passage 2 难度 · 生态修复机制与科研观点核对",
+  "items": [
+    {
+      "id": "ir1-1",
+      "type": "reading_comprehension",
+      "prompt": "雅思学术阅读定位训练（限时 9 分钟），点击任意生词可即时查看 77 万词 ECDICT 柯林斯星级释义：",
+      "time_limit_sec": 540,
+      "tts_text": "Although tropical rainforests dominate public discussions of climate mitigation, northern peatlands store twice as much carbon as all the world's forests combined. For centuries, landowners drained these waterlogged bogs through deep trenches to create pasture and harvest peat for fuel. Once exposed to oxygen, however, dried peat decomposes rapidly, transforming an ancient carbon sink into a persistent source of greenhouse gases. Ecologists in Scotland are now blocking drainage ditches with timber dams to raise water tables and reintroduce sphagnum moss. While full ecological recovery spans decades, re-wetting halts carbon leakage almost immediately and buffers downstream villages against flash floods.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Although tropical rainforests dominate public discussions of climate mitigation, northern peatlands store twice as much carbon as all the world's forests combined.",
+          "translation": "尽管热带雨林在气候缓解的公共讨论中占据主导地位，但北方泥炭地储存的碳量是全球所有森林总和的两倍。"
+        },
+        {
+          "id": "s2",
+          "text": "For centuries, landowners drained these waterlogged bogs through deep trenches to create pasture and harvest peat for fuel.",
+          "translation": "几个世纪以来，土地所有者通过深沟排干这些积水沼泽，以开辟牧场并开采泥炭作为燃料。"
+        },
+        {
+          "id": "s3",
+          "text": "Once exposed to oxygen, however, dried peat decomposes rapidly, transforming an ancient carbon sink into a persistent source of greenhouse gases.",
+          "translation": "然而一旦暴露在氧气中，干涸的泥炭会迅速分解，使古老的碳汇逆转为持续释放温室气体的排放源。"
+        },
+        {
+          "id": "s4",
+          "text": "Ecologists in Scotland are now blocking drainage ditches with timber dams to raise water tables and reintroduce sphagnum moss.",
+          "translation": "苏格兰生态学家如今正用木坝封堵排水沟，以抬升地下水位并重新引入泥炭藓。"
+        },
+        {
+          "id": "s5",
+          "text": "While full ecological recovery spans decades, re-wetting halts carbon leakage almost immediately and buffers downstream villages against flash floods.",
+          "translation": "尽管完整的生态恢复需要数十年，但重新蓄水几乎能立即止住碳泄漏，并为下游村庄缓冲山洪风险。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "数据对比题",
+          "stem": "How do northern peatlands compare with global forests in terms of carbon storage?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They hold roughly half the carbon of tropical rainforests."
+            },
+            {
+              "id": "B",
+              "text": "They contain double the carbon stored in all forests worldwide."
+            },
+            {
+              "id": "C",
+              "text": "They absorb carbon only during warm summer months."
+            },
+            {
+              "id": "D",
+              "text": "They lost all stored carbon prior to the industrial era."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s1",
+          "analysis": "第 1 句 `store twice as much carbon as all the world's forests combined` 对应 B `double the carbon`。"
+        },
+        {
+          "id": "q2",
+          "category": "机制原理题",
+          "stem": "What triggers drained peatlands to release greenhouse gases?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Contact with oxygen causes dried peat to break down rapidly."
+            },
+            {
+              "id": "B",
+              "text": "Excessive growth of sphagnum moss consumes soil nutrients."
+            },
+            {
+              "id": "C",
+              "text": "Timber dams trap warm water during winter storms."
+            },
+            {
+              "id": "D",
+              "text": "Downstream flash floods wash mineral layers away."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句 `Once exposed to oxygen, however, dried peat decomposes rapidly...` 明确说明接触氧气导致干泥炭分解排碳。"
+        },
+        {
+          "id": "q3",
+          "category": "双重效益题",
+          "stem": "Besides stopping carbon leakage, what immediate benefit does re-wetting provide?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It produces cheap timber for nearby highland farms."
+            },
+            {
+              "id": "B",
+              "text": "It completes full biodiversity restoration within one year."
+            },
+            {
+              "id": "C",
+              "text": "It reduces sudden flooding risks for communities downstream."
+            },
+            {
+              "id": "D",
+              "text": "It expands dry grazing pasture for livestock."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句 `buffers downstream villages against flash floods` 同义替换选项 C。"
+        }
+      ]
+    }
+  ]
+}

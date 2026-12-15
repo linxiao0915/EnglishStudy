@@ -1,0 +1,92 @@
+{
+  "id": "primary-reading-lab-01",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "reading",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "小学 · A Bell in the Garden",
+  "subtitle": "原创分级短文 · 证据定位与推理",
+  "items": [
+    {
+      "id": "primary-lab-r1",
+      "type": "reading_comprehension",
+      "prompt": "读完短文，找到能支持你选择的那句话。",
+      "time_limit_sec": 150,
+      "tts_text": "Mia hears a little bell in the garden. Is it her cat, Bean? No, Bean is asleep on a chair. Mia looks up and sees a small bell on a red string. When the wind blows, the bell sings again.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Mia hears a little bell in the garden.",
+          "translation": "米娅听见花园里有轻轻的铃声。"
+        },
+        {
+          "id": "s2",
+          "text": "Is it her cat, Bean?",
+          "translation": "是她的猫豆豆吗？"
+        },
+        {
+          "id": "s3",
+          "text": "No, Bean is asleep on a chair.",
+          "translation": "不是，豆豆在椅子上睡觉。"
+        },
+        {
+          "id": "s4",
+          "text": "Mia looks up and sees a small bell on a red string.",
+          "translation": "米娅抬头看见一根红绳上挂着一只小铃铛。"
+        },
+        {
+          "id": "s5",
+          "text": "When the wind blows, the bell sings again.",
+          "translation": "风一吹，铃铛又唱起了歌。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "细节",
+          "stem": "Where is Bean?",
+          "options": [
+            {
+              "id": "A",
+              "text": "On a chair."
+            },
+            {
+              "id": "B",
+              "text": "In a tree."
+            },
+            {
+              "id": "C",
+              "text": "Under a box."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s3",
+          "analysis": "asleep on a chair 指豆豆在椅子上睡觉。"
+        },
+        {
+          "id": "q2",
+          "category": "推理",
+          "stem": "What makes the bell sing?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mia."
+            },
+            {
+              "id": "B",
+              "text": "The wind."
+            },
+            {
+              "id": "C",
+              "text": "Bean."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "风吹来时铃铛再次响起。"
+        }
+      ]
+    }
+  ]
+}

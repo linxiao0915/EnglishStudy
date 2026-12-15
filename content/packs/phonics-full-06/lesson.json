@@ -1,0 +1,131 @@
+{
+  "id": "phonics-full-06",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "phonetics",
+  "book": "自然拼读 16 大类全集",
+  "unit_order": 6,
+  "title": "自然拼读 Unit 6：R 控制元音（ar / er / ir / or / ur）与双元音",
+  "subtitle": "Bossy R 规律 · 见到元音+r 整体拼读",
+  "items": [
+    {
+      "id": "phonics-full-06-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 ar / or → /ɑː/ · /ɔː/（Bossy R：ar 与 or）：先听示范发音，再录音跟读对比",
+      "symbol": "ar / or → /ɑː/ · /ɔː/",
+      "rule_title": "Bossy R：ar 与 or",
+      "mouth_tip": "r 在元音后面会改变元音发音：ar 读 /ɑː/，or 读 /ɔː/。",
+      "segments": [
+        "st",
+        "ar"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "star",
+          "phonetic": "/stɑː/",
+          "meaning": "星星"
+        },
+        {
+          "word": "park",
+          "phonetic": "/pɑːk/",
+          "meaning": "公园"
+        },
+        {
+          "word": "fork",
+          "phonetic": "/fɔːk/",
+          "meaning": "叉子"
+        }
+      ],
+      "tts_text": "star, park, fork. Look at the bright star in the park.",
+      "vocab": [
+        {
+          "word": "star",
+          "phonetic": "/stɑː/",
+          "meaning": "星星",
+          "source_sentence": "star, park, fork. Look at the bright star in the park."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-06-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 er / ir / ur → /ɜː/（Bossy R：er / ir / ur 三兄弟）：先听示范发音，再录音跟读对比",
+      "symbol": "er / ir / ur → /ɜː/",
+      "rule_title": "Bossy R：er / ir / ur 三兄弟",
+      "mouth_tip": "er、ir、ur 经常发同一个长卷舌音 /ɜː/。",
+      "segments": [
+        "b",
+        "ir",
+        "d"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "bird",
+          "phonetic": "/bɜːd/",
+          "meaning": "小鸟"
+        },
+        {
+          "word": "girl",
+          "phonetic": "/ɡɜːl/",
+          "meaning": "女孩"
+        },
+        {
+          "word": "nurse",
+          "phonetic": "/nɜːs/",
+          "meaning": "护士"
+        }
+      ],
+      "tts_text": "bird, girl, nurse. The girl sees a little bird.",
+      "vocab": [
+        {
+          "word": "bird",
+          "phonetic": "/bɜːd/",
+          "meaning": "小鸟",
+          "source_sentence": "bird, girl, nurse. The girl sees a little bird."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-06-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 oi/oy · ou/ow（双元音拼读组合）：先听示范发音，再录音跟读对比",
+      "symbol": "oi/oy · ou/ow",
+      "rule_title": "双元音拼读组合",
+      "mouth_tip": "oi/oy 发 /ɔɪ/（boy, coin），ou/ow 常发 /aʊ/（house, cow）。",
+      "segments": [
+        "h",
+        "ou",
+        "se"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "house",
+          "phonetic": "/haʊs/",
+          "meaning": "房子"
+        },
+        {
+          "word": "cow",
+          "phonetic": "/kaʊ/",
+          "meaning": "奶牛"
+        },
+        {
+          "word": "toy",
+          "phonetic": "/tɔɪ/",
+          "meaning": "玩具"
+        }
+      ],
+      "tts_text": "house, cow, toy. A toy cow in the house.",
+      "vocab": [
+        {
+          "word": "house",
+          "phonetic": "/haʊs/",
+          "meaning": "房子",
+          "source_sentence": "house, cow, toy. A toy cow in the house."
+        }
+      ]
+    }
+  ]
+}

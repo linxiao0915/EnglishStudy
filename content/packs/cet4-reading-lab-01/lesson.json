@@ -1,0 +1,97 @@
+{
+  "id": "cet4-reading-lab-01",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "reading",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "四级 · A Library After Dark",
+  "subtitle": "原创分级短文 · 证据定位与推理",
+  "items": [
+    {
+      "id": "cet4-lab-r1",
+      "type": "reading_comprehension",
+      "prompt": "读完短文，找到能支持你选择的那句话。",
+      "time_limit_sec": 240,
+      "tts_text": "The town library used to close at five, just as many residents were leaving work. For one month, the library stayed open until eight on Wednesdays instead of opening on Monday mornings. The change cost nothing extra because the total number of staff hours remained the same. Evening visitors borrowed fewer books than expected, but every desk was occupied. In a short survey, most visitors said they had come for a quiet place to study. The director now plans to count desk use as well as loans when reviewing the trial.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The town library used to close at five, just as many residents were leaving work.",
+          "translation": "镇图书馆以前五点关门，那时许多居民才刚下班。"
+        },
+        {
+          "id": "s2",
+          "text": "For one month, the library stayed open until eight on Wednesdays instead of opening on Monday mornings.",
+          "translation": "图书馆试行了一个月，周三延长开放至晚上八点，周一上午不再开放。"
+        },
+        {
+          "id": "s3",
+          "text": "The change cost nothing extra because the total number of staff hours remained the same.",
+          "translation": "员工的总工时不变，因此调整没有增加费用。"
+        },
+        {
+          "id": "s4",
+          "text": "Evening visitors borrowed fewer books than expected, but every desk was occupied.",
+          "translation": "晚间借书量低于预期，座位却坐得满满的。"
+        },
+        {
+          "id": "s5",
+          "text": "In a short survey, most visitors said they had come for a quiet place to study.",
+          "translation": "简短调查中，大多数人说他们想找个安静的地方学习。"
+        },
+        {
+          "id": "s6",
+          "text": "The director now plans to count desk use as well as loans when reviewing the trial.",
+          "translation": "馆长打算评估试行效果时既看借书量，也看座位使用情况。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "原因",
+          "stem": "Why did longer Wednesday hours cost nothing extra?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Volunteers covered shifts."
+            },
+            {
+              "id": "B",
+              "text": "Staff worked the same total hours."
+            },
+            {
+              "id": "C",
+              "text": "Visitors paid a fee."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "开放时间重新分配，员工总工时不变。"
+        },
+        {
+          "id": "q2",
+          "category": "推理",
+          "stem": "What might loan figures alone fail to show?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The price of books."
+            },
+            {
+              "id": "B",
+              "text": "Staff training needs."
+            },
+            {
+              "id": "C",
+              "text": "Demand for study space."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s5",
+          "analysis": "许多读者主要来这里自习，借书量不能体现这部分需求。"
+        }
+      ]
+    }
+  ]
+}

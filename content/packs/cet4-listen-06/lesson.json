@@ -1,0 +1,82 @@
+{
+  "id": "cet4-listen-06",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 6,
+  "title": "CET-4 精听 Unit 6：Campus Micro-Credentials & Career Readiness",
+  "subtitle": "四级校园职场新闻 · 三阶精听 + 高频词听写",
+  "items": [
+    {
+      "id": "c4l6-p1",
+      "type": "passage_tap_word",
+      "prompt": "第一遍盲听抓主旨，第二遍开英文点词查词，第三遍中英核对细节：",
+      "tts_text": "Many universities are introducing short micro-credential courses alongside traditional degree programs. These focused modules allow undergraduates to verify practical skills such as data visualization and project budgeting. Hiring managers report that candidates with verified portfolios adapt more quickly during their first quarter on the job. Career centers still advise students to pair technical certificates with strong communication and teamwork habits.",
+      "sentences": [
+        {
+          "id": "c4l6-p1-s1",
+          "text": "Many universities are introducing short micro-credential courses alongside traditional degree programs.",
+          "translation": "许多大学正在传统学位课程之外引入短期微证书课程。"
+        },
+        {
+          "id": "c4l6-p1-s2",
+          "text": "These focused modules allow undergraduates to verify practical skills such as data visualization and project budgeting.",
+          "translation": "这些聚焦模块让本科生能够认证数据可视化、项目预算等实用技能。"
+        },
+        {
+          "id": "c4l6-p1-s3",
+          "text": "Hiring managers report that candidates with verified portfolios adapt more quickly during their first quarter on the job.",
+          "translation": "招聘经理反馈，拥有认证作品集的候选人在入职首季度适应得更快。"
+        },
+        {
+          "id": "c4l6-p1-s4",
+          "text": "Career centers still advise students to pair technical certificates with strong communication and teamwork habits.",
+          "translation": "就业指导中心仍建议学生将技术证书与良好的沟通及团队协作习惯相结合。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "credential",
+          "phonetic": "/krəˈdenʃl/",
+          "meaning": "n. 资格证书；资质证明",
+          "source_sentence": "Many universities are introducing short micro-credential courses."
+        },
+        {
+          "word": "verify",
+          "phonetic": "/ˈverɪfaɪ/",
+          "meaning": "v. 核实；认证",
+          "source_sentence": "These focused modules allow undergraduates to verify practical skills."
+        },
+        {
+          "word": "portfolio",
+          "phonetic": "/pɔːtˈfəʊliəʊ/",
+          "meaning": "n. 作品集；项目档案",
+          "source_sentence": "Candidates with verified portfolios adapt more quickly."
+        }
+      ]
+    },
+    {
+      "id": "c4l6-d1",
+      "type": "dictation",
+      "prompt": "四级核心句逐词听写（Alt+R 重播，Alt+H 提示）：",
+      "tts_text": "Candidates with verified portfolios adapt more quickly during their first quarter.",
+      "answer_text": "Candidates with verified portfolios adapt more quickly during their first quarter.",
+      "translation": "拥有认证作品集的候选人在入职首季度适应得更快。",
+      "vocab": [
+        {
+          "word": "verified",
+          "phonetic": "/ˈverɪfaɪd/",
+          "meaning": "adj. 经认证的",
+          "source_sentence": "Candidates with verified portfolios adapt more quickly during their first quarter."
+        },
+        {
+          "word": "adapt",
+          "phonetic": "/əˈdæpt/",
+          "meaning": "v. 适应",
+          "source_sentence": "Candidates with verified portfolios adapt more quickly during their first quarter."
+        }
+      ]
+    }
+  ]
+}

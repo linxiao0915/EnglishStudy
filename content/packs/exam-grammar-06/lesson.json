@@ -1,0 +1,83 @@
+{
+  "id": "exam-grammar-06",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 6,
+  "title": "进阶语法 Unit 6：状语从句九大逻辑关系（阅读定位与写作高分）",
+  "subtitle": "让步（although/while/whereas）· 条件（unless/provided that）· 结果（so...that）",
+  "items": [
+    {
+      "id": "eg6-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握雅思/四六级阅读中高频转折让步词 while 与 although 的用法",
+      "rule_title": "Although / While 不能与 but 连用；While 放句首常表“尽管”",
+      "explanation": "英文中一个复合句只需一个连词，绝不能出现 Although... but...。While 位于句首时在学术文章中 80% 翻译为“尽管、虽然”；放句中常表对比“而”。",
+      "examples": [
+        {
+          "en": "While AI tools are convenient, active recall remains irreplaceable.",
+          "cn": "尽管 AI 工具很方便，但主动回忆依然不可替代。",
+          "note": "While 放句首表让步，后半句不加 but"
+        },
+        {
+          "en": "Print books foster deep focus, whereas short videos fragment attention.",
+          "cn": "纸质书培养深度专注，而短视频割裂注意力。",
+          "note": "whereas 精准对比"
+        }
+      ],
+      "question": "选出最佳选项：___ technology makes information easier to access, deep comprehension still requires focused reading.",
+      "options": [
+        {
+          "id": "Because",
+          "text": "Because"
+        },
+        {
+          "id": "While",
+          "text": "While"
+        },
+        {
+          "id": "Unless",
+          "text": "Unless"
+        }
+      ],
+      "correct_option": "While",
+      "analysis": "前后两句为明显转折让步关系（获取信息更容易 vs 深度理解仍需专注阅读），应选 While。",
+      "formula": "While / Although / Even though + 让步句, 主句（绝不加 but）",
+      "pitfall": "阅读定位技巧：看到 While / Although / Despite，真正作者想强调的观点一定在后半句主句里！"
+    },
+    {
+      "id": "eg6-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握条件状语从句高频替换词（unless / provided that / as long as）",
+      "rule_title": "unless = if...not（除非）；主将从现原则",
+      "explanation": "在条件与时间状语从句中，从句用一般现在时表将来（主将从现）。写作中用 unless 和 provided that 替换千篇一律的 if，立刻提升语法档次。",
+      "examples": [
+        {
+          "en": "You will not retain new words unless you review them in context.",
+          "cn": "除非你在语境中复习，否则记不住新词。",
+          "note": "unless = if...not"
+        }
+      ],
+      "question": "选出最佳选项：Online courses can be highly effective, ___ learners maintain strict self-discipline.",
+      "options": [
+        {
+          "id": "unless",
+          "text": "unless"
+        },
+        {
+          "id": "provided that",
+          "text": "provided that"
+        },
+        {
+          "id": "although",
+          "text": "although"
+        }
+      ],
+      "correct_option": "provided that",
+      "analysis": "语义为“前提是学习者保持高度自律”，provided that（= if / on condition that）最贴切。",
+      "formula": "主句(将来/情态) + unless / provided that / as long as + 从句(一般现在时)",
+      "pitfall": "unless 本身含否定，后面从句不要再叠加否定词 unless you don't！"
+    }
+  ]
+}

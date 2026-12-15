@@ -1,0 +1,110 @@
+{
+  "id": "cet4-grammar-07",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 7,
+  "title": "四级语法 Unit 7：非谓语动词（doing / done / to do）核心区分",
+  "subtitle": "主动进行 / 被动完成 / 目的将来 · 翻译提分必考结构",
+  "items": [
+    {
+      "id": "c4g7-1",
+      "type": "grammar_lesson",
+      "prompt": "区分现在分词 doing 与过去分词 done 作定语/状语的逻辑主语关系",
+      "rule_title": "非谓语动词的逻辑主语主动与被动判定",
+      "explanation": "先找非谓语动词对应的逻辑主语（通常是主句主语或被修饰名词）：主动关系用 doing，被动关系用 done，表目的或尚未发生用 to do。",
+      "examples": [
+        {
+          "en": "Driven by curiosity, the students designed a low-cost sensor.",
+          "cn": "在好奇心驱使下，学生们设计了一款低成本传感器。",
+          "note": "students 与 drive 为被动关系 → Driven"
+        },
+        {
+          "en": "Facing tight deadlines, teams must prioritize core tasks.",
+          "cn": "面对紧迫的截止日期，团队必须优先处理核心任务。",
+          "note": "teams 与 face 为主动关系 → Facing"
+        }
+      ],
+      "question": "选出正确非谓语形式：___ in 1998, the community library now serves over 40,000 readers.",
+      "options": [
+        {
+          "id": "Founding",
+          "text": "Founding"
+        },
+        {
+          "id": "Founded",
+          "text": "Founded"
+        },
+        {
+          "id": "To found",
+          "text": "To found"
+        }
+      ],
+      "correct_option": "Founded",
+      "analysis": "主句主语 the community library 与 found（建立）构成被动关系且动作已完成，故用过去分词 Founded。",
+      "formula": "Done (被动/完成) / Doing (主动/伴随), 主语 + 谓语",
+      "pitfall": "看到句首逗号先锁定主句主语，切勿把中文“建于1998年”直译成 Founding！",
+      "chunks": [
+        {
+          "text": "Founded in 1998,",
+          "role": "modifier",
+          "label": "过去分词短语作时间/背景状语"
+        },
+        {
+          "text": "the community library",
+          "role": "subject",
+          "label": "主句主语"
+        },
+        {
+          "text": "now serves",
+          "role": "verb",
+          "label": "主句谓语"
+        },
+        {
+          "text": "over 40,000 readers.",
+          "role": "clause",
+          "label": "宾语"
+        }
+      ]
+    },
+    {
+      "id": "c4g7-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握 with 复合结构在四级汉译英中的简洁用法",
+      "rule_title": "with + 宾语 + 非谓语（doing / done / to do）",
+      "explanation": "with 复合结构可代替冗长的状语从句，表示伴随状态或原因：宾语主动做用 doing，被做用 done，将要做用 to do。",
+      "examples": [
+        {
+          "en": "With renewable energy expanding rapidly, coal consumption is declining.",
+          "cn": "随着可再生能源迅速扩张，煤炭消费正在下降。",
+          "note": "energy 主动扩张 → expanding"
+        },
+        {
+          "en": "With all data verified, the report was published immediately.",
+          "cn": "所有数据核实完毕后，报告立即发布。",
+          "note": "data 被核实 → verified"
+        }
+      ],
+      "question": "选出正确填空：With so many assignments ___ this week, Li Hua made a detailed timetable.",
+      "options": [
+        {
+          "id": "finished",
+          "text": "finished"
+        },
+        {
+          "id": "to finish",
+          "text": "to finish"
+        },
+        {
+          "id": "finishing",
+          "text": "finishing"
+        }
+      ],
+      "correct_option": "to finish",
+      "analysis": "由语境“制定详细时间表”可知作业尚未完成（将要完成），故用不定式 to finish。",
+      "formula": "With + 宾语 + to do（尚未完成）/ doing（正在进行）/ done（已完成/被动）",
+      "pitfall": "在 with 结构中，不定式 to finish 虽与 assignments 是逻辑动宾关系，仍习惯用主动形式表被动意义。"
+    }
+  ]
+}

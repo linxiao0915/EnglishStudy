@@ -1,0 +1,59 @@
+{
+  "id": "cet4-listen-02",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 2,
+  "title": "CET-4 新闻精听 Unit 2：AI Tutors & Self-Directed Learning",
+  "subtitle": "四级教育科技新闻 · 三阶盲听 + Earthworm 逐词听写",
+  "items": [
+    {
+      "id": "c4l2-p1",
+      "type": "passage_tap_word",
+      "prompt": "采用三阶精听法：第 1 遍盲听抓大意 → 第 2 遍看英文点查生词 → 第 3 遍核对双语：",
+      "tts_text": "A recent survey across thirty universities reveals a clear shift in study habits. Instead of waiting for weekly office hours, students increasingly use offline language tools to check grammar instantly. Educators emphasize that technology works best when paired with active recall.",
+      "sentences": [
+        {
+          "id": "c4l2-p1-s1",
+          "text": "A recent survey across thirty universities reveals a clear shift in study habits.",
+          "translation": "一项覆盖三十所大学的最新调查揭示了学习习惯的明显转变。"
+        },
+        {
+          "id": "c4l2-p1-s2",
+          "text": "Instead of waiting for weekly office hours, students increasingly use offline language tools to check grammar instantly.",
+          "translation": "学生不再干等每周一次的答疑时间，而是越来越多地使用离线语言工具即时检查语法。"
+        },
+        {
+          "id": "c4l2-p1-s3",
+          "text": "Educators emphasize that technology works best when paired with active recall.",
+          "translation": "教育工作者强调，技术与主动回忆结合时效果最佳。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "emphasize",
+          "phonetic": "/ˈemfəsaɪz/",
+          "meaning": "v. 强调；着重指出",
+          "source_sentence": "Educators emphasize that technology works best."
+        }
+      ]
+    },
+    {
+      "id": "c4l2-d1",
+      "type": "dictation",
+      "prompt": "四级核心句逐词听写（按空格自动跳至下一词槽）：",
+      "tts_text": "Technology works best when paired with active recall.",
+      "answer_text": "Technology works best when paired with active recall.",
+      "translation": "技术与主动回忆结合时效果最佳。",
+      "vocab": [
+        {
+          "word": "recall",
+          "phonetic": "/rɪˈkɔːl/",
+          "meaning": "n./v. 回忆；回想",
+          "source_sentence": "Technology works best when paired with active recall."
+        }
+      ]
+    }
+  ]
+}

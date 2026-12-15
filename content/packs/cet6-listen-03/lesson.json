@@ -1,0 +1,82 @@
+{
+  "id": "cet6-listen-03",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 3,
+  "title": "CET-6 深度精听 Unit 3：Microgrid Resilience & Renewable Storage",
+  "subtitle": "六级能源科技讲座 · 专业术语连读与长句听写",
+  "items": [
+    {
+      "id": "c6l3-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听捕捉微电网防灾逻辑，遇到陌生产业术语点击即查即收：",
+      "tts_text": "Extreme weather events have exposed the fragility of centralized power grids that rely on long-distance transmission lines. Community microgrids address this vulnerability by combining rooftop solar panels with local battery storage. When a storm interrupts the main utility network, a microgrid automatically disconnects and keeps hospitals and shelters running. Although upfront installation costs remain substantial, declining battery prices are steadily shortening the payback period.",
+      "sentences": [
+        {
+          "id": "c6l3-p1-s1",
+          "text": "Extreme weather events have exposed the fragility of centralized power grids that rely on long-distance transmission lines.",
+          "translation": "极端天气事件暴露了依赖长距离输电线的集中式电网的脆弱性。"
+        },
+        {
+          "id": "c6l3-p1-s2",
+          "text": "Community microgrids address this vulnerability by combining rooftop solar panels with local battery storage.",
+          "translation": "社区微电网通过将屋顶光伏板与本地电池储能相结合来应对这一脆弱性。"
+        },
+        {
+          "id": "c6l3-p1-s3",
+          "text": "When a storm interrupts the main utility network, a microgrid automatically disconnects and keeps hospitals and shelters running.",
+          "translation": "当风暴中断主公共电网时，微电网会自动解列运行，维持医院和避难所供电。"
+        },
+        {
+          "id": "c6l3-p1-s4",
+          "text": "Although upfront installation costs remain substantial, declining battery prices are steadily shortening the payback period.",
+          "translation": "尽管前期安装成本依然可观，但持续走低的电池价格正稳步缩短投资回收期。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "fragility",
+          "phonetic": "/frəˈdʒɪləti/",
+          "meaning": "n. 脆弱性",
+          "source_sentence": "Extreme weather events have exposed the fragility of centralized power grids."
+        },
+        {
+          "word": "vulnerability",
+          "phonetic": "/ˌvʌlnərəˈbɪləti/",
+          "meaning": "n. 易受攻击性；弱点",
+          "source_sentence": "Community microgrids address this vulnerability."
+        },
+        {
+          "word": "substantial",
+          "phonetic": "/səbˈstænʃl/",
+          "meaning": "adj. 可观的；大量的",
+          "source_sentence": "Although upfront installation costs remain substantial."
+        }
+      ]
+    },
+    {
+      "id": "c6l3-d1",
+      "type": "dictation",
+      "prompt": "六级复合句逐词听写：",
+      "tts_text": "Declining battery prices are steadily shortening the payback period.",
+      "answer_text": "Declining battery prices are steadily shortening the payback period.",
+      "translation": "持续走低的电池价格正稳步缩短投资回收期。",
+      "vocab": [
+        {
+          "word": "steadily",
+          "phonetic": "/ˈstedɪli/",
+          "meaning": "adv. 稳步地",
+          "source_sentence": "Declining battery prices are steadily shortening the payback period."
+        },
+        {
+          "word": "payback",
+          "phonetic": "/ˈpeɪbæk/",
+          "meaning": "n. 投资回收",
+          "source_sentence": "Declining battery prices are steadily shortening the payback period."
+        }
+      ]
+    }
+  ]
+}

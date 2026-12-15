@@ -1,0 +1,126 @@
+{
+  "id": "toefl-read-04",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 4,
+  "title": "TOEFL Academic Reading：Polynesian Wayfinding & Ocean Navigation",
+  "subtitle": "托福人类学与海洋史题材 · 限时 9 分钟 · 细节与修辞目的题",
+  "items": [
+    {
+      "id": "tr4-1",
+      "type": "reading_comprehension",
+      "prompt": "托福学术阅读精训（限时 9 分钟），作答后可一键进入长难句精析：",
+      "time_limit_sec": 540,
+      "tts_text": "Centuries before European mariners adopted magnetic compasses, Polynesian wayfinders routinely crossed thousands of kilometers of open Pacific Ocean in double-hulled canoes. Rather than consulting paper charts, navigators memorized a dynamic star compass that tracked where key constellations rose and set along the horizon. When overcast skies concealed celestial cues, seasoned masters lay flat inside the hull to feel subtle interference patterns created when ocean swells refracted around distant islands. Additional land-finding indicators included the flight paths of seabirds returning to roost at dusk and faint greenish reflections cast onto cloud undersides by shallow coral lagoons. In 1976, the replica canoe Hokulea sailed from Hawaii to Tahiti using zero modern instruments, decisively refuting earlier theories that Pacific settlement resulted from accidental drift.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Centuries before European mariners adopted magnetic compasses, Polynesian wayfinders routinely crossed thousands of kilometers of open Pacific Ocean in double-hulled canoes.",
+          "translation": "早在欧洲航海家采用磁罗盘几个世纪之前，波利尼西亚领航员便已驾驶双体独木舟常态化横渡数千公里辽阔太平洋。"
+        },
+        {
+          "id": "s2",
+          "text": "Rather than consulting paper charts, navigators memorized a dynamic star compass that tracked where key constellations rose and set along the horizon.",
+          "translation": "领航员不依赖纸质海图，而是熟记一套动态星罗盘，追踪关键星座沿地平线升落的位置。"
+        },
+        {
+          "id": "s3",
+          "text": "When overcast skies concealed celestial cues, seasoned masters lay flat inside the hull to feel subtle interference patterns created when ocean swells refracted around distant islands.",
+          "translation": "当阴云遮蔽天体线索时，经验丰富的领航大师会平躺在船舱内，感受远方岛屿折射海浪涌动所形成的细微干涉波纹。"
+        },
+        {
+          "id": "s4",
+          "text": "Additional land-finding indicators included the flight paths of seabirds returning to roost at dusk and faint greenish reflections cast onto cloud undersides by shallow coral lagoons.",
+          "translation": "其他寻陆信号还包括黄昏归巢海鸟的飞行轨迹，以及浅水珊瑚潟湖投射在云底的淡绿色反光。"
+        },
+        {
+          "id": "s5",
+          "text": "In 1976, the replica canoe Hokulea sailed from Hawaii to Tahiti using zero modern instruments, decisively refuting earlier theories that Pacific settlement resulted from accidental drift.",
+          "translation": "1976 年，复刻独木舟“霍库莱阿号”在零现代仪器条件下从夏威夷航行至塔希提，彻底驳斥了早期认为太平洋定居源于偶然漂流的假说。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "细节理解",
+          "stem": "How did Polynesian navigators determine direction when clouds blocked the stars?",
+          "options": [
+            {
+              "id": "A",
+              "text": "By dropping weighted ropes to measure sea depth."
+            },
+            {
+              "id": "B",
+              "text": "By sensing swell refraction patterns through the canoe hull."
+            },
+            {
+              "id": "C",
+              "text": "By releasing homing pigeons from the deck."
+            },
+            {
+              "id": "D",
+              "text": "By anchoring until the sky cleared."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句 `lay flat inside the hull to feel subtle interference patterns created when ocean swells refracted around distant islands` 对应 B。"
+        },
+        {
+          "id": "q2",
+          "category": "事实列举",
+          "stem": "Which of the following is mentioned as a visual sign of nearby land?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Greenish light reflected onto clouds from shallow coral lagoons."
+            },
+            {
+              "id": "B",
+              "text": "Bright red algae blooming along deep ocean trenches."
+            },
+            {
+              "id": "C",
+              "text": "Smoke columns rising from volcanic peaks."
+            },
+            {
+              "id": "D",
+              "text": "Schools of whales swimming directly eastward."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句 `faint greenish reflections cast onto cloud undersides by shallow coral lagoons` 对应 A。"
+        },
+        {
+          "id": "q3",
+          "category": "修辞目的",
+          "stem": "Why does the author mention the 1976 voyage of the Hokulea?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To show that modern GPS is unreliable in the South Pacific."
+            },
+            {
+              "id": "B",
+              "text": "To provide concrete proof that ancient Pacific voyages were intentional rather than accidental drift."
+            },
+            {
+              "id": "C",
+              "text": "To explain why double-hulled canoes were replaced by steamships."
+            },
+            {
+              "id": "D",
+              "text": "To compare Hawaiian and European shipbuilding costs."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句 `decisively refuting earlier theories that Pacific settlement resulted from accidental drift` 对应 B。"
+        }
+      ]
+    }
+  ]
+}

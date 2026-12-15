@@ -1,0 +1,47 @@
+{
+  "id": "cet6-listen-01",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 4,
+  "title": "CET-6 深度精听 Unit 4：Urban Green Spaces & Productivity",
+  "subtitle": "六级社会经济讲座 · 长复合句连读与弱读捕捉",
+  "items": [
+    {
+      "id": "c6l1-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听捕捉复合句主干，遇到陌生产业词汇直接点击单词即时查询：",
+      "tts_text": "Urban planners are rethinking how pocket parks influence workplace productivity in densely populated cities. Brief exposure to natural greenery during lunch breaks significantly lowers stress hormones and restores cognitive focus.",
+      "sentences": [
+        {
+          "id": "c6l1-p1-s1",
+          "text": "Urban planners are rethinking how pocket parks influence workplace productivity in densely populated cities.",
+          "translation": "城市规划者正在重新思考口袋公园如何影响人口密集城市的职场生产力。"
+        },
+        {
+          "id": "c6l1-p1-s2",
+          "text": "Brief exposure to natural greenery during lunch breaks significantly lowers stress hormones and restores cognitive focus.",
+          "translation": "午休期间短暂接触自然绿植能显著降低压力荷尔蒙并恢复认知专注力。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "cognitive",
+          "phonetic": "/ˈkɒɡnətɪv/",
+          "meaning": "adj. 认知的",
+          "source_sentence": "Natural greenery restores cognitive focus."
+        }
+      ]
+    },
+    {
+      "id": "c6l1-d1",
+      "type": "dictation",
+      "prompt": "六级复合句逐词听写：",
+      "tts_text": "Brief exposure to natural greenery restores cognitive focus.",
+      "answer_text": "Brief exposure to natural greenery restores cognitive focus.",
+      "translation": "短暂接触自然绿植能恢复认知专注力。",
+      "vocab": []
+    }
+  ]
+}

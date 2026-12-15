@@ -1,0 +1,95 @@
+{
+  "id": "cet6-read-03",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "reading",
+  "book": "六级深度学术阅读",
+  "unit_order": 3,
+  "title": "CET-6 深度阅读 Unit 3：Algorithmic Recommendations & Reading Breadth",
+  "subtitle": "算法推荐与知识视野窄化 · 对比论证与作者观点题",
+  "items": [
+    {
+      "id": "c6r3-1",
+      "type": "reading_comprehension",
+      "prompt": "限时 8 分钟完成六级深度阅读并核对证据句：",
+      "time_limit_sec": 480,
+      "tts_text": "Recommendation engines excel at predicting articles users will click immediately, yet optimizing solely for engagement often narrows intellectual curiosity. In a controlled trial involving 4,000 readers, participants fed purely personalized feeds read 30% more headlines within familiar topics but recalled fewer cross-disciplinary concepts. Conversely, readers whose feeds reserved one-fifth of slots for serendipitous science and history essays reported higher long-term satisfaction. The authors conclude that healthy digital platforms should balance immediate relevance with deliberate exposure to unfamiliar ideas.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Recommendation engines excel at predicting articles users will click immediately, yet optimizing solely for engagement often narrows intellectual curiosity.",
+          "translation": "推荐引擎擅长预测用户会立即点击的文章，但单纯针对点击互动做优化往往会收窄求知视野。"
+        },
+        {
+          "id": "s2",
+          "text": "In a controlled trial involving 4,000 readers, participants fed purely personalized feeds read 30% more headlines within familiar topics but recalled fewer cross-disciplinary concepts.",
+          "translation": "在一项涉及 4000 名读者的对照试验中，只看个性化信息流的受试者在熟悉话题上多读了 30% 的标题，但记住的跨学科概念更少。"
+        },
+        {
+          "id": "s3",
+          "text": "Conversely, readers whose feeds reserved one-fifth of slots for serendipitous science and history essays reported higher long-term satisfaction.",
+          "translation": "相反，信息流中保留五分之一版面给偶遇式科学与历史文章的读者，报告了更高的长期满意度。"
+        },
+        {
+          "id": "s4",
+          "text": "The authors conclude that healthy digital platforms should balance immediate relevance with deliberate exposure to unfamiliar ideas.",
+          "translation": "作者总结认为，健康的数字平台应在即时相关性与刻意接触陌生思想之间取得平衡。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "实验对比",
+          "stem": "What happened to readers who received purely personalized feeds in the trial?",
+          "options": [
+            {
+              "id": "A",
+              "text": "They abandoned digital reading altogether."
+            },
+            {
+              "id": "B",
+              "text": "They consumed more familiar content at the expense of broader knowledge."
+            },
+            {
+              "id": "C",
+              "text": "They scored higher on cross-disciplinary recall."
+            },
+            {
+              "id": "D",
+              "text": "They wrote more science and history essays."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句指出他们读了更多熟悉领域标题，但跨学科概念记忆更少，即以牺牲广度为代价。"
+        },
+        {
+          "id": "q2",
+          "category": "主旨结论",
+          "stem": "What design principle do the researchers advocate for digital reading platforms?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Eliminating all recommendation algorithms."
+            },
+            {
+              "id": "B",
+              "text": "Blending relevant picks with purposeful novelty."
+            },
+            {
+              "id": "C",
+              "text": "Restricting users to five articles a day."
+            },
+            {
+              "id": "D",
+              "text": "Prioritizing click speed over accuracy."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句 `balance immediate relevance with deliberate exposure to unfamiliar ideas` 对应 `Blending relevant picks with purposeful novelty`。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "exam-grammar-10",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 10,
+  "title": "进阶语法 Unit 10：四六级 / 雅思托福长难句四步拆解实战",
+  "subtitle": "一找谓语 → 二圈连词与非谓语 → 三括号剥修饰 → 四提主干精准翻译",
+  "items": [
+    {
+      "id": "eg10-1",
+      "type": "grammar_lesson",
+      "prompt": "综合运用四步拆解法读懂 35 词以上的学术长难句（定语从句 + 宾语从句 + 插入非谓语）",
+      "rule_title": "长难句四步拆解法（谓语定核心，括号剥修饰，主干定句意）",
+      "explanation": "面对超长句：1）圈出所有连词与引导词（that/which/who/although）；2）把从句、介词短语、分词短语装进括号；3）剩下唯一没进括号的主谓宾就是全句核心意思！",
+      "examples": [
+        {
+          "en": "Researchers [who tracked adult learners over two years] found [that consistent listening practice, (combined with spaced repetition), yields far higher retention than cramming].",
+          "cn": "追踪成人学习者两年的研究人员发现：持续听力训练结合间隔重复，比突击背诵带来高得多的记忆保持率。",
+          "note": "全句主干：Researchers found that practice yields higher retention."
+        }
+      ],
+      "question": "在上面长难句中，主句的核心谓语动词是哪一个？",
+      "options": [
+        {
+          "id": "tracked",
+          "text": "tracked"
+        },
+        {
+          "id": "found",
+          "text": "found"
+        },
+        {
+          "id": "combined",
+          "text": "combined"
+        },
+        {
+          "id": "yields",
+          "text": "yields"
+        }
+      ],
+      "correct_option": "found",
+      "analysis": "tracked 在 who 定语从句里，combined 是过去分词作修饰，yields 在 that 宾语从句里；主句核心主谓是 Researchers found。",
+      "formula": "主干 = Researchers (S) + found (V) + that... (O)",
+      "pitfall": "不要逐词从左往右硬译！先找到主句谓语 found，确认“谁发现了什么”，再把修饰成分逐层还原。",
+      "chunks": [
+        {
+          "text": "Researchers",
+          "role": "subject",
+          "label": "主句主语"
+        },
+        {
+          "text": "who tracked adult learners over two years",
+          "role": "clause",
+          "label": "who 定语从句"
+        },
+        {
+          "text": "found",
+          "role": "verb",
+          "label": "主句谓语"
+        },
+        {
+          "text": "that consistent listening practice",
+          "role": "clause",
+          "label": "宾语从句主语"
+        },
+        {
+          "text": ", combined with spaced repetition,",
+          "role": "modifier",
+          "label": "过去分词插入语"
+        },
+        {
+          "text": "yields far higher retention than cramming.",
+          "role": "clause",
+          "label": "宾语从句谓宾"
+        }
+      ]
+    },
+    {
+      "id": "eg10-2",
+      "type": "grammar_lesson",
+      "prompt": "攻克雅思/托福阅读高频“形式主语 + 同位语/后置定语 + 状语从句”超长句",
+      "rule_title": "多层嵌套长难句：先按逗号与从属连词切块，再逐层还原",
+      "explanation": "遇到 While/Although 引导的长让步句，先在主句逗号处“一刀切开”：前半句说让步背景，后半句才是作者真正核心观点。",
+      "examples": [
+        {
+          "en": "While digital dictionaries offer instant definitions, studies conducted across multiple universities demonstrate that learners who infer meaning from context retain vocabulary far longer.",
+          "cn": "尽管电子词典提供即时释义，但多所大学开展的研究表明，从语境中推断词义的学习者记住词汇的时间要长得多。",
+          "note": "主句主干：studies demonstrate that learners retain vocabulary longer."
+        }
+      ],
+      "question": "在上面长难句中，真正承载作者核心结论的主句主干是？",
+      "options": [
+        {
+          "id": "a",
+          "text": "digital dictionaries offer instant definitions"
+        },
+        {
+          "id": "b",
+          "text": "studies demonstrate that learners retain vocabulary far longer"
+        },
+        {
+          "id": "c",
+          "text": "studies conducted across multiple universities"
+        }
+      ],
+      "correct_option": "b",
+      "analysis": "While 引导让步状语从句只是背景铺垫；conducted... 是过去分词后置定语；核心主干是 studies demonstrate that learners retain vocabulary far longer。",
+      "formula": "While [背景从句], [主语 + 过去分词定语] + demonstrate + that [核心结论]",
+      "pitfall": "雅思/四六级阅读主旨题常把 While 从句里的内容做成干扰项！作者真正支持的观点在主句。",
+      "chunks": [
+        {
+          "text": "While digital dictionaries offer instant definitions,",
+          "role": "clause",
+          "label": "While 让步状语从句"
+        },
+        {
+          "text": "studies",
+          "role": "subject",
+          "label": "主句主语"
+        },
+        {
+          "text": "conducted across multiple universities",
+          "role": "modifier",
+          "label": "过去分词后置定语"
+        },
+        {
+          "text": "demonstrate",
+          "role": "verb",
+          "label": "主句谓语"
+        },
+        {
+          "text": "that learners",
+          "role": "clause",
+          "label": "宾语从句主语"
+        },
+        {
+          "text": "who infer meaning from context",
+          "role": "modifier",
+          "label": "who 定语从句"
+        },
+        {
+          "text": "retain vocabulary far longer.",
+          "role": "clause",
+          "label": "宾语从句谓宾"
+        }
+      ]
+    }
+  ]
+}

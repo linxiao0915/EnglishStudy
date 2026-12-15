@@ -1,0 +1,76 @@
+{
+  "id": "cet4-grammar-02",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 2,
+  "title": "四级语法 Unit 2：五大基本句型与主谓一致核心陷阱",
+  "subtitle": "SV / SVP / SVO / SVOO / SVOC · 就远原则与集合名词主谓一致",
+  "items": [
+    {
+      "id": "c4g2-1",
+      "type": "grammar_lesson",
+      "prompt": "识别带有插入修饰语的主谓一致",
+      "rule_title": "就远原则（as well as / together with / rather than）",
+      "explanation": "当主语后接 with, along with, as well as, rather than 等结构时，谓语动词单复数严格与最前面的核心主语保持一致。",
+      "examples": [
+        {
+          "en": "The professor, together with three assistants, is conducting the experiment.",
+          "cn": "教授和三名助手正在做实验。",
+          "note": "核心主语是单数 professor → is"
+        }
+      ],
+      "question": "选出正确谓语：The manager, as well as the team members, ___ invited to the forum yesterday.",
+      "options": [
+        {
+          "id": "were",
+          "text": "were"
+        },
+        {
+          "id": "was",
+          "text": "was"
+        },
+        {
+          "id": "are",
+          "text": "are"
+        }
+      ],
+      "correct_option": "was",
+      "analysis": "as well as 遵循就远原则，核心主语 The manager 为单数且时间状语为 yesterday，故选 was。",
+      "formula": "主语 A + (as well as / with / rather than + B) + 谓语（与 A 一致）",
+      "pitfall": "切勿被紧挨谓语的复数名词 members 误导选成 were！"
+    },
+    {
+      "id": "c4g2-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握宾语补足语（SVOC）在四级写作中的高分表达",
+      "rule_title": "主谓宾宾补（make / find / keep + O + C）",
+      "explanation": "四级写作常用 make/find/keep + 宾语 + 形容词/分词作宾补，使句式紧凑地道。",
+      "examples": [
+        {
+          "en": "Regular reading makes our writing more coherent.",
+          "cn": "坚持阅读使我们的写作更加连贯。",
+          "note": "coherent 作形容词宾补"
+        }
+      ],
+      "question": "选出语法正确的句子补全：Cloud tools keep remote teams ___ across time zones.",
+      "options": [
+        {
+          "id": "connect",
+          "text": "connect"
+        },
+        {
+          "id": "connected",
+          "text": "connected"
+        },
+        {
+          "id": "connecting to",
+          "text": "connecting to"
+        }
+      ],
+      "correct_option": "connected",
+      "analysis": "remote teams 与 connect 为被动状态关系（被保持连接），用过去分词 connected 作宾语补足语。"
+    }
+  ]
+}

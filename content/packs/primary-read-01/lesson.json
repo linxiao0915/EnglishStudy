@@ -1,0 +1,87 @@
+{
+  "id": "primary-read-01",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "reading",
+  "book": "小学分级绘本阅读理解",
+  "unit_order": 1,
+  "title": "小学绘本阅读 Unit 1：The Little Seed's Journey（小种子的旅行）",
+  "subtitle": "自然科学分级故事 · 任意词即点即查 + 细节定位训练",
+  "items": [
+    {
+      "id": "pr1-1",
+      "type": "reading_comprehension",
+      "prompt": "阅读小种子的成长故事（遇到不认识的词可直接点击查词），完成下方 2 道理解题：",
+      "time_limit_sec": 180,
+      "tts_text": "A tiny brown seed fell into the soft garden soil in March. Warm spring rain woke the seed up, and it drank water happily. Two weeks later, two green leaves pushed out toward the bright sun. By June, it grew into a tall sunflower with a golden smile.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "A tiny brown seed fell into the soft garden soil in March.",
+          "translation": "三月里，一颗小小的棕色种子落进了松软的花园泥土里。"
+        },
+        {
+          "id": "s2",
+          "text": "Warm spring rain woke the seed up, and it drank water happily.",
+          "translation": "温暖的春雨唤醒了小种子，它开心地喝饱了水。"
+        },
+        {
+          "id": "s3",
+          "text": "Two weeks later, two green leaves pushed out toward the bright sun.",
+          "translation": "两周后，两片绿叶朝着明亮的太阳钻了出来。"
+        },
+        {
+          "id": "s4",
+          "text": "By June, it grew into a tall sunflower with a golden smile.",
+          "translation": "到了六月，它长成了一株带着金色笑脸的高大向日葵。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "细节定位",
+          "stem": "What woke the tiny seed up in spring?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A snowy wind"
+            },
+            {
+              "id": "B",
+              "text": "Warm spring rain"
+            },
+            {
+              "id": "C",
+              "text": "A little bird"
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "由第 2 句 `Warm spring rain woke the seed up` 可知唤醒种子的是温暖的春雨。"
+        },
+        {
+          "id": "q2",
+          "category": "推理判断",
+          "stem": "What flower did the seed finally become in June?",
+          "options": [
+            {
+              "id": "A",
+              "text": "A red rose"
+            },
+            {
+              "id": "B",
+              "text": "A white lily"
+            },
+            {
+              "id": "C",
+              "text": "A tall sunflower"
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s4",
+          "analysis": "由第 4 句 `By June, it grew into a tall sunflower` 可知它长成了高大的向日葵。"
+        }
+      ]
+    }
+  ]
+}

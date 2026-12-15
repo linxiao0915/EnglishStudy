@@ -1,0 +1,45 @@
+{
+  "id": "ielts-speaking-02",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "speaking",
+  "unit_order": 2,
+  "title": "雅思 / 托福口语 Unit 2：Part 2 经历陈述与逻辑衔接",
+  "subtitle": "背景 → 过程 → 收获三段式 · 跟读录音回听自查",
+  "items": [
+    {
+      "id": "is2-1",
+      "type": "sentence_shadow",
+      "prompt": "Part 2 开头引入模板（Describe a useful skill you learned）：先听语调，再录音对比",
+      "text": "One practical skill that has truly changed my daily routine is learning how to organize my study plan systematically.",
+      "translation": "一项真正改变了我日常节奏的实用技能，是学会如何系统地规划我的学习计划。",
+      "tts_text": "One practical skill that has truly changed my daily routine is learning how to organize my study plan systematically.",
+      "audio": "audio/is2-1.mp3",
+      "vocab": [
+        {
+          "word": "systematically",
+          "phonetic": "/ˌsɪstəˈmætɪkli/",
+          "meaning": "adv. 系统地；有条理地",
+          "source_sentence": "Learning how to organize my study plan systematically changed my daily routine."
+        }
+      ]
+    },
+    {
+      "id": "is2-2",
+      "type": "sentence_shadow",
+      "prompt": "Part 2 结尾升华模板（表达收获与反思）：注意停顿与重音",
+      "text": "Looking back, the biggest takeaway wasn't just better test scores, but the confidence to communicate naturally in real situations.",
+      "translation": "回过头看，最大的收获不仅仅是更高的考试分数，而是在真实场景中自然交流的信心。",
+      "tts_text": "Looking back, the biggest takeaway wasn't just better test scores, but the confidence to communicate naturally in real situations.",
+      "audio": "audio/is2-2.mp3",
+      "vocab": [
+        {
+          "word": "takeaway",
+          "phonetic": "/ˈteɪkəweɪ/",
+          "meaning": "n. 核心收获；关键要点（口语地道表达）",
+          "source_sentence": "Looking back, the biggest takeaway was the confidence to communicate naturally."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "primary-speak-02",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "speaking",
+  "book": "小学日常口语交际 6 讲",
+  "unit_order": 2,
+  "title": "小学口语交际 Unit 2：Polite Classroom Requests（礼貌求助与借文具）",
+  "subtitle": "录音跟读 + 双轨波形节奏对比 + 离线发音核对",
+  "items": [
+    {
+      "id": "ps2-1",
+      "type": "sentence_shadow",
+      "prompt": "模仿语音语调，注意尾音上扬表礼貌请求：",
+      "tts_text": "Excuse me, may I borrow your ruler for a moment?",
+      "text": "Excuse me, may I borrow your ruler for a moment?",
+      "translation": "打扰一下，我可以借用一下你的尺子吗？",
+      "vocab": []
+    },
+    {
+      "id": "ps2-2",
+      "type": "sentence_shadow",
+      "prompt": "自然连读跟读：",
+      "tts_text": "Sure, here you are! Please remember to give it back.",
+      "text": "Sure, here you are! Please remember to give it back.",
+      "translation": "当然可以，给你！请记得还给我哦。",
+      "vocab": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cet4-listen-03",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 3,
+  "title": "CET-4 短篇精听 Unit 3：Sleep Quality & Memory Consolidation",
+  "subtitle": "四级科普短文 · 睡眠与长期记忆巩固机制",
+  "items": [
+    {
+      "id": "c4l3-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听抓住实验对比结论，再点击生词加入 FSRS 复习队列：",
+      "tts_text": "Neuroscientists have confirmed that deep sleep plays a vital role in consolidating newly learned vocabulary. Students who slept seven hours after evening review remembered forty percent more words the next week.",
+      "sentences": [
+        {
+          "id": "c4l3-p1-s1",
+          "text": "Neuroscientists have confirmed that deep sleep plays a vital role in consolidating newly learned vocabulary.",
+          "translation": "神经科学家已证实，深度睡眠在巩固新学词汇方面起着至关重要的作用。"
+        },
+        {
+          "id": "c4l3-p1-s2",
+          "text": "Students who slept seven hours after evening review remembered forty percent more words the next week.",
+          "translation": "晚间复习后睡足七小时的学生，次周记住的单词量高出百分之四十。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "consolidate",
+          "phonetic": "/kənˈsɒlɪdeɪt/",
+          "meaning": "v. 巩固；加强",
+          "source_sentence": "Deep sleep plays a vital role in consolidating vocabulary."
+        }
+      ]
+    },
+    {
+      "id": "c4l3-d1",
+      "type": "dictation",
+      "prompt": "听音逐词听写：",
+      "tts_text": "Deep sleep plays a vital role in consolidating memory.",
+      "answer_text": "Deep sleep plays a vital role in consolidating memory.",
+      "translation": "深度睡眠在巩固记忆方面发挥着关键作用。",
+      "vocab": []
+    }
+  ]
+}

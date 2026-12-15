@@ -1,0 +1,52 @@
+{
+  "id": "primary-listen-05",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "listening",
+  "book": "小学情景三阶精听 6 讲",
+  "unit_order": 5,
+  "title": "小学情景听力 Unit 5：Four Seasons & Weather（四季与天气）",
+  "subtitle": "天气形容词与四季户外活动精听",
+  "items": [
+    {
+      "id": "pl5-p1",
+      "type": "passage_tap_word",
+      "prompt": "盲听四季短文，注意听每个季节的天气词：",
+      "tts_text": "Spring is warm and windy, so we love flying kites in the park. Summer is hot and sunny, and children enjoy swimming in the pool. When snowy winter comes, we wear warm coats and make a snowman.",
+      "sentences": [
+        {
+          "id": "pl5-p1-s1",
+          "text": "Spring is warm and windy, so we love flying kites in the park.",
+          "translation": "春天温暖多风，所以我们喜欢在公园放风筝。"
+        },
+        {
+          "id": "pl5-p1-s2",
+          "text": "Summer is hot and sunny, and children enjoy swimming in the pool.",
+          "translation": "夏天炎热晴朗，孩子们喜欢在泳池游泳。"
+        },
+        {
+          "id": "pl5-p1-s3",
+          "text": "When snowy winter comes, we wear warm coats and make a snowman.",
+          "translation": "当白雪皑皑的冬天到来时，我们穿上暖和的外套堆雪人。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "snowman",
+          "phonetic": "/ˈsnəʊmæn/",
+          "meaning": "n. 雪人",
+          "source_sentence": "We wear warm coats and make a snowman."
+        }
+      ]
+    },
+    {
+      "id": "pl5-d1",
+      "type": "dictation",
+      "prompt": "听音逐词听写：",
+      "tts_text": "We love flying kites in the park.",
+      "answer_text": "We love flying kites in the park.",
+      "translation": "我们喜欢在公园里放风筝。",
+      "vocab": []
+    }
+  ]
+}

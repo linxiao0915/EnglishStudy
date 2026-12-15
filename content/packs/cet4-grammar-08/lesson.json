@@ -1,0 +1,88 @@
+{
+  "id": "cet4-grammar-08",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 8,
+  "title": "四级语法 Unit 8：虚拟语气与情态动词推测",
+  "subtitle": "if 非真实条件句 · suggest/insist 虚拟 · must/could have done",
+  "items": [
+    {
+      "id": "c4g8-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握建议、要求、命令类动词后的 (should) + 动词原形虚拟结构",
+      "rule_title": "suggest / recommend / demand / insist + that + 主语 + (should) do",
+      "explanation": "表达“建议、要求、命令、坚持要”时，宾语从句或主语从句使用 (should) + 动词原形，不受主句时态和主语单复数影响。",
+      "examples": [
+        {
+          "en": "The committee recommended that every applicant submit a brief portfolio.",
+          "cn": "委员会建议每位申请人提交一份简短作品集。",
+          "note": "submit 省略了 should，不加 -s"
+        },
+        {
+          "en": "It is essential that students develop independent study habits.",
+          "cn": "学生养成独立学习习惯至关重要。",
+          "note": "It is essential that + 动词原形"
+        }
+      ],
+      "question": "选出正确填空：The doctor suggested that he ___ more water and rest for two days.",
+      "options": [
+        {
+          "id": "drinks",
+          "text": "drinks"
+        },
+        {
+          "id": "drink",
+          "text": "drink"
+        },
+        {
+          "id": "drank",
+          "text": "drank"
+        }
+      ],
+      "correct_option": "drink",
+      "analysis": "suggest 表示“建议”时，从句谓语用 (should) + 动词原形 drink，即使主语为第三人称单数 he 也不加 -s。",
+      "formula": "suggest / insist / advise / require + that + S + (should) + V原形",
+      "pitfall": "当 suggest 意为“表明、暗示”时（如 Data suggest that...）不用虚拟，按正常时态！"
+    },
+    {
+      "id": "c4g8-2",
+      "type": "grammar_lesson",
+      "prompt": "区分情态动词 + have done 对过去事实的推测与遗憾",
+      "rule_title": "must / might / should / could + have done",
+      "explanation": "must have done 表示对过去很有把握的肯定推测；should have done 表示本该做而未做的遗憾；can't have done 表示过去不可能。",
+      "examples": [
+        {
+          "en": "The streets are wet; it must have rained heavily last night.",
+          "cn": "街道湿漉漉的，昨晚一定下过一场大雨。",
+          "note": "must have rained 对过去肯定推测"
+        },
+        {
+          "en": "You should have backed up the files before updating the system.",
+          "cn": "你升级系统前本该备份文件的。",
+          "note": "should have done 本该做却没做"
+        }
+      ],
+      "question": "选出最恰当的情态动词：She missed the early train, so she ___ arrived at the station on time.",
+      "options": [
+        {
+          "id": "must have",
+          "text": "must have"
+        },
+        {
+          "id": "can't have",
+          "text": "can't have"
+        },
+        {
+          "id": "should have",
+          "text": "should have"
+        }
+      ],
+      "correct_option": "can't have",
+      "analysis": "由“错过了早班火车”可推断“过去不可能按时到达”，否定推测用 can't have arrived。",
+      "formula": "肯定推测 must have done · 否定推测 can't have done · 责备遗憾 should have done",
+      "pitfall": "对过去情况的否定推测不用 mustn't have done，必须用 can't / couldn't have done。"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "primary-grammar-04",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "grammar",
+  "book": "小学全阶段语法 6 讲",
+  "unit_order": 4,
+  "title": "小学语法 Unit 4：现在进行时（be + V-ing）",
+  "subtitle": "正在进行的动作 · V-ing 变化规律",
+  "items": [
+    {
+      "id": "pg4-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握标志词 now / look / listen 对应的现在进行时结构",
+      "rule_title": "现在进行时公式：am / is / are + 动词-ing",
+      "explanation": "表示此刻正在发生的动作，绝对不能漏掉前面的 Be 动词！",
+      "examples": [
+        {
+          "en": "Look! The girl is reading a book.",
+          "cn": "看！那个女孩正在读书。",
+          "note": "is + reading"
+        },
+        {
+          "en": "We are listening to English now.",
+          "cn": "我们现在正在听英语。",
+          "note": "are + listening"
+        }
+      ],
+      "question": "选出正确填空：Listen! The birds ___ in the tree.",
+      "options": [
+        {
+          "id": "sing",
+          "text": "sing"
+        },
+        {
+          "id": "is singing",
+          "text": "is singing"
+        },
+        {
+          "id": "are singing",
+          "text": "are singing"
+        }
+      ],
+      "correct_option": "are singing",
+      "analysis": "Listen! 提示动作正在进行，主语 The birds 为复数，用 are singing。"
+    }
+  ]
+}

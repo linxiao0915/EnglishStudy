@@ -1,0 +1,110 @@
+{
+  "id": "cet6-grammar-11",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 11,
+  "title": "六级语法 Unit 11：学术倒装句与 It 强调句型",
+  "subtitle": "否定词前置部分倒装 · Only + 状语倒装 · It is...that 精准识别",
+  "items": [
+    {
+      "id": "c6g11-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握否定副词及 Only + 状语置于句首时的部分倒装规则",
+      "rule_title": "Not only / Rarely / Seldom / Only + 状语 + 助动词 + 主语 + 动词",
+      "explanation": "六级写作与阅读高频强调结构：将否定词（not only, never, rarely, little）或 only + 介词短语/状语从句提前到句首时，主句必须采用部分倒装（把助动词/情态动词/be 提到主语之前）。",
+      "examples": [
+        {
+          "en": "Not only does urban transit reduce emissions, but it also eases congestion.",
+          "cn": "城市公共交通不仅减少排放，还能缓解拥堵。",
+          "note": "Not only + does + 主语 + 动词原形"
+        },
+        {
+          "en": "Only when empirical data are replicated can a theory gain wide acceptance.",
+          "cn": "只有当实证数据可重复时，理论才能获得广泛认可。",
+          "note": "主句 can 提前至 a theory 之前"
+        }
+      ],
+      "question": "选出正确倒装句式：Only by integrating local knowledge ___ sustainable conservation.",
+      "options": [
+        {
+          "id": "communities can achieve",
+          "text": "communities can achieve"
+        },
+        {
+          "id": "can communities achieve",
+          "text": "can communities achieve"
+        },
+        {
+          "id": "achieve communities can",
+          "text": "achieve communities can"
+        }
+      ],
+      "correct_option": "can communities achieve",
+      "analysis": "Only + by 介词短语作方式状语置于句首，主句需部分倒装，将情态动词 can 提到主语 communities 前。",
+      "formula": "Only + 状语 + 助动词/情态动词 + 主语 + 谓语动词",
+      "pitfall": "注意：Only 修饰主语（如 Only a few experts know...）时不倒装！",
+      "chunks": [
+        {
+          "text": "Only by integrating local knowledge",
+          "role": "modifier",
+          "label": "Only + 方式状语前置"
+        },
+        {
+          "text": "can",
+          "role": "verb",
+          "label": "倒装提前的情态动词"
+        },
+        {
+          "text": "communities",
+          "role": "subject",
+          "label": "主句主语"
+        },
+        {
+          "text": "achieve sustainable conservation.",
+          "role": "clause",
+          "label": "谓语动词及宾语"
+        }
+      ]
+    },
+    {
+      "id": "c6g11-2",
+      "type": "grammar_lesson",
+      "prompt": "快速鉴别 It is/was...that 强调句与 It 形式主语从句",
+      "rule_title": "强调句还原检验法：去掉 It is/was 和 that",
+      "explanation": "把句中的 It is/was 和 that 删去，若剩余词序仍构成语法完整、意思通顺的句子，即为强调句；否则是主语从句。",
+      "examples": [
+        {
+          "en": "It was the shift in ocean currents that disrupted coastal fisheries.",
+          "cn": "正是洋流的变化扰乱了沿海渔业。",
+          "note": "去掉 It was...that 后主谓宾完整 → 强调句"
+        },
+        {
+          "en": "It is widely acknowledged that early intervention improves outcomes.",
+          "cn": "人们普遍认为早期干预能改善结果。",
+          "note": "去掉后不完整 → 形式主语从句"
+        }
+      ],
+      "question": "选出正确连接词：It was not until the sensor network was upgraded ___ engineers detected the micro-leaks.",
+      "options": [
+        {
+          "id": "when",
+          "text": "when"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "which",
+          "text": "which"
+        }
+      ],
+      "correct_option": "that",
+      "analysis": "这是 not until 的强调句型 It was not until ... that ...，强调时间状语时仍固定用 that 而非 when。",
+      "formula": "It is/was + 被强调部分（主/宾/状） + that / who + 句子其余部分",
+      "pitfall": "强调时间或地点状语时，不要受中文影响误填 when 或 where，必须用 that！"
+    }
+  ]
+}

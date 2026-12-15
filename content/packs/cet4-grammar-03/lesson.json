@@ -1,0 +1,76 @@
+{
+  "id": "cet4-grammar-03",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 3,
+  "title": "四级语法 Unit 3：高频时态辨析与客观被动语态",
+  "subtitle": "现在完成时 vs 一般过去时 · 过去完成时 · 被动进行时",
+  "items": [
+    {
+      "id": "c4g3-1",
+      "type": "grammar_lesson",
+      "prompt": "区分 since / over the past decade 与具体过去时间",
+      "rule_title": "现在完成时（have/has done）标志词",
+      "explanation": "见到 over the past decade / in recent years / since + 过去时间点，主句一律用现在完成时。",
+      "examples": [
+        {
+          "en": "Renewable energy capacity has doubled over the past five years.",
+          "cn": "在过去五年里可再生能源装机容量翻了一番。",
+          "note": "over the past five years → has doubled"
+        }
+      ],
+      "question": "选出正确时态：Great changes ___ place in campus libraries since 2020.",
+      "options": [
+        {
+          "id": "took",
+          "text": "took"
+        },
+        {
+          "id": "have taken",
+          "text": "have taken"
+        },
+        {
+          "id": "had taken",
+          "text": "had taken"
+        }
+      ],
+      "correct_option": "have taken",
+      "analysis": "since 2020 表示从过去持续到现在，且 take place 无被动语态，用 have taken。",
+      "formula": "over the past / in recent + 时间段 → have / has + 过去分词",
+      "pitfall": "take place / happen / occur / belong to 均为不及物动词，绝不能用被动语态！"
+    },
+    {
+      "id": "c4g3-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握四级阅读高频的现在进行被动语态",
+      "rule_title": "正在被……（am/is/are + being + done）",
+      "explanation": "当强调某项措施或工程目前正在被推进时，用 is/are being done。",
+      "examples": [
+        {
+          "en": "New charging stations are being installed across the city.",
+          "cn": "全市正在安装新的充电桩。",
+          "note": "are being installed 正在被安装"
+        }
+      ],
+      "question": "选出正确填空：The ancient manuscript ___ digitized by specialists right now.",
+      "options": [
+        {
+          "id": "is",
+          "text": "is"
+        },
+        {
+          "id": "is being",
+          "text": "is being"
+        },
+        {
+          "id": "has",
+          "text": "has"
+        }
+      ],
+      "correct_option": "is being",
+      "analysis": "right now 提示正在进行，manuscript 与 digitize 为被动关系，用 is being digitized。"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "cet4-grammar-06",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "grammar",
+  "book": "四级核心语法与翻译句型",
+  "unit_order": 6,
+  "title": "四级语法 Unit 6：名词性从句与翻译高频倒装/虚拟句型",
+  "subtitle": "what 主语/表语从句 ·同位语从句 · Not only 部分倒装",
+  "items": [
+    {
+      "id": "c4g6-1",
+      "type": "grammar_lesson",
+      "prompt": "精准区分 that 与 what 引导的名词性从句",
+      "rule_title": "what = the thing(s) that（既引导从句又充当成分）",
+      "explanation": "在主语/宾语/表语从句中：从句不缺成分且句意确定用 that；从句缺主/宾/表语指『所……的事物』用 what。",
+      "examples": [
+        {
+          "en": "What matters most in language learning is consistent daily input.",
+          "cn": "语言学习中最重要的是持续的每日输入。",
+          "note": "What 作主语从句的主语"
+        }
+      ],
+      "question": "选出正确引导词：___ impressed the examiners was her clear pronunciation.",
+      "options": [
+        {
+          "id": "That",
+          "text": "That"
+        },
+        {
+          "id": "What",
+          "text": "What"
+        },
+        {
+          "id": "Which",
+          "text": "Which"
+        }
+      ],
+      "correct_option": "What",
+      "analysis": "主语从句缺少主语（什么打动了考官），用 What 引导并充当从句主语。"
+    },
+    {
+      "id": "c4g6-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握四级翻译满分句型 Not only... but also 部分倒装",
+      "rule_title": "否定词置于句首引起主句/前一分句部分倒装",
+      "explanation": "Not only 放句首时，紧跟它的第一分句必须写成一般疑问句语序（助动词/情态动词/be 提前），but also 后面的第二分句不倒装！",
+      "examples": [
+        {
+          "en": "Not only does exercise build stamina, but it also relieves anxiety.",
+          "cn": "运动不仅增强耐力，还能缓解焦虑。",
+          "note": "前倒 does exercise build，后不倒"
+        }
+      ],
+      "question": "选出正确语序：Not only ___ energy, but urban trees also filter airborne dust.",
+      "options": [
+        {
+          "id": "they save",
+          "text": "they save"
+        },
+        {
+          "id": "do they save",
+          "text": "do they save"
+        },
+        {
+          "id": "saved they",
+          "text": "saved they"
+        }
+      ],
+      "correct_option": "do they save",
+      "analysis": "Not only 位于句首触发第一分句部分倒装，一般现在时复数主语借助动词 do → do they save。"
+    }
+  ]
+}

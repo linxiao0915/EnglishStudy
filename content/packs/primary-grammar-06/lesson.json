@@ -1,0 +1,48 @@
+{
+  "id": "primary-grammar-06",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "grammar",
+  "book": "小学全阶段语法 6 讲",
+  "unit_order": 6,
+  "title": "小学语法 Unit 6：一般将来时与时间介词 in / on / at",
+  "subtitle": "will / be going to + 动词原形 · 介词口诀",
+  "items": [
+    {
+      "id": "pg6-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握时间介词 in / on / at 的经典口诀",
+      "rule_title": "in 年月季、on 具体某天、at 时刻点",
+      "explanation": "in 用在年/月/季节/早中晚（in May, in the morning）；on 用在星期/具体某一天（on Monday, on June 1st）；at 用在具体钟点（at 7:30）。",
+      "examples": [
+        {
+          "en": "We have English class on Monday.",
+          "cn": "我们周一有英语课。",
+          "note": "星期用 on"
+        },
+        {
+          "en": "I get up at seven o'clock.",
+          "cn": "我七点起床。",
+          "note": "时刻用 at"
+        }
+      ],
+      "question": "选出正确介词：My birthday is ___ October 5th.",
+      "options": [
+        {
+          "id": "in",
+          "text": "in"
+        },
+        {
+          "id": "on",
+          "text": "on"
+        },
+        {
+          "id": "at",
+          "text": "at"
+        }
+      ],
+      "correct_option": "on",
+      "analysis": "October 5th 是具体某一天，介词必须用 on。"
+    }
+  ]
+}

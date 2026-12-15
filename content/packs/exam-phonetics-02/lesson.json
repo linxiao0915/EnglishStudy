@@ -1,0 +1,48 @@
+{
+  "id": "exam-phonetics-02",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "phonetics",
+  "unit_order": 2,
+  "title": "国际音标 Unit 2：咬舌音 /θ/ vs /ð/ 与口语弱读连读",
+  "subtitle": "雅思口语发音提分核心 · 舌位矫正 · 录音自查",
+  "items": [
+    {
+      "id": "ep2-1",
+      "type": "phonics_card",
+      "prompt": "攻克中国学习者最易出错的咬舌音 /θ/（清）与 /ð/（浊），避免读成 /s/ 或 /z/",
+      "symbol": "/θ/ vs /ð/",
+      "rule_title": "齿间摩擦音 /θ/ 与 /ð/",
+      "mouth_tip": "舌尖轻抵上下门牙之间送气：/θ/ 声带不振动（think, thank, both）；/ð/ 声带振动（this, that, smooth）。",
+      "segments": ["th", "ink", " / ", "th", "is"],
+      "highlight_index": 0,
+      "examples": [
+        { "word": "think / sink", "phonetic": "/θɪŋk/ vs /sɪŋk/", "meaning": "思考 / 下沉" },
+        { "word": "three / free", "phonetic": "/θriː/ vs /friː/", "meaning": "三 / 免费" },
+        { "word": "weather / feather", "phonetic": "/ˈweðər/ · /ˈfeðər/", "meaning": "天气 · 羽毛" }
+      ],
+      "tts_text": "I think these three methods are both thorough and smooth.",
+      "audio": "audio/ep2-1.mp3",
+      "vocab": [
+        { "word": "thorough", "phonetic": "/ˈθʌrə/", "meaning": "adj. 彻底的；详尽的", "source_sentence": "I think these three methods are both thorough and smooth." }
+      ]
+    },
+    {
+      "id": "ep2-2",
+      "type": "phonics_card",
+      "prompt": "掌握英语母语者自然的辅元连读（C+V Linking），同时提升听力抓词速度与口语流利度",
+      "symbol": "C + V Linking",
+      "rule_title": "辅音 + 元音自然连读",
+      "mouth_tip": "前词以辅音结尾、后词以元音开头时直接拼在一起读：check_it_out → che-ki-tout；an_hour → a-nour。",
+      "segments": ["check", "it", "out"],
+      "highlight_index": 1,
+      "examples": [
+        { "word": "check it out", "phonetic": "/tʃe-kɪ-taʊt/", "meaning": "去看看；核实一下" },
+        { "word": "not at all", "phonetic": "/nɒ-tæ-tɔːl/", "meaning": "一点也不" }
+      ],
+      "tts_text": "Not at all, you can check it out in an hour.",
+      "audio": "audio/ep2-2.mp3",
+      "vocab": []
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "primary-phonics-01",
+  "version": "1.0.1",
+  "stage": "primary",
+  "module": "phonetics",
+  "unit_order": 1,
+  "title": "自然拼读 Unit 1：短元音 a / e / i 拼读规则",
+  "subtitle": "音素拆解 · 发音要领 · 例词跟读录音",
+  "items": [
+    {
+      "id": "pp-1",
+      "type": "phonics_card",
+      "prompt": "学习短元音 /æ/（字母 a 在闭音节中的发音），听音并跟读例词",
+      "symbol": "a → /æ/",
+      "rule_title": "闭音节短元音 a",
+      "mouth_tip": "嘴巴向两侧微微咧开，下巴压低，发出短促有力的 /æ/（类似“梅花音”）。",
+      "segments": [
+        "c",
+        "a",
+        "t"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "cat",
+          "phonetic": "/kæt/",
+          "meaning": "猫"
+        },
+        {
+          "word": "bag",
+          "phonetic": "/bæɡ/",
+          "meaning": "书包"
+        },
+        {
+          "word": "map",
+          "phonetic": "/mæp/",
+          "meaning": "地图"
+        }
+      ],
+      "tts_text": "cat, bag, map. A black cat is in the bag.",
+      "audio": "audio/pp-1.mp3",
+      "vocab": [
+        {
+          "word": "bag",
+          "phonetic": "/bæɡ/",
+          "meaning": "n. 包；书包",
+          "source_sentence": "A black cat is in the bag."
+        }
+      ]
+    },
+    {
+      "id": "pp-2",
+      "type": "phonics_card",
+      "prompt": "学习短元音 /e/（字母 e 在闭音节中的发音），对比 /æ/ 的口型大小",
+      "symbol": "e → /e/",
+      "rule_title": "闭音节短元音 e",
+      "mouth_tip": "嘴唇自然微张，开口比 /æ/ 小一半，短促发 /e/。",
+      "segments": [
+        "p",
+        "e",
+        "n"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "pen",
+          "phonetic": "/pen/",
+          "meaning": "钢笔"
+        },
+        {
+          "word": "desk",
+          "phonetic": "/desk/",
+          "meaning": "书桌"
+        },
+        {
+          "word": "red",
+          "phonetic": "/red/",
+          "meaning": "红色的"
+        }
+      ],
+      "tts_text": "pen, desk, red. The red pen is on the desk.",
+      "audio": "audio/pp-2.mp3",
+      "vocab": [
+        {
+          "word": "desk",
+          "phonetic": "/desk/",
+          "meaning": "n. 书桌",
+          "source_sentence": "The red pen is on the desk."
+        }
+      ]
+    }
+  ]
+}

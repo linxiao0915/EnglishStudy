@@ -1,0 +1,50 @@
+{
+  "id": "primary-grammar-01",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "grammar",
+  "unit_order": 1,
+  "title": "小学语法 Unit 1：Be 动词 am / is / are 的用法",
+  "subtitle": "核心口诀 · 例句对比 · 即时小测",
+  "items": [
+    {
+      "id": "pg-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握 I / you / he / she / it / 复数主语搭配 Be 动词的核心规则",
+      "rule_title": "Be 动词搭配口诀",
+      "explanation": "I 用 am，you 用 are，is 连着 he / she / it；单数名词用 is，复数名词全部用 are。",
+      "examples": [
+        { "en": "I am a primary school student.", "cn": "我是一名小学生。", "note": "I + am" },
+        { "en": "This ruler is long.", "cn": "这把尺子很长。", "note": "单数主语 + is" },
+        { "en": "These books are new.", "cn": "这些书是新的。", "note": "复数主语 + are" }
+      ],
+      "question": "选出正确的填空：My pencils ___ in the schoolbag.",
+      "options": [
+        { "id": "am", "text": "am" },
+        { "id": "is", "text": "is" },
+        { "id": "are", "text": "are" }
+      ],
+      "correct_option": "are",
+      "analysis": "主语 My pencils 是复数，因此 Be 动词必须用 are。"
+    },
+    {
+      "id": "pg-2",
+      "type": "grammar_lesson",
+      "prompt": "巩固第三人称单数主语的 Be 动词用法",
+      "rule_title": "单数人称与物品主语",
+      "explanation": "当主语是一个人（如 Tom, my sister）或一件物品（如 the eraser）时，统一使用 is。",
+      "examples": [
+        { "en": "She is my good friend.", "cn": "她是我的好朋友。", "note": "She + is" },
+        { "en": "The classroom is quiet.", "cn": "教室很安静。", "note": "单数名词 + is" }
+      ],
+      "question": "选出正确的填空：Tom ___ ready for English class.",
+      "options": [
+        { "id": "am", "text": "am" },
+        { "id": "is", "text": "is" },
+        { "id": "are", "text": "are" }
+      ],
+      "correct_option": "is",
+      "analysis": "Tom 是第三人称单数，应该用 is。"
+    }
+  ]
+}

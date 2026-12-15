@@ -1,0 +1,47 @@
+{
+  "id": "exam-vocab-01",
+  "version": "1.0.1",
+  "stage": "ielts",
+  "module": "vocabulary",
+  "unit_order": 1,
+  "title": "四六级 / 雅思高频词书 Unit 1：学术研究与效率",
+  "subtitle": "高频学术词 · 语境例句 · 拼写自测入库",
+  "items": [
+    {
+      "id": "ev-1",
+      "type": "vocab_drill",
+      "prompt": "掌握四六级与雅思阅读高频词：认读词义并完成拼写检验",
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "meaning": "adj. 可持续的；能长期维持的",
+      "example": "A sustainable study routine matters more than occasional overnight cramming.",
+      "translation": "可持续的学习节奏比偶尔通宵突击更重要。",
+      "tts_text": "sustainable. A sustainable study routine matters more than occasional overnight cramming.",
+      "audio": "audio/ev-1.mp3"
+    },
+    {
+      "id": "ev-2",
+      "type": "vocab_drill",
+      "prompt": "掌握雅思/托福写作与阅读高频词：认读词义并完成拼写检验",
+      "word": "comprehensive",
+      "phonetic": "/ˌkɒmprɪˈhensɪv/",
+      "meaning": "adj. 全面的；综合性的",
+      "example": "The report provides a comprehensive overview of urban public transport.",
+      "translation": "这份报告对城市公共交通提供了全面概述。",
+      "tts_text": "comprehensive. The report provides a comprehensive overview of urban public transport.",
+      "audio": "audio/ev-2.mp3"
+    },
+    {
+      "id": "ev-3",
+      "type": "vocab_drill",
+      "prompt": "掌握四六级/托福听力高频词：认读词义并完成拼写检验",
+      "word": "priority",
+      "phonetic": "/praɪˈɒrəti/",
+      "meaning": "n. 优先事项；当务之急",
+      "example": "Building listening fluency should be a top priority during exam preparation.",
+      "translation": "在备考期间，培养听力流畅度应当是首要任务。",
+      "tts_text": "priority. Building listening fluency should be a top priority during exam preparation.",
+      "audio": "audio/ev-3.mp3"
+    }
+  ]
+}

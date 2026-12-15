@@ -1,0 +1,84 @@
+{
+  "id": "primary-grammar-03",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "grammar",
+  "book": "小学全阶段语法 6 讲",
+  "unit_order": 3,
+  "title": "小学语法 Unit 3：名词单复数与冠词 a / an / the",
+  "subtitle": "可数名词复数变化 · a/an 辨析 · 特指 the",
+  "items": [
+    {
+      "id": "pg3-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握元音音素开头用 an、辅音音素开头用 a 的核心原则",
+      "rule_title": "不定冠词 a 与 an 的区别",
+      "explanation": "看单词读音的第一个音素（不是字母！）：元音音素开头用 an（an apple, an eraser, an hour）；辅音音素开头用 a（a book, a university）。",
+      "examples": [
+        {
+          "en": "I have an eraser and a ruler.",
+          "cn": "我有一块橡皮和一把尺子。",
+          "note": "eraser /ɪ/ 元音音素 → an"
+        },
+        {
+          "en": "It takes an hour.",
+          "cn": "这需要一小时。",
+          "note": "hour 中 h 不发音 → an"
+        }
+      ],
+      "question": "选出正确填空：There is ___ orange on the desk.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a"
+        },
+        {
+          "id": "an",
+          "text": "an"
+        },
+        {
+          "id": "the",
+          "text": "the"
+        }
+      ],
+      "correct_option": "an",
+      "analysis": "orange 以元音音素 /ɒ/ 开头且首次泛指提到，用 an。"
+    },
+    {
+      "id": "pg3-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握常见可数名词复数变化规律",
+      "rule_title": "名词复数加 -s / -es / 变 y 为 i 加 -es",
+      "explanation": "一般直接加 -s；以 s/x/sh/ch 结尾加 -es（box → boxes）；辅音字母 + y 结尾变 y 为 i 加 -es（story → stories）。",
+      "examples": [
+        {
+          "en": "Two boxes of crayons.",
+          "cn": "两盒蜡笔。",
+          "note": "box → boxes"
+        },
+        {
+          "en": "Three English stories.",
+          "cn": "三个英语故事。",
+          "note": "story → stories"
+        }
+      ],
+      "question": "选出正确复数形式：We have five new ___ in the bag.",
+      "options": [
+        {
+          "id": "boxs",
+          "text": "boxs"
+        },
+        {
+          "id": "boxes",
+          "text": "boxes"
+        },
+        {
+          "id": "box",
+          "text": "box"
+        }
+      ],
+      "correct_option": "boxes",
+      "analysis": "box 以 x 结尾，变复数必须加 -es → boxes。"
+    }
+  ]
+}

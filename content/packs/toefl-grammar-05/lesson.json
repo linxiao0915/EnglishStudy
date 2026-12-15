@@ -1,0 +1,74 @@
+{
+  "id": "toefl-grammar-05",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术阅读长难句精讲",
+  "unit_order": 5,
+  "title": "托福语法 Unit 5：多重并列对称、省略与插入语剥离",
+  "subtitle": "not A but B · 双破折号插入语 · 状语从句主语+be省略",
+  "items": [
+    {
+      "id": "tg5-1",
+      "type": "grammar_lesson",
+      "prompt": "在句子简化题中快速识破 not... but (rather)... 核心重心",
+      "rule_title": "not A, but (rather) B（不是 A，而是 B）",
+      "explanation": "托福长难句常在 not 后面跟长达两行的修饰成分，阅读时重心应直接锁定在 but rather 之后的 B！",
+      "examples": [
+        {
+          "en": "Migration is triggered not by sudden cold snaps, but rather by gradual changes in daylight length.",
+          "cn": "迁徙并非由突如其来的寒潮触发，而是由日照时长的渐进变化触发。",
+          "note": "重心在 but rather by..."
+        }
+      ],
+      "question": "选出对称并列正确的一项：Ancient glassmakers valued quartz not for its rarity ___ for its purity.",
+      "options": [
+        {
+          "id": "and",
+          "text": "and"
+        },
+        {
+          "id": "but",
+          "text": "but"
+        },
+        {
+          "id": "or",
+          "text": "or"
+        }
+      ],
+      "correct_option": "but",
+      "analysis": "not for A, but for B 构成严格对称的否定转折介词短语并列。"
+    },
+    {
+      "id": "tg5-2",
+      "type": "grammar_lesson",
+      "prompt": "还原 when / while / if / once + 分词或形容词的状语从句省略",
+      "rule_title": "当从句主语与主句主语一致且含 be 动词时，可省略『主语 + be』",
+      "explanation": "When exposed to ultraviolet light, the mineral glows green = When (the mineral is) exposed to...",
+      "examples": [
+        {
+          "en": "Once established in a new habitat, invasive grasses outcompete native flora.",
+          "cn": "一旦在新栖息地扎根，入侵草类就会在竞争中压倒本土植物。",
+          "note": "Once (they are) established..."
+        }
+      ],
+      "question": "选出正确形式：Though ___ fragile, spider silk possesses higher tensile strength than steel of equal weight.",
+      "options": [
+        {
+          "id": "appears",
+          "text": "appears"
+        },
+        {
+          "id": "seemingly",
+          "text": "seemingly"
+        },
+        {
+          "id": "it seemingly",
+          "text": "it seemingly"
+        }
+      ],
+      "correct_option": "seemingly",
+      "analysis": "Though (spider silk is) seemingly fragile 省略了主语与系动词 is，保留副词 seemingly 修饰形容词 fragile。"
+    }
+  ]
+}

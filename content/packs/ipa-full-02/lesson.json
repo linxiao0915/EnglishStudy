@@ -1,0 +1,250 @@
+{
+  "id": "ipa-full-02",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 4,
+  "title": "48 国际音标 Unit 2：后元音（6 个）",
+  "subtitle": "/ɑː/ /ʌ/ /ɔː/ /ɒ/ /uː/ /ʊ/ · 口腔后部共鸣",
+  "items": [
+    {
+      "id": "ipa-full-02-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɑː/（长元音 /ɑː/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɑː/",
+      "rule_title": "长元音 /ɑː/",
+      "mouth_tip": "口张大，舌身压低后缩，拉长发浑厚的“啊”。",
+      "segments": [
+        "c",
+        "ar"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "car",
+          "phonetic": "/kɑː/",
+          "meaning": "汽车"
+        },
+        {
+          "word": "park",
+          "phonetic": "/pɑːk/",
+          "meaning": "公园"
+        },
+        {
+          "word": "start",
+          "phonetic": "/stɑːt/",
+          "meaning": "开始"
+        }
+      ],
+      "tts_text": "car, park, start. Park the car and start.",
+      "vocab": [
+        {
+          "word": "car",
+          "phonetic": "/kɑː/",
+          "meaning": "汽车",
+          "source_sentence": "car, park, start. Park the car and start."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-02-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /ʌ/（短元音 /ʌ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ʌ/",
+      "rule_title": "短元音 /ʌ/",
+      "mouth_tip": "口半开放松，舌中部稍抬，短促发轻“阿”。",
+      "segments": [
+        "c",
+        "u",
+        "p"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "cup",
+          "phonetic": "/kʌp/",
+          "meaning": "杯子"
+        },
+        {
+          "word": "bus",
+          "phonetic": "/bʌs/",
+          "meaning": "公交车"
+        },
+        {
+          "word": "luck",
+          "phonetic": "/lʌk/",
+          "meaning": "运气"
+        }
+      ],
+      "tts_text": "cup, bus, luck. Good luck on the bus.",
+      "vocab": [
+        {
+          "word": "cup",
+          "phonetic": "/kʌp/",
+          "meaning": "杯子",
+          "source_sentence": "cup, bus, luck. Good luck on the bus."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-02-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɔː/（长元音 /ɔː/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɔː/",
+      "rule_title": "长元音 /ɔː/",
+      "mouth_tip": "双唇收圆向前突出，舌后部抬起拉长。",
+      "segments": [
+        "d",
+        "oor"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "door",
+          "phonetic": "/dɔː/",
+          "meaning": "门"
+        },
+        {
+          "word": "more",
+          "phonetic": "/mɔː/",
+          "meaning": "更多"
+        },
+        {
+          "word": "talk",
+          "phonetic": "/tɔːk/",
+          "meaning": "交谈"
+        }
+      ],
+      "tts_text": "door, more, talk. Open the door and talk more.",
+      "vocab": [
+        {
+          "word": "door",
+          "phonetic": "/dɔː/",
+          "meaning": "门",
+          "source_sentence": "door, more, talk. Open the door and talk more."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-02-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɒ/（短元音 /ɒ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɒ/",
+      "rule_title": "短元音 /ɒ/",
+      "mouth_tip": "口张大双唇略圆，舌后部低平，短促有力。",
+      "segments": [
+        "h",
+        "o",
+        "t"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "hot",
+          "phonetic": "/hɒt/",
+          "meaning": "热的"
+        },
+        {
+          "word": "box",
+          "phonetic": "/bɒks/",
+          "meaning": "盒子"
+        },
+        {
+          "word": "stop",
+          "phonetic": "/stɒp/",
+          "meaning": "停止"
+        }
+      ],
+      "tts_text": "hot, box, stop. Stop by the coffee shop.",
+      "vocab": [
+        {
+          "word": "hot",
+          "phonetic": "/hɒt/",
+          "meaning": "热的",
+          "source_sentence": "hot, box, stop. Stop by the coffee shop."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-02-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /uː/（长元音 /uː/）：先听示范发音，再录音跟读对比",
+      "symbol": "/uː/",
+      "rule_title": "长元音 /uː/",
+      "mouth_tip": "双唇收小成圆形并前突，发音饱满拉长。",
+      "segments": [
+        "f",
+        "oo",
+        "d"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "food",
+          "phonetic": "/fuːd/",
+          "meaning": "食物"
+        },
+        {
+          "word": "blue",
+          "phonetic": "/bluː/",
+          "meaning": "蓝色"
+        },
+        {
+          "word": "room",
+          "phonetic": "/ruːm/",
+          "meaning": "房间"
+        }
+      ],
+      "tts_text": "food, blue, room. Good food in the blue room.",
+      "vocab": [
+        {
+          "word": "food",
+          "phonetic": "/fuːd/",
+          "meaning": "食物",
+          "source_sentence": "food, blue, room. Good food in the blue room."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-02-i6",
+      "type": "phonics_card",
+      "prompt": "掌握 /ʊ/（短元音 /ʊ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ʊ/",
+      "rule_title": "短元音 /ʊ/",
+      "mouth_tip": "双唇微圆放松，比 /uː/ 开口略大且短促。",
+      "segments": [
+        "b",
+        "oo",
+        "k"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "book",
+          "phonetic": "/bʊk/",
+          "meaning": "书"
+        },
+        {
+          "word": "look",
+          "phonetic": "/lʊk/",
+          "meaning": "看"
+        },
+        {
+          "word": "good",
+          "phonetic": "/ɡʊd/",
+          "meaning": "好的"
+        }
+      ],
+      "tts_text": "book, look, good. Look at this good book.",
+      "vocab": [
+        {
+          "word": "book",
+          "phonetic": "/bʊk/",
+          "meaning": "书",
+          "source_sentence": "book, look, good. Look at this good book."
+        }
+      ]
+    }
+  ]
+}

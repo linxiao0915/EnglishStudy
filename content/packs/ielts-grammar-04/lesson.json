@@ -1,0 +1,74 @@
+{
+  "id": "ielts-grammar-04",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思学术语法与高分句式",
+  "unit_order": 4,
+  "title": "雅思语法 Unit 4：学术阅读多层后置定语与同位语从句拆解",
+  "subtitle": "抽象名词 + that 同位语从句 · 分词短语层层修饰",
+  "items": [
+    {
+      "id": "ig4-1",
+      "type": "grammar_lesson",
+      "prompt": "一眼区分同位语从句与定语从句中的 that",
+      "rule_title": "evidence / assumption / claim / consensus + that + 完整陈述句",
+      "explanation": "当 that 前面是 assumption, notion, evidence 等抽象名词，且 that 后是成分完整的陈述句（解释该名词的具体内容）时，为同位语从句，that 不作成分但不可省。",
+      "examples": [
+        {
+          "en": "The assumption that bilingualism delays speech in children has been refuted.",
+          "cn": "认为双语会推迟儿童语言发育的假设已被推翻。",
+          "note": "核心主干：The assumption has been refuted."
+        }
+      ],
+      "question": "找出本句的主句谓语：The widespread belief that longer school hours automatically boost grades ignores student fatigue.",
+      "options": [
+        {
+          "id": "automatically boost",
+          "text": "automatically boost"
+        },
+        {
+          "id": "ignores",
+          "text": "ignores"
+        },
+        {
+          "id": "boost grades",
+          "text": "boost grades"
+        }
+      ],
+      "correct_option": "ignores",
+      "analysis": "that longer school hours... grades 是解释 belief 的同位语从句；整句真正的主干是 The belief ignores student fatigue。"
+    },
+    {
+      "id": "ig4-2",
+      "type": "grammar_lesson",
+      "prompt": "快速定位介词 + which 引导的学术定语从句",
+      "rule_title": "by which / through which / on which",
+      "explanation": "雅思阅读常出现 the mechanism by which...（借由该机制……）或 the extent to which...（在……程度上）。",
+      "examples": [
+        {
+          "en": "Researchers identified the pathway through which tree canopies cool urban streets.",
+          "cn": "研究人员查明了树冠给城市街道降温的途径。",
+          "note": "cool urban streets through the pathway"
+        }
+      ],
+      "question": "选出正确介词搭配：The degree ___ early nutrition shapes adult health surprised the panel.",
+      "options": [
+        {
+          "id": "in which",
+          "text": "in which"
+        },
+        {
+          "id": "to which",
+          "text": "to which"
+        },
+        {
+          "id": "at which",
+          "text": "at which"
+        }
+      ],
+      "correct_option": "to which",
+      "analysis": "固定搭配 to a certain degree（在某种程度上），移至定语从句关系词前即为 the degree to which。"
+    }
+  ]
+}

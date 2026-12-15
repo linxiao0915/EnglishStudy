@@ -1,0 +1,30 @@
+{
+  "id": "cet6-speak-01",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "speaking",
+  "book": "四六级 / 雅思托福高分口语跟读",
+  "unit_order": 4,
+  "title": "六级口语思辨 Unit 4：Artificial Intelligence in Higher Education",
+  "subtitle": "学术讨论高分句式 · 权衡效率与独立思考",
+  "items": [
+    {
+      "id": "c6s1-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读让步转折高分句：",
+      "tts_text": "While artificial intelligence accelerates literature searches, critical thinking can never be outsourced to algorithms.",
+      "text": "While artificial intelligence accelerates literature searches, critical thinking can never be outsourced to algorithms.",
+      "translation": "尽管人工智能加速了文献检索，但批判性思维绝不能外包给算法。",
+      "vocab": []
+    },
+    {
+      "id": "c6s1-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读建议措施句：",
+      "tts_text": "Universities ought to guide students to use smart tools ethically and independently.",
+      "text": "Universities ought to guide students to use smart tools ethically and independently.",
+      "translation": "高校应当引导学生合乎伦理且独立地使用智能工具。",
+      "vocab": []
+    }
+  ]
+}

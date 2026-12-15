@@ -1,0 +1,45 @@
+{
+  "id": "ielts-speaking-01",
+  "version": "1.0.1",
+  "stage": "ielts",
+  "module": "speaking",
+  "unit_order": 1,
+  "title": "雅思 / 托福口语 Unit 1：Part 1 学习习惯与日常话题",
+  "subtitle": "直接回答 + 理由展开结构 · 逐句跟读 · 录音回听自查",
+  "items": [
+    {
+      "id": "is-1",
+      "type": "sentence_shadow",
+      "prompt": "考官提问：Do you prefer studying in the morning or at night?（练习“结论 + 原因”自然表达并录音回听）",
+      "text": "I definitely prefer studying in the morning because my mind feels much sharper after a good night's sleep.",
+      "translation": "我绝对更喜欢在早上学习，因为睡完好觉后我的头脑清醒得多。",
+      "tts_text": "I definitely prefer studying in the morning because my mind feels much sharper after a good night's sleep.",
+      "audio": "audio/is-1.mp3",
+      "vocab": [
+        {
+          "word": "definitely",
+          "phonetic": "/ˈdefɪnətli/",
+          "meaning": "adv. 肯定地；明确地（口语高频态度副词）",
+          "source_sentence": "I definitely prefer studying in the morning because my mind feels much sharper."
+        }
+      ]
+    },
+    {
+      "id": "is-2",
+      "type": "sentence_shadow",
+      "prompt": "考官提问：How do you usually practice English speaking?（练习连贯衔接词与录音回听）",
+      "text": "To build fluency, I usually shadow short audio clips for twenty minutes a day and listen back to my own recordings.",
+      "translation": "为了培养流利度，我通常每天跟读二十分钟短音频并回听自己的录音。",
+      "tts_text": "To build fluency, I usually shadow short audio clips for twenty minutes a day and listen back to my own recordings.",
+      "audio": "audio/is-2.mp3",
+      "vocab": [
+        {
+          "word": "fluency",
+          "phonetic": "/ˈfluːənsi/",
+          "meaning": "n. 流利度；流畅",
+          "source_sentence": "To build fluency, I usually shadow short audio clips for twenty minutes a day."
+        }
+      ]
+    }
+  ]
+}

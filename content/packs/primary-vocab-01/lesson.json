@@ -1,0 +1,47 @@
+{
+  "id": "primary-vocab-01",
+  "version": "1.0.1",
+  "stage": "primary",
+  "module": "vocabulary",
+  "unit_order": 1,
+  "title": "小学词书 Unit 1：校园与学习用品",
+  "subtitle": "核心词认读 · 拼写检验 · 自动入复习队列",
+  "items": [
+    {
+      "id": "pv-1",
+      "type": "vocab_drill",
+      "prompt": "先听音认读并记忆词义，再完成拼写检验",
+      "word": "classroom",
+      "phonetic": "/ˈklɑːsruːm/",
+      "meaning": "n. 教室",
+      "example": "Our classroom is bright and clean.",
+      "translation": "我们的教室明亮又干净。",
+      "tts_text": "classroom. Our classroom is bright and clean.",
+      "audio": "audio/pv-1.mp3"
+    },
+    {
+      "id": "pv-2",
+      "type": "vocab_drill",
+      "prompt": "先听音认读并记忆词义，再完成拼写检验",
+      "word": "notebook",
+      "phonetic": "/ˈnəʊtbʊk/",
+      "meaning": "n. 笔记本",
+      "example": "Please write the new word in your notebook.",
+      "translation": "请把生词写在你的笔记本上。",
+      "tts_text": "notebook. Please write the new word in your notebook.",
+      "audio": "audio/pv-2.mp3"
+    },
+    {
+      "id": "pv-3",
+      "type": "vocab_drill",
+      "prompt": "先听音认读并记忆词义，再完成拼写检验",
+      "word": "teacher",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "n. 老师；教师",
+      "example": "Miss Li is our English teacher.",
+      "translation": "李老师是我们的英语老师。",
+      "tts_text": "teacher. Miss Li is our English teacher.",
+      "audio": "audio/pv-3.mp3"
+    }
+  ]
+}

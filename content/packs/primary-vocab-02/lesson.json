@@ -1,0 +1,47 @@
+{
+  "id": "primary-vocab-02",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "vocabulary",
+  "unit_order": 2,
+  "title": "小学词书 Unit 2：家庭成员与日常爱好",
+  "subtitle": "高频核心词 · 遮盖默写 · 入复习队列",
+  "items": [
+    {
+      "id": "pv2-1",
+      "type": "vocab_drill",
+      "prompt": "听音认读并完成拼写自测",
+      "word": "family",
+      "phonetic": "/ˈfæməli/",
+      "meaning": "n. 家庭；家人",
+      "example": "I love reading stories with my family.",
+      "translation": "我喜欢和家人一起读故事。",
+      "tts_text": "family. I love reading stories with my family.",
+      "audio": "audio/pv2-1.mp3"
+    },
+    {
+      "id": "pv2-2",
+      "type": "vocab_drill",
+      "prompt": "听音认读并完成拼写自测",
+      "word": "library",
+      "phonetic": "/ˈlaɪbrəri/",
+      "meaning": "n. 图书馆",
+      "example": "We borrow picture books from the school library.",
+      "translation": "我们从学校图书馆借绘本。",
+      "tts_text": "library. We borrow picture books from the school library.",
+      "audio": "audio/pv2-2.mp3"
+    },
+    {
+      "id": "pv2-3",
+      "type": "vocab_drill",
+      "prompt": "听音认读并完成拼写自测",
+      "word": "breakfast",
+      "phonetic": "/ˈbrekfəst/",
+      "meaning": "n. 早餐",
+      "example": "I have milk and eggs for breakfast every morning.",
+      "translation": "我每天早上早餐喝牛奶吃鸡蛋。",
+      "tts_text": "breakfast. I have milk and eggs for breakfast every morning.",
+      "audio": "audio/pv2-3.mp3"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "cet6-read-04",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 4,
+  "title": "CET-6 深度阅读：Circular Fashion & Textile Recycling",
+  "subtitle": "六级产业经济与环保题材 · 限时 8 分钟 · 因果与态度题训练",
+  "items": [
+    {
+      "id": "c6r4-1",
+      "type": "reading_comprehension",
+      "prompt": "限时完成六级深度精读，结合句法分析与原文证据句核对答案：",
+      "time_limit_sec": 480,
+      "tts_text": "Fast fashion has doubled global garment production since 2000 while cutting the average number of times a piece is worn by more than a third. Although charity donation bins appear to offer a sustainable exit, less than one percent of discarded textiles are currently recycled into new clothing. The primary technical hurdle is blended fabric: separating cotton fibers from polyester threads without weakening yarn strength remains costly at industrial scale. Emerging enzymatic recycling plants now use tailored biological catalysts to dissolve polyester selectively while leaving intact cotton fibers ready for spinning. Industry analysts caution, however, that technological breakthroughs alone cannot curb textile waste unless brands also design garments for durability and repair.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Fast fashion has doubled global garment production since 2000 while cutting the average number of times a piece is worn by more than a third.",
+          "translation": "自 2000 年以来，快时尚使全球服装产量翻倍，却将单件衣物的平均穿着次数削减了三分之一以上。"
+        },
+        {
+          "id": "s2",
+          "text": "Although charity donation bins appear to offer a sustainable exit, less than one percent of discarded textiles are currently recycled into new clothing.",
+          "translation": "尽管慈善捐赠箱看似提供了可持续出路，但目前只有不到 1% 的废弃纺织品被真正回收制成新衣。"
+        },
+        {
+          "id": "s3",
+          "text": "The primary technical hurdle is blended fabric: separating cotton fibers from polyester threads without weakening yarn strength remains costly at industrial scale.",
+          "translation": "主要技术瓶颈在于混纺面料：在不削弱纱线强度的前提下把棉纤维与涤纶丝分离，在工业规模上仍然成本高昂。"
+        },
+        {
+          "id": "s4",
+          "text": "Emerging enzymatic recycling plants now use tailored biological catalysts to dissolve polyester selectively while leaving intact cotton fibers ready for spinning.",
+          "translation": "新兴酶解回收工厂如今采用定制生物催化剂，选择性溶解涤纶，同时保留完整棉纤维以便重新纺纱。"
+        },
+        {
+          "id": "s5",
+          "text": "Industry analysts caution, however, that technological breakthroughs alone cannot curb textile waste unless brands also design garments for durability and repair.",
+          "translation": "然而行业分析师警告称，除非品牌同时以耐用与易修补为导向设计服装，否则仅靠技术突破无法遏制纺织垃圾。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "原因分析",
+          "stem": "What is the main technical obstacle preventing large-scale clothing-to-clothing recycling?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Consumers rarely use charity donation bins."
+            },
+            {
+              "id": "B",
+              "text": "Separating blended fibers cheaply without damaging strength is difficult."
+            },
+            {
+              "id": "C",
+              "text": "Cotton crops cannot grow alongside polyester factories."
+            },
+            {
+              "id": "D",
+              "text": "Governments forbid the resale of second-hand textiles."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句指出核心技术障碍是混纺面料分离成本高且易损纱线强度，对应 B。"
+        },
+        {
+          "id": "q2",
+          "category": "技术机制",
+          "stem": "How does enzymatic recycling handle blended fabrics?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It burns polyester to generate factory heat."
+            },
+            {
+              "id": "B",
+              "text": "It dissolves polyester selectively while preserving intact cotton fibers."
+            },
+            {
+              "id": "C",
+              "text": "It dyes old garments dark colors for direct resale."
+            },
+            {
+              "id": "D",
+              "text": "It freezes textiles to shatter synthetic threads."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句 `dissolve polyester selectively while leaving intact cotton fibers` 对应 B。"
+        },
+        {
+          "id": "q3",
+          "category": "观点态度",
+          "stem": "What reservation do industry analysts express in the final sentence?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Enzymes will soon replace all natural cotton farming."
+            },
+            {
+              "id": "B",
+              "text": "Recycling technology alone is insufficient without durable, repairable design."
+            },
+            {
+              "id": "C",
+              "text": "Fast fashion prices will double within five years."
+            },
+            {
+              "id": "D",
+              "text": "Consumers prefer synthetic fibers over organic fabrics."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句 `technological breakthroughs alone cannot curb textile waste unless brands also design garments for durability and repair` 对应 B。"
+        }
+      ]
+    }
+  ]
+}

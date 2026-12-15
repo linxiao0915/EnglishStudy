@@ -1,0 +1,74 @@
+{
+  "id": "ielts-grammar-05",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思学术语法与高分句式",
+  "unit_order": 5,
+  "title": "雅思语法 Unit 5：学术客观表达、形式主语与名词化升格",
+  "subtitle": "It is widely acknowledged that... · 动词转名词化提升正式度",
+  "items": [
+    {
+      "id": "ig5-1",
+      "type": "grammar_lesson",
+      "prompt": "用形式主语被动句替代口语化 I think / People say",
+      "rule_title": "It is widely argued / well documented that...",
+      "explanation": "学术写作避免过多主观第一人称，改用形式主语 It + 被动评价结构展现客观严谨度。",
+      "examples": [
+        {
+          "en": "It is well documented that sleep deprivation impairs working memory.",
+          "cn": "大量文献证实睡眠不足会损害工作记忆。",
+          "note": "It 形式主语，that 从句为真主语"
+        }
+      ],
+      "question": "选出最符合雅思学术写作语域的表达：___ urgent investment in flood defenses is required.",
+      "options": [
+        {
+          "id": "Everybody knows",
+          "text": "Everybody knows"
+        },
+        {
+          "id": "There is a growing consensus that",
+          "text": "There is a growing consensus that"
+        },
+        {
+          "id": "We all feel",
+          "text": "We all feel"
+        }
+      ],
+      "correct_option": "There is a growing consensus that",
+      "analysis": "There is a growing consensus that...（越来越多的共识认为……）属于标准学术书面语域。"
+    },
+    {
+      "id": "ig5-2",
+      "type": "grammar_lesson",
+      "prompt": "利用名词化（Nominalization）压缩松散分句",
+      "rule_title": "将形容词/动词短语浓缩为名词主语",
+      "explanation": "把 Because cities expand rapidly, habitats shrink 浓缩为 Rapid urban expansion accelerates habitat loss，信息密度翻倍。",
+      "examples": [
+        {
+          "en": "Prolonged exposure to traffic noise elevates stress hormones.",
+          "cn": "长期暴露在交通噪音中会升高应激激素。",
+          "note": "Prolonged exposure 名词化主语"
+        }
+      ],
+      "question": "选出正确的介词补全名词化主语：The rapid adoption ___ electric buses has improved air quality.",
+      "options": [
+        {
+          "id": "of",
+          "text": "of"
+        },
+        {
+          "id": "to",
+          "text": "to"
+        },
+        {
+          "id": "for",
+          "text": "for"
+        }
+      ],
+      "correct_option": "of",
+      "analysis": "the adoption of...（对……的采用），及物动词名词化后常用 of 引出原动作受事。"
+    }
+  ]
+}

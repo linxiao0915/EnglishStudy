@@ -1,0 +1,74 @@
+{
+  "id": "toefl-grammar-06",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术阅读长难句精讲",
+  "unit_order": 6,
+  "title": "托福语法 Unit 6：综合写作与讲座听力高频逻辑信号词体系",
+  "subtitle": "Despite vs Regardless of · 归因（attribute A to B）与反驳表达",
+  "items": [
+    {
+      "id": "tg6-1",
+      "type": "grammar_lesson",
+      "prompt": "严格区分介词短语 Despite / In spite of 与连词 Even though",
+      "rule_title": "Despite + 名词/动名词 vs Even though + 完整主谓句",
+      "explanation": "若后面只有名词短语用 Despite；若后面有完整谓语动词，必须用 Even though 或 Despite the fact that...。",
+      "examples": [
+        {
+          "en": "Despite harsh arctic winds, tundra shrubs survive by growing close to the ground.",
+          "cn": "尽管北极寒风凛冽，苔原灌木通过贴地生长存活下来。",
+          "note": "Despite + 名词短语 harsh arctic winds"
+        }
+      ],
+      "question": "选出正确引导词：___ early critics doubted the feasibility of reusable rockets, launch costs have fallen dramatically.",
+      "options": [
+        {
+          "id": "Despite",
+          "text": "Despite"
+        },
+        {
+          "id": "In spite of",
+          "text": "In spite of"
+        },
+        {
+          "id": "Even though",
+          "text": "Even though"
+        }
+      ],
+      "correct_option": "Even though",
+      "analysis": "空格后 early critics doubted... 是包含主谓宾的完整句子，必须使用从属连词 Even though。"
+    },
+    {
+      "id": "tg6-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握托福综合写作反驳阅读论点的标准句型",
+      "rule_title": "cast doubt on / challenge the claim that...",
+      "explanation": "托福综合写作核心是准确传达听力教授如何逐点反驳阅读材料（cast doubt on / contend that...）。",
+      "examples": [
+        {
+          "en": "The lecturer challenges the reading's claim that dams alone caused the salmon decline.",
+          "cn": "教授反驳了阅读材料关于仅水坝就导致鲑鱼减少的主张。",
+          "note": "claim + that 同位语从句"
+        }
+      ],
+      "question": "选出正确搭配：Historians attribute the city's prosperity ___ its strategic harbor rather than silver mines.",
+      "options": [
+        {
+          "id": "for",
+          "text": "for"
+        },
+        {
+          "id": "to",
+          "text": "to"
+        },
+        {
+          "id": "with",
+          "text": "with"
+        }
+      ],
+      "correct_option": "to",
+      "analysis": "attribute A to B（把 A 归因于 B）是托福阅读与写作最高频的因果搭配。"
+    }
+  ]
+}

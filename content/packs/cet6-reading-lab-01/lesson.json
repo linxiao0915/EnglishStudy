@@ -1,0 +1,97 @@
+{
+  "id": "cet6-reading-lab-01",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "reading",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "六级 · The Quiet Platform",
+  "subtitle": "原创分级短文 · 证据定位与推理",
+  "items": [
+    {
+      "id": "cet6-lab-r1",
+      "type": "reading_comprehension",
+      "prompt": "读完短文，找到能支持你选择的那句话。",
+      "time_limit_sec": 240,
+      "tts_text": "At a busy railway station, complaints about noise declined sharply after a new announcement system was installed. Yet measurements at the centre of each platform showed virtually no change in average sound levels. The old speakers had broadcast every update across the entire station, regardless of its relevance to individual passengers. The new system directed each message exclusively to the platform concerned. Passengers no longer had to interrupt their conversations to determine whether a distant train delay affected them. The engineers concluded that the burden of sorting useful information from irrelevant detail deserved as much attention as volume.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "At a busy railway station, complaints about noise declined sharply after a new announcement system was installed.",
+          "translation": "一座繁忙车站安装新广播系统后，噪声投诉明显减少。"
+        },
+        {
+          "id": "s2",
+          "text": "Yet measurements at the centre of each platform showed virtually no change in average sound levels.",
+          "translation": "但各站台中心测得的平均声级几乎没有变化。"
+        },
+        {
+          "id": "s3",
+          "text": "The old speakers had broadcast every update across the entire station, regardless of its relevance to individual passengers.",
+          "translation": "旧扬声器把所有消息都传到全站，不考虑乘客是否需要。"
+        },
+        {
+          "id": "s4",
+          "text": "The new system directed each message exclusively to the platform concerned.",
+          "translation": "新系统只向相关站台播送消息。"
+        },
+        {
+          "id": "s5",
+          "text": "Passengers no longer had to interrupt their conversations to determine whether a distant train delay affected them.",
+          "translation": "乘客不必再打断谈话，判断远处列车晚点是否影响自己。"
+        },
+        {
+          "id": "s6",
+          "text": "The engineers concluded that the burden of sorting useful information from irrelevant detail deserved as much attention as volume.",
+          "translation": "工程师认为，筛选有用信息的负担与音量同样值得关注。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "对比",
+          "stem": "What remained largely unchanged?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The average sound level."
+            },
+            {
+              "id": "B",
+              "text": "The number of complaints."
+            },
+            {
+              "id": "C",
+              "text": "The audiences for announcements."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s2",
+          "analysis": "virtually no change 表示几乎未变。"
+        },
+        {
+          "id": "q2",
+          "category": "推理",
+          "stem": "What did the redesign spare passengers from doing?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Walking between platforms."
+            },
+            {
+              "id": "B",
+              "text": "Screening unrelated updates."
+            },
+            {
+              "id": "C",
+              "text": "Checking their tickets."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "乘客不再需要分辨每条延误消息是否与自己有关。"
+        }
+      ]
+    }
+  ]
+}

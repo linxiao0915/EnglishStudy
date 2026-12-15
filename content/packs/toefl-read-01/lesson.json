@@ -1,0 +1,126 @@
+{
+  "id": "toefl-read-01",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "reading",
+  "book": "四六级 / 雅思托福限时阅读理解实战",
+  "unit_order": 4,
+  "title": "TOEFL Academic Reading：Venetian Glassmaking & Guild Secrecy",
+  "subtitle": "托福历史人文高频篇章 · 因果推理与政策动机分析",
+  "items": [
+    {
+      "id": "tr1-1",
+      "type": "reading_comprehension",
+      "prompt": "托福学术阅读实战（限时 9 分钟），重点把握历史因果链与表面理由背后的真实动机：",
+      "time_limit_sec": 540,
+      "tts_text": "In 1291, the Venetian Republic ordered all glassmakers to relocate their furnaces from central Venice to the nearby island of Murano. Officially, authorities justified the decree as a fire-prevention measure to protect the city's crowded wooden warehouses. Historians note, however, that isolating artisans on a guarded island also enabled Venice to monopolize lucrative formulas for crystal-clear glass. Master craftsmen enjoyed aristocratic privileges—their daughters could wed noblemen—yet leaving the republic without permission carried severe penalties. Despite these strict controls, rival European courts eventually lured discontented apprentices abroad, diffusing Venetian techniques across seventeenth-century Europe.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1291, the Venetian Republic ordered all glassmakers to relocate their furnaces from central Venice to the nearby island of Murano.",
+          "translation": "1291 年，威尼斯共和国下令所有玻璃工匠将熔炉从威尼斯市中心迁往附近的穆拉诺岛。"
+        },
+        {
+          "id": "s2",
+          "text": "Officially, authorities justified the decree as a fire-prevention measure to protect the city's crowded wooden warehouses.",
+          "translation": "官方层面上，当局将该法令解释为保护城市密集木质仓库的防火措施。"
+        },
+        {
+          "id": "s3",
+          "text": "Historians note, however, that isolating artisans on a guarded island also enabled Venice to monopolize lucrative formulas for crystal-clear glass.",
+          "translation": "然而历史学家指出，将工匠隔离在受守卫的岛屿上，也使威尼斯得以垄断利润丰厚的透明水晶玻璃配方。"
+        },
+        {
+          "id": "s4",
+          "text": "Master craftsmen enjoyed aristocratic privileges—their daughters could wed noblemen—yet leaving the republic without permission carried severe penalties.",
+          "translation": "工艺大师享有贵族般的特权——他们的女儿可以嫁给贵族——但未经许可离开共和国将面临严厉惩罚。"
+        },
+        {
+          "id": "s5",
+          "text": "Despite these strict controls, rival European courts eventually lured discontented apprentices abroad, diffusing Venetian techniques across seventeenth-century Europe.",
+          "translation": "尽管控制严密，竞争对手的欧洲宫廷最终还是诱使不满的学徒外流，在十七世纪将威尼斯工艺扩散至整个欧洲。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "动机辨析题",
+          "stem": "Beyond fire safety, why did Venetian rulers concentrate glassmakers on Murano?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Murano possessed abundant natural deposits of pure quartz sand."
+            },
+            {
+              "id": "B",
+              "text": "Seclusion helped safeguard profitable glassmaking trade secrets."
+            },
+            {
+              "id": "C",
+              "text": "Artisans demanded lower taxes on outlying islands."
+            },
+            {
+              "id": "D",
+              "text": "Foreign merchants were forbidden from entering central Venice."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句指出真实深层动机是 `monopolize lucrative formulas for crystal-clear glass`（垄断高利润配方机密）。"
+        },
+        {
+          "id": "q2",
+          "category": "细节对比题",
+          "stem": "How did the Venetian state treat master glassmakers?",
+          "options": [
+            {
+              "id": "A",
+              "text": "It granted high social status while restricting their freedom to emigrate."
+            },
+            {
+              "id": "B",
+              "text": "It forced them to rotate jobs every two years with shipbuilders."
+            },
+            {
+              "id": "C",
+              "text": "It encouraged them to open branch workshops in Paris and London."
+            },
+            {
+              "id": "D",
+              "text": "It barred their families from marrying into noble households."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句 `enjoyed aristocratic privileges ... yet leaving the republic without permission carried severe penalties` 体现恩威并施。"
+        },
+        {
+          "id": "q3",
+          "category": "历史结果题",
+          "stem": "How did Venetian glassmaking knowledge ultimately spread across Europe?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Venice auctioned its official recipe books during a fiscal crisis."
+            },
+            {
+              "id": "B",
+              "text": "Foreign rulers persuaded dissatisfied apprentices to relocate."
+            },
+            {
+              "id": "C",
+              "text": "Printed encyclopedias revealed furnace blueprints in 1300."
+            },
+            {
+              "id": "D",
+              "text": "A major fire destroyed Murano and scattered all guild elders."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s5",
+          "analysis": "第 5 句 `rival European courts eventually lured discontented apprentices abroad` 对应选项 B。"
+        }
+      ]
+    }
+  ]
+}

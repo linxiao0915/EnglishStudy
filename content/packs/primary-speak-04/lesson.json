@@ -1,0 +1,30 @@
+{
+  "id": "primary-speak-04",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "speaking",
+  "book": "小学日常口语交际 6 讲",
+  "unit_order": 4,
+  "title": "小学口语交际 Unit 4：Asking the Way（问路与场所指路）",
+  "subtitle": "turn left / go straight / next to 清晰重音表达",
+  "items": [
+    {
+      "id": "ps4-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读礼貌问路：",
+      "tts_text": "Could you tell me how to get to the science museum?",
+      "text": "Could you tell me how to get to the science museum?",
+      "translation": "请问你能告诉我怎么去科学博物馆吗？",
+      "vocab": []
+    },
+    {
+      "id": "ps4-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读清晰指路：",
+      "tts_text": "Go straight ahead and turn left at the second crossing.",
+      "text": "Go straight ahead and turn left at the second crossing.",
+      "translation": "一直往前走，在第二个十字路口左转。",
+      "vocab": []
+    }
+  ]
+}

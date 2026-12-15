@@ -1,0 +1,47 @@
+{
+  "id": "ielts-listen-02",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 7,
+  "title": "IELTS Listening Section 4：Marine Bioluminescence Lecture",
+  "subtitle": "雅思学术独白讲座 · 海洋生物发光机制与科研应用",
+  "items": [
+    {
+      "id": "il2-p1",
+      "type": "passage_tap_word",
+      "prompt": "雅思 Section 4 学术讲座盲听训练，点击任意专业词可查离线词典：",
+      "tts_text": "In the pitch-black depths of the ocean, bioluminescence serves not merely to attract prey, but also to camouflage vulnerable creatures against predators below. Marine biologists now utilize gentle low-light cameras to observe these fragile ecosystems without disturbing natural behavior.",
+      "sentences": [
+        {
+          "id": "il2-p1-s1",
+          "text": "In the pitch-black depths of the ocean, bioluminescence serves not merely to attract prey, but also to camouflage vulnerable creatures against predators below.",
+          "translation": "在漆黑的海洋深处，生物发光不仅用于吸引猎物，还能帮助脆弱生物伪装以躲避下方的捕食者。"
+        },
+        {
+          "id": "il2-p1-s2",
+          "text": "Marine biologists now utilize gentle low-light cameras to observe these fragile ecosystems without disturbing natural behavior.",
+          "translation": "海洋生物学家如今使用柔和的微光相机观察这些脆弱的生态系统，而不干扰其自然行为。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "camouflage",
+          "phonetic": "/ˈkæməflɑːʒ/",
+          "meaning": "v./n. 伪装；掩护",
+          "source_sentence": "It helps camouflage vulnerable creatures."
+        }
+      ]
+    },
+    {
+      "id": "il2-d1",
+      "type": "dictation",
+      "prompt": "学术核心句逐词听写：",
+      "tts_text": "Marine biologists observe fragile ecosystems without disturbing natural behavior.",
+      "answer_text": "Marine biologists observe fragile ecosystems without disturbing natural behavior.",
+      "translation": "海洋生物学家在不干扰自然行为的前提下观察脆弱的生态系统。",
+      "vocab": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ielts-grammar-02",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思学术语法与高分句式",
+  "unit_order": 2,
+  "title": "雅思语法 Unit 2：Task 2 议论文让步转折与因果链构建",
+  "subtitle": "While / Whereas / Granted that · 避免中式 Although... but...",
+  "items": [
+    {
+      "id": "ig2-1",
+      "type": "grammar_lesson",
+      "prompt": "用 While 句首让步构建剑桥考官范文段落首句",
+      "rule_title": "While [让步承认对立观点], [主句亮出核心立场]",
+      "explanation": "雅思写作 GRA 7+ 核心技巧：一句之内先用 While/Although 让步承认合理面，主句直接推进作者主张，严禁再加 but！",
+      "examples": [
+        {
+          "en": "While online courses widen access to lectures, face-to-face seminars remain indispensable for critical debate.",
+          "cn": "尽管网课拓宽了听课渠道，但面对面研讨课对思辨讨论仍不可或缺。",
+          "note": "While 让步 + 主句核心论点"
+        }
+      ],
+      "question": "选出符合英语语法规范的衔接：Although automation replaces repetitive labor, ___ new roles in system maintenance.",
+      "options": [
+        {
+          "id": "but it creates",
+          "text": "but it creates"
+        },
+        {
+          "id": "it simultaneously creates",
+          "text": "it simultaneously creates"
+        },
+        {
+          "id": "however creates",
+          "text": "however creates"
+        }
+      ],
+      "correct_option": "it simultaneously creates",
+      "analysis": "Although 与 but 绝不能共现于同一主从复合句中，主句直接写主谓结构即可。",
+      "pitfall": "Although/Though/While 引导从句时，主句千万不要顺手写 but！"
+    },
+    {
+      "id": "ig2-2",
+      "type": "grammar_lesson",
+      "prompt": "用 thereby + V-ing 写出高分因果结果链",
+      "rule_title": "主谓宾 + , thereby + 现在分词（从而导致……）",
+      "explanation": "替代生硬的 so it can...，用 `, thereby reducing / fostering...` 自然衔接动作带来的连锁结果。",
+      "examples": [
+        {
+          "en": "Congestion charges discourage solo driving, thereby curbing urban carbon emissions.",
+          "cn": "拥堵费抑制了单人驾车，从而控制了城市碳排放。",
+          "note": ", thereby curbing 结果状语"
+        }
+      ],
+      "question": "选出正确形式：Public libraries provide free digital archives, thereby ___ the educational gap.",
+      "options": [
+        {
+          "id": "narrow",
+          "text": "narrow"
+        },
+        {
+          "id": "narrowing",
+          "text": "narrowing"
+        },
+        {
+          "id": "narrowed",
+          "text": "narrowed"
+        }
+      ],
+      "correct_option": "narrowing",
+      "analysis": "thereby 为副词（非连词），不能直接连接两个谓语动词，需搭配现在分词 narrowing 作结果状语。"
+    }
+  ]
+}

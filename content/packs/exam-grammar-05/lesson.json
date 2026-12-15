@@ -1,0 +1,100 @@
+{
+  "id": "exam-grammar-05",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 5,
+  "title": "进阶语法 Unit 5：名词性从句（主/宾/表/同位语从句）",
+  "subtitle": "that vs what 高频考点 · 同位语从句 vs 定语从句 · 形式主语 It is + adj. + that...",
+  "items": [
+    {
+      "id": "eg5-1",
+      "type": "grammar_lesson",
+      "prompt": "一秒分清名词性从句中的 that 与 what",
+      "rule_title": "that 只起连接作用不充当成分；what 必须充当主语/宾语/表语",
+      "explanation": "what = the thing(s) that，既引导从句又在从句里担任核心成分；that 引导名词性从句时从句本身已经意思完整不缺成分。",
+      "examples": [
+        {
+          "en": "What matters most is daily consistency.",
+          "cn": "最重要的是每天坚持。",
+          "note": "what 在主语从句中作主语"
+        },
+        {
+          "en": "That he passed CET-6 surprised everyone.",
+          "cn": "他过了六级让所有人都很惊讶。",
+          "note": "从句完整，that 仅引导"
+        }
+      ],
+      "question": "选出最佳选项：___ distinguishes high scorers from average test takers is how effectively they review errors.",
+      "options": [
+        {
+          "id": "That",
+          "text": "That"
+        },
+        {
+          "id": "What",
+          "text": "What"
+        },
+        {
+          "id": "Which",
+          "text": "Which"
+        }
+      ],
+      "correct_option": "What",
+      "analysis": "主语从句动词 distinguishes 缺少主语，必须用 What 引导并充当主语。",
+      "formula": "What + (缺主/宾/表的从句) + 单数谓语 | That + (完整从句) + 单数谓语",
+      "pitfall": "看到句首主语从句不要盲目套 That！先检查从句里面有没有缺主语或宾语。"
+    },
+    {
+      "id": "eg5-2",
+      "type": "grammar_lesson",
+      "prompt": "看懂托福/雅思高频“同位语从句”，不再和定语从句混淆",
+      "rule_title": "抽象名词（fact / evidence / belief / hypothesis）+ that + 完整句子 = 同位语从句",
+      "explanation": "同位语从句用来解释前面抽象名词的“具体内容”，that 在从句中不作任何成分且不能省；而定语从句中的 that 在从句中充当主语或宾语。",
+      "examples": [
+        {
+          "en": "The hypothesis that sleep consolidates memory has been confirmed.",
+          "cn": "睡眠能巩固记忆这一假设已被证实。",
+          "note": "that 后句子完整，解释 hypothesis 的内容"
+        }
+      ],
+      "question": "选出最佳选项：There is compelling evidence ___ spaced repetition dramatically lowers the forgetting curve.",
+      "options": [
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "what",
+          "text": "what"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        }
+      ],
+      "correct_option": "that",
+      "analysis": "从句 spaced repetition dramatically lowers the forgetting curve 主谓宾完整，解释 evidence 的具体内容，是同位语从句，只能用 that。",
+      "formula": "evidence / fact / notion / consensus + that + 完整陈述句",
+      "pitfall": "同位语从句不能用 which 引导！看到 evidence/fact 后面句子完整，果断选 that。",
+      "chunks": [
+        {
+          "text": "The hypothesis",
+          "role": "subject",
+          "label": "核心主语"
+        },
+        {
+          "text": "that sleep consolidates memory",
+          "role": "clause",
+          "label": "同位语从句（解释假设内容）"
+        },
+        {
+          "text": "has been confirmed.",
+          "role": "verb",
+          "label": "主句谓语"
+        }
+      ]
+    }
+  ]
+}

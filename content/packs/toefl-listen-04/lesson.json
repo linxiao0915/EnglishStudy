@@ -1,0 +1,82 @@
+{
+  "id": "toefl-listen-04",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "listening",
+  "book": "四六级 / 雅思托福学术精听与听写",
+  "unit_order": 4,
+  "title": "TOEFL 讲座精听 Unit 4：Mycorrhizal Networks in Forest Ecology",
+  "subtitle": "托福生态学课堂讲座 · 共生机制与学术转折捕捉",
+  "items": [
+    {
+      "id": "tl4-p1",
+      "type": "passage_tap_word",
+      "prompt": "模拟托福课堂讲座精听，抓取教授解释共生关系的例证与限定条件：",
+      "tts_text": "Beneath the forest floor, tree roots rarely operate in isolation; instead, they link with microscopic fungal threads called mycorrhizae. In this symbiotic exchange, trees supply fungi with carbon sugars produced through photosynthesis. In return, the vast fungal web absorbs phosphorus and nitrogen from soil pores far too narrow for tree roots to enter. Recent isotope tracing even indicates that shaded saplings can receive modest carbon pulses from mature neighboring trees.",
+      "sentences": [
+        {
+          "id": "tl4-p1-s1",
+          "text": "Beneath the forest floor, tree roots rarely operate in isolation; instead, they link with microscopic fungal threads called mycorrhizae.",
+          "translation": "在森林地表之下，树根很少孤立运作；相反，它们与称为菌根的微观真菌菌丝相连。"
+        },
+        {
+          "id": "tl4-p1-s2",
+          "text": "In this symbiotic exchange, trees supply fungi with carbon sugars produced through photosynthesis.",
+          "translation": "在这种共生交换中，树木向真菌提供通过光合作用产生的碳糖。"
+        },
+        {
+          "id": "tl4-p1-s3",
+          "text": "In return, the vast fungal web absorbs phosphorus and nitrogen from soil pores far too narrow for tree roots to enter.",
+          "translation": "作为回报，庞大的真菌网络从树根无法进入的极细土壤孔隙中吸收磷和氮。"
+        },
+        {
+          "id": "tl4-p1-s4",
+          "text": "Recent isotope tracing even indicates that shaded saplings can receive modest carbon pulses from mature neighboring trees.",
+          "translation": "近期的同位素追踪甚至表明，处于树荫下的幼苗可以从邻近成年大树获得适量的碳补给。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "symbiotic",
+          "phonetic": "/ˌsɪmbaɪˈɒtɪk/",
+          "meaning": "adj. 共生的",
+          "source_sentence": "In this symbiotic exchange, trees supply fungi with carbon sugars."
+        },
+        {
+          "word": "photosynthesis",
+          "phonetic": "/ˌfəʊtəʊˈsɪnθəsɪs/",
+          "meaning": "n. 光合作用",
+          "source_sentence": "Carbon sugars produced through photosynthesis."
+        },
+        {
+          "word": "sapling",
+          "phonetic": "/ˈsæplɪŋ/",
+          "meaning": "n. 幼树；树苗",
+          "source_sentence": "Shaded saplings can receive modest carbon pulses."
+        }
+      ]
+    },
+    {
+      "id": "tl4-d1",
+      "type": "dictation",
+      "prompt": "托福生态学讲座核心句听写：",
+      "tts_text": "The vast fungal web absorbs phosphorus and nitrogen from narrow soil pores.",
+      "answer_text": "The vast fungal web absorbs phosphorus and nitrogen from narrow soil pores.",
+      "translation": "庞大的真菌网络从细小的土壤孔隙中吸收磷和氮。",
+      "vocab": [
+        {
+          "word": "absorb",
+          "phonetic": "/əbˈzɔːb/",
+          "meaning": "v. 吸收",
+          "source_sentence": "The vast fungal web absorbs phosphorus and nitrogen from narrow soil pores."
+        },
+        {
+          "word": "pore",
+          "phonetic": "/pɔː/",
+          "meaning": "n. 孔隙",
+          "source_sentence": "The vast fungal web absorbs phosphorus and nitrogen from narrow soil pores."
+        }
+      ]
+    }
+  ]
+}

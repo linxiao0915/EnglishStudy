@@ -1,0 +1,285 @@
+{
+  "id": "ipa-full-07",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 9,
+  "title": "48 国际音标 Unit 7：复合破擦音与鼻音（7 个）",
+  "subtitle": "/tr/ /dr/ /ts/ /dz/ /m/ /n/ /ŋ/ · 鼻腔共鸣",
+  "items": [
+    {
+      "id": "ipa-full-07-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /tr/（清破擦音 /tr/）：先听示范发音，再录音跟读对比",
+      "symbol": "/tr/",
+      "rule_title": "清破擦音 /tr/",
+      "mouth_tip": "双唇微突，舌尖卷向硬腭同时送气。",
+      "segments": [
+        "tr",
+        "ain"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "train",
+          "phonetic": "/treɪn/",
+          "meaning": "训练；火车"
+        },
+        {
+          "word": "trend",
+          "phonetic": "/trend/",
+          "meaning": "趋势"
+        },
+        {
+          "word": "try",
+          "phonetic": "/traɪ/",
+          "meaning": "尝试"
+        }
+      ],
+      "tts_text": "train, trend, try. Train daily and follow the trend.",
+      "vocab": [
+        {
+          "word": "train",
+          "phonetic": "/treɪn/",
+          "meaning": "训练；火车",
+          "source_sentence": "train, trend, try. Train daily and follow the trend."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-07-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /dr/（浊破擦音 /dr/）：先听示范发音，再录音跟读对比",
+      "symbol": "/dr/",
+      "rule_title": "浊破擦音 /dr/",
+      "mouth_tip": "口型同 /tr/，声带振动。",
+      "segments": [
+        "dr",
+        "ill"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "drill",
+          "phonetic": "/drɪl/",
+          "meaning": "操练"
+        },
+        {
+          "word": "dream",
+          "phonetic": "/driːm/",
+          "meaning": "梦想"
+        },
+        {
+          "word": "drive",
+          "phonetic": "/draɪv/",
+          "meaning": "驱动"
+        }
+      ],
+      "tts_text": "drill, dream, drive. Daily drills drive your dream.",
+      "vocab": [
+        {
+          "word": "drill",
+          "phonetic": "/drɪl/",
+          "meaning": "操练",
+          "source_sentence": "drill, dream, drive. Daily drills drive your dream."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-07-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /ts/（清破擦音 /ts/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ts/",
+      "rule_title": "清破擦音 /ts/",
+      "mouth_tip": "舌尖抵齿龈后滑向 /s/，常见于复数词尾。",
+      "segments": [
+        "ca",
+        "ts"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "cats",
+          "phonetic": "/kæts/",
+          "meaning": "猫(复数)"
+        },
+        {
+          "word": "habits",
+          "phonetic": "/ˈhæbɪts/",
+          "meaning": "习惯(复数)"
+        },
+        {
+          "word": "points",
+          "phonetic": "/pɔɪnts/",
+          "meaning": "要点"
+        }
+      ],
+      "tts_text": "cats, habits, points. Review the key points.",
+      "vocab": [
+        {
+          "word": "cats",
+          "phonetic": "/kæts/",
+          "meaning": "猫(复数)",
+          "source_sentence": "cats, habits, points. Review the key points."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-07-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /dz/（浊破擦音 /dz/）：先听示范发音，再录音跟读对比",
+      "symbol": "/dz/",
+      "rule_title": "浊破擦音 /dz/",
+      "mouth_tip": "舌尖抵齿龈后滑向 /z/，声带振动。",
+      "segments": [
+        "wor",
+        "ds"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "words",
+          "phonetic": "/wɜːdz/",
+          "meaning": "单词"
+        },
+        {
+          "word": "cards",
+          "phonetic": "/kɑːdz/",
+          "meaning": "卡片"
+        },
+        {
+          "word": "friends",
+          "phonetic": "/frendz/",
+          "meaning": "朋友"
+        }
+      ],
+      "tts_text": "words, cards, friends. Practice new words with cards.",
+      "vocab": [
+        {
+          "word": "words",
+          "phonetic": "/wɜːdz/",
+          "meaning": "单词",
+          "source_sentence": "words, cards, friends. Practice new words with cards."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-07-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /m/（双唇鼻音 /m/）：先听示范发音，再录音跟读对比",
+      "symbol": "/m/",
+      "rule_title": "双唇鼻音 /m/",
+      "mouth_tip": "双唇紧闭，气流完全从鼻腔送出并振动声带。",
+      "segments": [
+        "m",
+        "ap"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "map",
+          "phonetic": "/mæp/",
+          "meaning": "地图"
+        },
+        {
+          "word": "memory",
+          "phonetic": "/ˈmeməri/",
+          "meaning": "记忆"
+        },
+        {
+          "word": "time",
+          "phonetic": "/taɪm/",
+          "meaning": "时间"
+        }
+      ],
+      "tts_text": "map, memory, time. Memory grows over time.",
+      "vocab": [
+        {
+          "word": "map",
+          "phonetic": "/mæp/",
+          "meaning": "地图",
+          "source_sentence": "map, memory, time. Memory grows over time."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-07-i6",
+      "type": "phonics_card",
+      "prompt": "掌握 /n/（齿龈鼻音 /n/）：先听示范发音，再录音跟读对比",
+      "symbol": "/n/",
+      "rule_title": "齿龈鼻音 /n/",
+      "mouth_tip": "舌尖抵住上齿龈，嘴微张，气流从鼻腔出。",
+      "segments": [
+        "n",
+        "ote"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "note",
+          "phonetic": "/nəʊt/",
+          "meaning": "笔记"
+        },
+        {
+          "word": "name",
+          "phonetic": "/neɪm/",
+          "meaning": "名字"
+        },
+        {
+          "word": "plan",
+          "phonetic": "/plæn/",
+          "meaning": "计划"
+        }
+      ],
+      "tts_text": "note, name, plan. Write your plan in a note.",
+      "vocab": [
+        {
+          "word": "note",
+          "phonetic": "/nəʊt/",
+          "meaning": "笔记",
+          "source_sentence": "note, name, plan. Write your plan in a note."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-07-i7",
+      "type": "phonics_card",
+      "prompt": "掌握 /ŋ/（软腭后鼻音 /ŋ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ŋ/",
+      "rule_title": "软腭后鼻音 /ŋ/",
+      "mouth_tip": "舌后部抵软腭，发 -ng 尾音，绝不发成 /n/。",
+      "segments": [
+        "so",
+        "ng"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "song",
+          "phonetic": "/sɒŋ/",
+          "meaning": "歌曲"
+        },
+        {
+          "word": "long",
+          "phonetic": "/lɒŋ/",
+          "meaning": "长的"
+        },
+        {
+          "word": "speaking",
+          "phonetic": "/ˈspiːkɪŋ/",
+          "meaning": "口语"
+        }
+      ],
+      "tts_text": "song, long, speaking. Speaking fluently takes long practice.",
+      "vocab": [
+        {
+          "word": "song",
+          "phonetic": "/sɒŋ/",
+          "meaning": "歌曲",
+          "source_sentence": "song, long, speaking. Speaking fluently takes long practice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "phonics-full-03",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "phonetics",
+  "book": "自然拼读 16 大类全集",
+  "unit_order": 3,
+  "title": "自然拼读 Unit 3：短元音 i / o / u 全掌握",
+  "subtitle": "补齐 5 大短元音闭音节 · 听音拼词",
+  "items": [
+    {
+      "id": "phonics-full-03-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 i → /ɪ/（闭音节短元音 i）：先听示范发音，再录音跟读对比",
+      "symbol": "i → /ɪ/",
+      "rule_title": "闭音节短元音 i",
+      "mouth_tip": "嘴巴微松，短促发 /ɪ/，见 C-i-C 直接拼读。",
+      "segments": [
+        "p",
+        "i",
+        "g"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "pig",
+          "phonetic": "/pɪɡ/",
+          "meaning": "小猪"
+        },
+        {
+          "word": "big",
+          "phonetic": "/bɪɡ/",
+          "meaning": "大的"
+        },
+        {
+          "word": "sit",
+          "phonetic": "/sɪt/",
+          "meaning": "坐"
+        }
+      ],
+      "tts_text": "pig, big, sit. A big pig can sit.",
+      "vocab": [
+        {
+          "word": "pig",
+          "phonetic": "/pɪɡ/",
+          "meaning": "小猪",
+          "source_sentence": "pig, big, sit. A big pig can sit."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-03-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 o → /ɒ/（闭音节短元音 o）：先听示范发音，再录音跟读对比",
+      "symbol": "o → /ɒ/",
+      "rule_title": "闭音节短元音 o",
+      "mouth_tip": "嘴巴张圆，短促有力发 /ɒ/。",
+      "segments": [
+        "d",
+        "o",
+        "g"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "dog",
+          "phonetic": "/dɒɡ/",
+          "meaning": "小狗"
+        },
+        {
+          "word": "box",
+          "phonetic": "/bɒks/",
+          "meaning": "盒子"
+        },
+        {
+          "word": "hot",
+          "phonetic": "/hɒt/",
+          "meaning": "热的"
+        }
+      ],
+      "tts_text": "dog, box, hot. The dog sits by the box.",
+      "vocab": [
+        {
+          "word": "dog",
+          "phonetic": "/dɒɡ/",
+          "meaning": "小狗",
+          "source_sentence": "dog, box, hot. The dog sits by the box."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-03-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 u → /ʌ/（闭音节短元音 u）：先听示范发音，再录音跟读对比",
+      "symbol": "u → /ʌ/",
+      "rule_title": "闭音节短元音 u",
+      "mouth_tip": "口腔自然放松，短促轻发 /ʌ/。",
+      "segments": [
+        "b",
+        "u",
+        "s"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "bus",
+          "phonetic": "/bʌs/",
+          "meaning": "公交车"
+        },
+        {
+          "word": "cup",
+          "phonetic": "/kʌp/",
+          "meaning": "杯子"
+        },
+        {
+          "word": "sun",
+          "phonetic": "/sʌn/",
+          "meaning": "太阳"
+        }
+      ],
+      "tts_text": "bus, cup, sun. A yellow bus under the sun.",
+      "vocab": [
+        {
+          "word": "bus",
+          "phonetic": "/bʌs/",
+          "meaning": "公交车",
+          "source_sentence": "bus, cup, sun. A yellow bus under the sun."
+        }
+      ]
+    }
+  ]
+}

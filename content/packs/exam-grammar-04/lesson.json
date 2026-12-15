@@ -1,0 +1,88 @@
+{
+  "id": "exam-grammar-04",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 4,
+  "title": "进阶语法 Unit 4：定语从句全解（关系代词 vs 关系副词）",
+  "subtitle": "that / which / who / whose vs where / when / why · 介词 + which · 非限制性定语从句",
+  "items": [
+    {
+      "id": "eg4-1",
+      "type": "grammar_lesson",
+      "prompt": "彻底区分 which 和 where：看定语从句内部缺不缺主语或宾语",
+      "rule_title": "从句缺主/宾用关系代词（which/that）；成分完整用关系副词（where/when/why）",
+      "explanation": "不要看到地点词就无脑选 where！如果从句中动词缺宾语（如 we visited ___），必须选 which/that；如果从句主谓宾完整（如 we studied English），才选 where。",
+      "examples": [
+        {
+          "en": "The library where we studied is open late.",
+          "cn": "我们学习的那座图书馆开到很晚。",
+          "note": "studied 不缺宾语 → where"
+        },
+        {
+          "en": "The library which we visited yesterday is huge.",
+          "cn": "我们昨天参观的图书馆很大。",
+          "note": "visited 缺宾语 → which"
+        }
+      ],
+      "question": "选出最佳选项：We need to build a learning environment ___ students feel comfortable making mistakes.",
+      "options": [
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "where",
+          "text": "where"
+        },
+        {
+          "id": "that",
+          "text": "that"
+        }
+      ],
+      "correct_option": "where",
+      "analysis": "从句 students feel comfortable making mistakes 主系表结构完整，表示“在这个环境里”，用关系副词 where（= in which）。",
+      "formula": "先行词(抽象地点 situation/case/stage/environment) + where (= in which) + 完整从句",
+      "pitfall": "雅思/四六级常考抽象地点词（situation, context, stage, point），后面从句完整时照样用 where！"
+    },
+    {
+      "id": "eg4-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握非限制性定语从句（逗号 + which）与介词 + which 结构",
+      "rule_title": "逗号 + which 指代整个主句；介词提前后只能用 which / whom（绝不用 that）",
+      "explanation": "在雅思/托福写作中，用 `, which + 单数动词` 评价前半句的整体结果，是快速提升句式多样性的利器。",
+      "examples": [
+        {
+          "en": "He reviews flashcards on the subway, which saves him 30 minutes daily.",
+          "cn": "他在地铁上刷词卡，这每天为他节省30分钟。",
+          "note": "which 指代前面整件事，谓语用单数 saves"
+        },
+        {
+          "en": "The framework on which this platform relies is lightweight.",
+          "cn": "本平台依赖的框架非常轻量。",
+          "note": "rely on → on which"
+        }
+      ],
+      "question": "选出正确选项：Many commuters listen to podcasts during rush hour, ___ turns idle time into productive input.",
+      "options": [
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "which",
+          "text": "which"
+        },
+        {
+          "id": "what",
+          "text": "what"
+        }
+      ],
+      "correct_option": "which",
+      "analysis": "非限制性定语从句（逗号后）绝不能用 that，也不能用 what；指代前文整件事必须用 which。",
+      "formula": "主句, which + 单数谓语...（指代前句整体） | 名词 + 介词 + which/whom",
+      "pitfall": "逗号后面绝不能写 `, that...`！这是中国考生在四六级和雅思写作中最常见的扣分点之一。"
+    }
+  ]
+}

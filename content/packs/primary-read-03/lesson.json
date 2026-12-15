@@ -1,0 +1,87 @@
+{
+  "id": "primary-read-03",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "reading",
+  "book": "小学分级绘本阅读理解",
+  "unit_order": 3,
+  "title": "小学绘本阅读 Unit 3：Grandpa's Vegetable Garden（爷爷的菜园）",
+  "subtitle": "劳动与食物主题 · 数量与人物情感理解",
+  "items": [
+    {
+      "id": "pr3-1",
+      "type": "reading_comprehension",
+      "prompt": "阅读菜园采摘短文并回答问题：",
+      "time_limit_sec": 180,
+      "tts_text": "Every autumn, Amy helps her grandpa harvest fresh vegetables. Red tomatoes hang like little lanterns on green vines. Amy pulled three orange carrots out of the earth for their pet rabbit. Sharing food grown by their own hands makes dinner taste sweeter.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Every autumn, Amy helps her grandpa harvest fresh vegetables.",
+          "translation": "每年秋天，艾米都会帮爷爷采收新鲜蔬菜。"
+        },
+        {
+          "id": "s2",
+          "text": "Red tomatoes hang like little lanterns on green vines.",
+          "translation": "红彤彤的番茄像小灯笼一样挂在绿藤上。"
+        },
+        {
+          "id": "s3",
+          "text": "Amy pulled three orange carrots out of the earth for their pet rabbit.",
+          "translation": "艾米从土里拔出三根橙色的胡萝卜喂他们的宠物兔。"
+        },
+        {
+          "id": "s4",
+          "text": "Sharing food grown by their own hands makes dinner taste sweeter.",
+          "translation": "分享亲手种植的食物让晚餐尝起来格外香甜。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "修辞理解",
+          "stem": "What do the red tomatoes look like in the story?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Little lanterns"
+            },
+            {
+              "id": "B",
+              "text": "Yellow stars"
+            },
+            {
+              "id": "C",
+              "text": "White clouds"
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句使用比喻 `Red tomatoes hang like little lanterns`（像小灯笼）。"
+        },
+        {
+          "id": "q2",
+          "category": "细节定位",
+          "stem": "Who were the three orange carrots for?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Her teacher"
+            },
+            {
+              "id": "B",
+              "text": "Their pet rabbit"
+            },
+            {
+              "id": "C",
+              "text": "A neighbor"
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s3",
+          "analysis": "第 3 句指出拔出三根胡萝卜是为了 `for their pet rabbit`。"
+        }
+      ]
+    }
+  ]
+}

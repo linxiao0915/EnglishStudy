@@ -1,0 +1,95 @@
+{
+  "id": "cet4-read-04",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "reading",
+  "book": "四级仔细阅读真题演练",
+  "unit_order": 4,
+  "title": "CET-4 仔细阅读 Unit 4：Reusable Packaging in Takeout Delivery",
+  "subtitle": "环保商业模式阅读 · 细节障碍分析与主旨归纳",
+  "items": [
+    {
+      "id": "c4r4-1",
+      "type": "reading_comprehension",
+      "prompt": "阅读外卖循环餐盒试点报道并完成考题：",
+      "time_limit_sec": 420,
+      "tts_text": "Several university towns have piloted stainless-steel returnable containers for takeout meals to cut single-use plastic waste. Life-cycle assessments show that a steel container must be reused at least fifteen times to offset the energy required to manufacture and wash it. When return bins were placed only inside restaurants, return rates hovered below 40% because diners found extra trips inconvenient. Installing smart drop-off kiosks at dormitory entrances raised the return rate above 88% within a single month.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Several university towns have piloted stainless-steel returnable containers for takeout meals to cut single-use plastic waste.",
+          "translation": "几个大学城已试点使用不锈钢可回收外卖餐盒，以减少一次性塑料垃圾。"
+        },
+        {
+          "id": "s2",
+          "text": "Life-cycle assessments show that a steel container must be reused at least fifteen times to offset the energy required to manufacture and wash it.",
+          "translation": "生命周期评估显示，一个不锈钢餐盒至少要重复使用 15 次，才能抵消制造和清洗它所消耗的能源。"
+        },
+        {
+          "id": "s3",
+          "text": "When return bins were placed only inside restaurants, return rates hovered below 40% because diners found extra trips inconvenient.",
+          "translation": "当回收箱只设在餐厅内部时，归还率徘徊在 40% 以下，因为用餐者觉得专程跑一趟很麻烦。"
+        },
+        {
+          "id": "s4",
+          "text": "Installing smart drop-off kiosks at dormitory entrances raised the return rate above 88% within a single month.",
+          "translation": "在宿舍楼门口安装智能归还柜后，仅一个月内归还率就跃升至 88% 以上。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "条件细节",
+          "stem": "Under what condition do steel takeout containers achieve real environmental benefits?",
+          "options": [
+            {
+              "id": "A",
+              "text": "When they are recycled after a single meal."
+            },
+            {
+              "id": "B",
+              "text": "When each container is reused fifteen times or more."
+            },
+            {
+              "id": "C",
+              "text": "When washed exclusively with cold water."
+            },
+            {
+              "id": "D",
+              "text": "When priced lower than paper boxes."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s2",
+          "analysis": "第 2 句 `must be reused at least fifteen times to offset the energy...` 直接对应选项 B。"
+        },
+        {
+          "id": "q2",
+          "category": "关键对策",
+          "stem": "What measure dramatically boosted container return rates?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Charging heavy fines on students."
+            },
+            {
+              "id": "B",
+              "text": "Placing convenient return kiosks near dormitories."
+            },
+            {
+              "id": "C",
+              "text": "Closing campus cafeterias at night."
+            },
+            {
+              "id": "D",
+              "text": "Offering free desserts for paper bags."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句指出在宿舍入口设置智能回收点使归还率升至 88% 以上。"
+        }
+      ]
+    }
+  ]
+}

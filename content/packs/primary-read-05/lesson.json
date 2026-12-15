@@ -1,0 +1,87 @@
+{
+  "id": "primary-read-05",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "reading",
+  "book": "小学绘本分级阅读",
+  "unit_order": 5,
+  "title": "小学绘本阅读 Unit 5：Barnaby the Library Dog（图书馆里的陪伴犬）",
+  "subtitle": "校园温暖故事 · 克服朗读紧张与细节理解",
+  "items": [
+    {
+      "id": "pr5-1",
+      "type": "reading_comprehension",
+      "prompt": "阅读小女孩莉莉和图书馆陪伴犬的故事，完成理解题：",
+      "time_limit_sec": 180,
+      "tts_text": "Every Saturday morning, a gentle golden dog named Barnaby sits on a blue rug in the town library. Lily used to feel shy when reading English aloud in front of her classmates. At the library, Barnaby listened quietly and wagged his tail whenever Lily finished a page. After two months, Lily became a confident reader and won a star sticker from her teacher.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Every Saturday morning, a gentle golden dog named Barnaby sits on a blue rug in the town library.",
+          "translation": "每周六早晨，一只名叫巴纳比的温顺金毛犬都会坐在镇图书馆的蓝色地毯上。"
+        },
+        {
+          "id": "s2",
+          "text": "Lily used to feel shy when reading English aloud in front of her classmates.",
+          "translation": "莉莉以前在同学们面前大声朗读英语时总是很害羞。"
+        },
+        {
+          "id": "s3",
+          "text": "At the library, Barnaby listened quietly and wagged his tail whenever Lily finished a page.",
+          "translation": "在图书馆里，每当莉莉读完一页，巴纳比就安静地听着并摇摇尾巴。"
+        },
+        {
+          "id": "s4",
+          "text": "After two months, Lily became a confident reader and won a star sticker from her teacher.",
+          "translation": "两个月后，莉莉变成了自信的小读者，还赢得了老师的星星贴纸。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "细节定位",
+          "stem": "When does Barnaby visit the town library?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Every Monday night"
+            },
+            {
+              "id": "B",
+              "text": "Every Saturday morning"
+            },
+            {
+              "id": "C",
+              "text": "Every Sunday afternoon"
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s1",
+          "analysis": "第 1 句明确写明 `Every Saturday morning, a gentle golden dog named Barnaby sits...`。"
+        },
+        {
+          "id": "q2",
+          "category": "推理变化",
+          "stem": "How did Lily change after reading to Barnaby for two months?",
+          "options": [
+            {
+              "id": "A",
+              "text": "She became a confident reader"
+            },
+            {
+              "id": "B",
+              "text": "She stopped going to school"
+            },
+            {
+              "id": "C",
+              "text": "She bought a blue rug"
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s4",
+          "analysis": "第 4 句指出 `After two months, Lily became a confident reader`。"
+        }
+      ]
+    }
+  ]
+}

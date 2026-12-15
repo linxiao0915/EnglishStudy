@@ -1,0 +1,74 @@
+{
+  "id": "toefl-grammar-02",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "grammar",
+  "book": "托福学术阅读长难句精讲",
+  "unit_order": 2,
+  "title": "托福语法 Unit 2：学术阅读四大倒装句秒解（否定/Only/So/地点）",
+  "subtitle": "Seldom / Little / Only when 部分倒装 · 介词短语置于句首全部倒装",
+  "items": [
+    {
+      "id": "tg2-1",
+      "type": "grammar_lesson",
+      "prompt": "还原『介词短语 + 不及物动词 + 长主语』全部倒装句",
+      "rule_title": "方位/范围介词短语放句首 → 谓语直接置于主语前",
+      "explanation": "托福阅读极爱把长主语甩到句尾：Among the most striking adaptations of desert plants is their ability to store water.",
+      "examples": [
+        {
+          "en": "Among the ruins stood three carved limestone columns.",
+          "cn": "废墟之中矗立着三根雕刻精美的石灰岩柱。",
+          "note": "正常语序：Three columns stood among the ruins."
+        }
+      ],
+      "question": "在句子 `At the core of the debate lies the question of how coral larvae navigate.` 中，真正的主语是？",
+      "options": [
+        {
+          "id": "the core of the debate",
+          "text": "the core of the debate"
+        },
+        {
+          "id": "the question of how coral larvae navigate",
+          "text": "the question of how coral larvae navigate"
+        },
+        {
+          "id": "coral larvae",
+          "text": "coral larvae"
+        }
+      ],
+      "correct_option": "the question of how coral larvae navigate",
+      "analysis": "At the core... 为句首介词短语触发全部倒装，谓语 lies 后面才是真正的主语 the question...。"
+    },
+    {
+      "id": "tg2-2",
+      "type": "grammar_lesson",
+      "prompt": "识别 Only + 状语从句置于句首的主句倒装",
+      "rule_title": "Only when [从句不倒装] + 助动词 + 主句主语 + 动词原形",
+      "explanation": "注意倒装位置：Only when 引导的从句本身保持正常主谓语序，真正发生部分倒装的是后面的主句！",
+      "examples": [
+        {
+          "en": "Only when temperatures drop below zero do these alpine seeds germinate.",
+          "cn": "只有当气温降到零度以下时，这些高山种子才会发芽。",
+          "note": "主句 do these alpine seeds germinate 倒装"
+        }
+      ],
+      "question": "选出正确结构：Only after radio telescopes were invented ___ faint cosmic background radiation.",
+      "options": [
+        {
+          "id": "astronomers detected",
+          "text": "astronomers detected"
+        },
+        {
+          "id": "did astronomers detect",
+          "text": "did astronomers detect"
+        },
+        {
+          "id": "detected astronomers",
+          "text": "detected astronomers"
+        }
+      ],
+      "correct_option": "did astronomers detect",
+      "analysis": "Only + 时间状语从句置于句首，主句采用部分倒装（借过去时助动词 did + 主语 + 动词原形 detect）。"
+    }
+  ]
+}

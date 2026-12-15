@@ -1,0 +1,110 @@
+{
+  "id": "exam-grammar-07",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 7,
+  "title": "进阶语法 Unit 7：非谓语动词降维法（to do / doing / done）",
+  "subtitle": "旋元佑简化子句核心 · 表目的 to do · 主动进行 doing · 被动完成 done · 独立主格",
+  "items": [
+    {
+      "id": "eg7-1",
+      "type": "grammar_lesson",
+      "prompt": "把非谓语动词看作“从句的缩写”：一秒判断 to do / doing / done",
+      "rule_title": "to do（将来/目的）· doing（主动/进行）· done（被动/完成）",
+      "explanation": "一个英文简单句只能有一个谓语动词，其余动词必须“降维”为非谓语。判断步骤：先找逻辑主语（通常是主句主语或被修饰的名词）→ 看主被动与时间关系。",
+      "examples": [
+        {
+          "en": "To achieve a Band 7 in IELTS, she practices speaking every morning.",
+          "cn": "为了雅思拿到 7 分，她每天早上练口语。",
+          "note": "目的状语 → To achieve"
+        },
+        {
+          "en": "The vocabulary list compiled by teachers is concise.",
+          "cn": "老师们编写的词表很精炼。",
+          "note": "list 被 compile → compiled"
+        }
+      ],
+      "question": "选出最佳选项：___ the gap between passive reading and active speaking, learners should shadow authentic audio.",
+      "options": [
+        {
+          "id": "Bridging",
+          "text": "Bridging"
+        },
+        {
+          "id": "Bridged",
+          "text": "Bridged"
+        },
+        {
+          "id": "To bridge",
+          "text": "To bridge"
+        }
+      ],
+      "correct_option": "To bridge",
+      "analysis": "句首表达明确目的（“为了弥合被动阅读与主动口语之间的鸿沟”），用不定式 To bridge。",
+      "formula": "判断口诀：无连词两动词 → 必有一非谓；目的 to do / 主动 doing / 被动 done",
+      "pitfall": "看到句首逗号前的动词，务必拿主句主语去验证主动还是被动！例如 Faced with pressure, he...（人是被面对压力）。"
+    },
+    {
+      "id": "eg7-2",
+      "type": "grammar_lesson",
+      "prompt": "读懂雅思/考研高频“过去分词后置定语”与“with 复合结构/独立主格”",
+      "rule_title": "名词 + done（被……的）与 with + 宾语 + doing/done",
+      "explanation": "当“名词 + 动词-ed”紧跟在主语后面，而句尾还有另一个真正谓语时，前面那个 -ed 绝不是过去时谓语，而是过去分词后置定语！",
+      "examples": [
+        {
+          "en": "Policies designed to reduce traffic often boost public transit.",
+          "cn": "旨在减少拥堵的政策往往会促进公共交通。",
+          "note": "designed... 是后置定语，真正谓语是 boost"
+        },
+        {
+          "en": "With remote work becoming mainstream, urban housing patterns are shifting.",
+          "cn": "随着远程办公成为主流，城市居住格局正在转变。",
+          "note": "with + O + doing 伴随状语"
+        }
+      ],
+      "question": "在句子 `Data collected from 500 participants reveals a clear trend.` 中，主句真正的谓语动词是？",
+      "options": [
+        {
+          "id": "collected",
+          "text": "collected"
+        },
+        {
+          "id": "participants",
+          "text": "participants"
+        },
+        {
+          "id": "reveals",
+          "text": "reveals"
+        }
+      ],
+      "correct_option": "reveals",
+      "analysis": "collected from 500 participants 是过去分词短语作后置定语修饰 Data，真正的主谓主干是 Data reveals a clear trend。",
+      "formula": "Subject + [done + 介词短语 (后置定语)] + Finite Verb (真谓语)",
+      "pitfall": "长难句最大障眼法：把过去分词后置定语误当成一般过去时谓语！记住：看到 behind/by/from/in 跟着 -ed，大概率是定语不是谓语。",
+      "chunks": [
+        {
+          "text": "Data",
+          "role": "subject",
+          "label": "核心主语"
+        },
+        {
+          "text": "collected from 500 participants",
+          "role": "modifier",
+          "label": "过去分词后置定语"
+        },
+        {
+          "text": "reveals",
+          "role": "verb",
+          "label": "主句真谓语"
+        },
+        {
+          "text": "a clear trend.",
+          "role": "object",
+          "label": "核心宾语"
+        }
+      ]
+    }
+  ]
+}

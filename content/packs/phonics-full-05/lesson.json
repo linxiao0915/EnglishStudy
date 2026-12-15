@@ -1,0 +1,129 @@
+{
+  "id": "phonics-full-05",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "phonetics",
+  "book": "自然拼读 16 大类全集",
+  "unit_order": 5,
+  "title": "自然拼读 Unit 5：常见双辅音组合（sh / ch / th / ck / ng）",
+  "subtitle": "两个辅音牵手发一个新声音",
+  "items": [
+    {
+      "id": "phonics-full-05-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 sh → /ʃ/（双辅音 sh）：先听示范发音，再录音跟读对比",
+      "symbol": "sh → /ʃ/",
+      "rule_title": "双辅音 sh",
+      "mouth_tip": "像“嘘”一样轻轻送气，嘴唇微翘。",
+      "segments": [
+        "sh",
+        "ip"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "ship",
+          "phonetic": "/ʃɪp/",
+          "meaning": "轮船"
+        },
+        {
+          "word": "fish",
+          "phonetic": "/fɪʃ/",
+          "meaning": "鱼"
+        },
+        {
+          "word": "shop",
+          "phonetic": "/ʃɒp/",
+          "meaning": "商店"
+        }
+      ],
+      "tts_text": "ship, fish, shop. A big fish in the shop.",
+      "vocab": [
+        {
+          "word": "ship",
+          "phonetic": "/ʃɪp/",
+          "meaning": "轮船",
+          "source_sentence": "ship, fish, shop. A big fish in the shop."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-05-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 ch → /tʃ/（双辅音 ch）：先听示范发音，再录音跟读对比",
+      "symbol": "ch → /tʃ/",
+      "rule_title": "双辅音 ch",
+      "mouth_tip": "像小火车“吃吃”声，清脆有力。",
+      "segments": [
+        "ch",
+        "air"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "chair",
+          "phonetic": "/tʃeə/",
+          "meaning": "椅子"
+        },
+        {
+          "word": "lunch",
+          "phonetic": "/lʌntʃ/",
+          "meaning": "午餐"
+        },
+        {
+          "word": "teach",
+          "phonetic": "/tiːtʃ/",
+          "meaning": "教"
+        }
+      ],
+      "tts_text": "chair, lunch, teach. Sit on the chair for lunch.",
+      "vocab": [
+        {
+          "word": "chair",
+          "phonetic": "/tʃeə/",
+          "meaning": "椅子",
+          "source_sentence": "chair, lunch, teach. Sit on the chair for lunch."
+        }
+      ]
+    },
+    {
+      "id": "phonics-full-05-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 th / ck / ng（高频组合 th / ck / ng）：先听示范发音，再录音跟读对比",
+      "symbol": "th / ck / ng",
+      "rule_title": "高频组合 th / ck / ng",
+      "mouth_tip": "th 轻咬舌尖，ck 发清脆 /k/，ng 发后鼻音 /ŋ/。",
+      "segments": [
+        "du",
+        "ck"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "duck",
+          "phonetic": "/dʌk/",
+          "meaning": "鸭子"
+        },
+        {
+          "word": "sing",
+          "phonetic": "/sɪŋ/",
+          "meaning": "唱歌"
+        },
+        {
+          "word": "thank",
+          "phonetic": "/θæŋk/",
+          "meaning": "感谢"
+        }
+      ],
+      "tts_text": "duck, sing, thank. Thank you, little singing duck.",
+      "vocab": [
+        {
+          "word": "duck",
+          "phonetic": "/dʌk/",
+          "meaning": "鸭子",
+          "source_sentence": "duck, sing, thank. Thank you, little singing duck."
+        }
+      ]
+    }
+  ]
+}

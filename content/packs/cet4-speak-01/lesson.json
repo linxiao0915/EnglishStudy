@@ -1,0 +1,30 @@
+{
+  "id": "cet4-speak-01",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "speaking",
+  "book": "四六级 / 雅思托福高分口语跟读",
+  "unit_order": 3,
+  "title": "四六级口语专题 Unit 3：Digital Reading vs Printed Books",
+  "subtitle": "个人陈述与观点对比高分口语模板跟读",
+  "items": [
+    {
+      "id": "c4s1-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读观点切入句（注意意群停顿与双轨波形节奏对比）：",
+      "tts_text": "Personally, I prefer printed books when studying complex subjects because they minimize digital distractions.",
+      "text": "Personally, I prefer printed books when studying complex subjects because they minimize digital distractions.",
+      "translation": "就我个人而言，学习复杂科目时我更喜欢纸质书，因为它们能减少电子干扰。",
+      "vocab": []
+    },
+    {
+      "id": "c4s1-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读折中总结句：",
+      "tts_text": "Nevertheless, e-books remain indispensable for commuters who read on crowded subways.",
+      "text": "Nevertheless, e-books remain indispensable for commuters who read on crowded subways.",
+      "translation": "尽管如此，对于在拥挤地铁上阅读的通勤者而言，电子书依然不可或缺。",
+      "vocab": []
+    }
+  ]
+}

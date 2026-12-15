@@ -1,0 +1,83 @@
+{
+  "id": "exam-grammar-08",
+  "version": "2.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "book": "四六级 / 雅思托福语法与长难句 10 讲",
+  "unit_order": 8,
+  "title": "进阶语法 Unit 8：虚拟语气与情态动词表推测",
+  "subtitle": "if 三类事实相反虚拟 · suggest / essential 虚拟 · should have done 遗憾推测",
+  "items": [
+    {
+      "id": "eg8-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握建议/要求类动词与形容词后 that 从句的 (should) + 动词原形虚拟",
+      "rule_title": "一坚持(insist)、二命令(order/command)、三建议(suggest/advise/recommend)、四要求(require/request/demand/ask)",
+      "explanation": "上述动词及对应形容词（essential, vital, imperative, urgent）后的 that 从句，谓语用 (should) + 动词原形，考试常省去 should 直接考原形或 be。",
+      "examples": [
+        {
+          "en": "The tutor recommended that every student keep a mistake log.",
+          "cn": "导师建议每位学生都记错题本。",
+          "note": "recommended that + 原形 keep"
+        },
+        {
+          "en": "It is vital that privacy be protected locally.",
+          "cn": "在本地保护隐私至关重要。",
+          "note": "It is vital that + (should) be"
+        }
+      ],
+      "question": "选出最佳选项：It is essential that the backup archive ___ verified before overwriting local data.",
+      "options": [
+        {
+          "id": "is",
+          "text": "is"
+        },
+        {
+          "id": "be",
+          "text": "be"
+        },
+        {
+          "id": "was",
+          "text": "was"
+        }
+      ],
+      "correct_option": "be",
+      "analysis": "It is essential that... 引导虚拟主语从句，谓语用 (should) + 动词原形，故填 be。",
+      "formula": "suggest / recommend / insist / essential / vital + that + S + (should) + V原形",
+      "pitfall": "注意 suggest 表“暗示、表明”时不用虚拟（如 The data suggests that he is right）；只有表“建议”时才用虚拟！"
+    },
+    {
+      "id": "eg8-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握与过去/现在事实相反的 if 虚拟条件句与倒装省略",
+      "rule_title": "时态整体往“过去退一格”原则",
+      "explanation": "与现在事实相反：if + 过去式(were), 主句 would/could + 原形；与过去事实相反：if + had done, 主句 would/could have done。书面语可省略 if 并把 Were/Had/Should 提前倒装。",
+      "examples": [
+        {
+          "en": "Had they started reviewing earlier, they would have passed easily.",
+          "cn": "如果他们早点开始复习，早就轻松通过了。",
+          "note": "Had they... = If they had..."
+        }
+      ],
+      "question": "选出最佳选项：If she ___ the grammar structure carefully, she would not have misread the passage.",
+      "options": [
+        {
+          "id": "analyzed",
+          "text": "analyzed"
+        },
+        {
+          "id": "had analyzed",
+          "text": "had analyzed"
+        },
+        {
+          "id": "has analyzed",
+          "text": "has analyzed"
+        }
+      ],
+      "correct_option": "had analyzed",
+      "analysis": "主句 would not have misread 表明是对过去事实的虚拟，if 从句必须用过去完成时 had analyzed。",
+      "formula": "对现在虚拟: If did/were, would do | 对过去虚拟: If had done, would have done",
+      "pitfall": "遇到句首 Had / Were / Should 开头且没有问号，99% 是省略 if 的虚拟倒装句！"
+    }
+  ]
+}

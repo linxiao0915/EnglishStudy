@@ -1,0 +1,251 @@
+{
+  "id": "ipa-full-01",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 3,
+  "title": "48 国际音标 Unit 1：前元音与中元音（6 个）",
+  "subtitle": "/iː/ /ɪ/ /e/ /æ/ /ɜː/ /ə/ · 口型与舌位精讲",
+  "items": [
+    {
+      "id": "ipa-full-01-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /iː/（长元音 /iː/）：先听示范发音，再录音跟读对比",
+      "symbol": "/iː/",
+      "rule_title": "长元音 /iː/",
+      "mouth_tip": "嘴角向两侧拉紧微笑，舌尖抵下齿，发音长而紧。",
+      "segments": [
+        "sh",
+        "ee",
+        "p"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "sheep",
+          "phonetic": "/ʃiːp/",
+          "meaning": "绵羊"
+        },
+        {
+          "word": "meet",
+          "phonetic": "/miːt/",
+          "meaning": "遇见"
+        },
+        {
+          "word": "seat",
+          "phonetic": "/siːt/",
+          "meaning": "座位"
+        }
+      ],
+      "tts_text": "sheep, meet, seat. Please take a seat.",
+      "vocab": [
+        {
+          "word": "sheep",
+          "phonetic": "/ʃiːp/",
+          "meaning": "绵羊",
+          "source_sentence": "sheep, meet, seat. Please take a seat."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-01-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɪ/（短元音 /ɪ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɪ/",
+      "rule_title": "短元音 /ɪ/",
+      "mouth_tip": "嘴唇放松微开，舌位略低于 /iː/，短促轻快。",
+      "segments": [
+        "sh",
+        "i",
+        "p"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "ship",
+          "phonetic": "/ʃɪp/",
+          "meaning": "轮船"
+        },
+        {
+          "word": "sit",
+          "phonetic": "/sɪt/",
+          "meaning": "坐"
+        },
+        {
+          "word": "live",
+          "phonetic": "/lɪv/",
+          "meaning": "居住"
+        }
+      ],
+      "tts_text": "ship, sit, live. We live near the big ship.",
+      "vocab": [
+        {
+          "word": "ship",
+          "phonetic": "/ʃɪp/",
+          "meaning": "轮船",
+          "source_sentence": "ship, sit, live. We live near the big ship."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-01-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /e/（短元音 /e/）：先听示范发音，再录音跟读对比",
+      "symbol": "/e/",
+      "rule_title": "短元音 /e/",
+      "mouth_tip": "唇形自然微扁，上下齿间约容一指，短促发音。",
+      "segments": [
+        "b",
+        "e",
+        "d"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "bed",
+          "phonetic": "/bed/",
+          "meaning": "床"
+        },
+        {
+          "word": "desk",
+          "phonetic": "/desk/",
+          "meaning": "书桌"
+        },
+        {
+          "word": "head",
+          "phonetic": "/hed/",
+          "meaning": "头"
+        }
+      ],
+      "tts_text": "bed, desk, head. The red pen is on the desk.",
+      "vocab": [
+        {
+          "word": "bed",
+          "phonetic": "/bed/",
+          "meaning": "床",
+          "source_sentence": "bed, desk, head. The red pen is on the desk."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-01-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /æ/（短元音 /æ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/æ/",
+      "rule_title": "短元音 /æ/",
+      "mouth_tip": "嘴角尽量向两侧拉开，下巴压低，开口最大。",
+      "segments": [
+        "b",
+        "a",
+        "g"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "bag",
+          "phonetic": "/bæɡ/",
+          "meaning": "包"
+        },
+        {
+          "word": "map",
+          "phonetic": "/mæp/",
+          "meaning": "地图"
+        },
+        {
+          "word": "plan",
+          "phonetic": "/plæn/",
+          "meaning": "计划"
+        }
+      ],
+      "tts_text": "bag, map, plan. Pack the map in your bag.",
+      "vocab": [
+        {
+          "word": "bag",
+          "phonetic": "/bæɡ/",
+          "meaning": "包",
+          "source_sentence": "bag, map, plan. Pack the map in your bag."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-01-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /ɜː/（长元音 /ɜː/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ɜː/",
+      "rule_title": "长元音 /ɜː/",
+      "mouth_tip": "舌身平放中央微微卷起，嘴唇自然微张拉长。",
+      "segments": [
+        "b",
+        "ir",
+        "d"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "bird",
+          "phonetic": "/bɜːd/",
+          "meaning": "鸟"
+        },
+        {
+          "word": "work",
+          "phonetic": "/wɜːk/",
+          "meaning": "工作"
+        },
+        {
+          "word": "learn",
+          "phonetic": "/lɜːn/",
+          "meaning": "学习"
+        }
+      ],
+      "tts_text": "bird, work, learn. Early birds learn fast.",
+      "vocab": [
+        {
+          "word": "bird",
+          "phonetic": "/bɜːd/",
+          "meaning": "鸟",
+          "source_sentence": "bird, work, learn. Early birds learn fast."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-01-i6",
+      "type": "phonics_card",
+      "prompt": "掌握 /ə/（中元音 /ə/（央元音））：先听示范发音，再录音跟读对比",
+      "symbol": "/ə/",
+      "rule_title": "中元音 /ə/（央元音）",
+      "mouth_tip": "英语最高频弱读音，口腔完全放松轻轻吐出。",
+      "segments": [
+        "a",
+        "bout"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "about",
+          "phonetic": "/əˈbaʊt/",
+          "meaning": "关于"
+        },
+        {
+          "word": "teacher",
+          "phonetic": "/ˈtiːtʃə/",
+          "meaning": "老师"
+        },
+        {
+          "word": "sofa",
+          "phonetic": "/ˈsəʊfə/",
+          "meaning": "沙发"
+        }
+      ],
+      "tts_text": "about, teacher, sofa. Tell me about your teacher.",
+      "vocab": [
+        {
+          "word": "about",
+          "phonetic": "/əˈbaʊt/",
+          "meaning": "关于",
+          "source_sentence": "about, teacher, sofa. Tell me about your teacher."
+        }
+      ]
+    }
+  ]
+}

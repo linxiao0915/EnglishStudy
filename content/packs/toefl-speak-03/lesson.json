@@ -1,0 +1,44 @@
+{
+  "id": "toefl-speak-03",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "speaking",
+  "book": "托福独立与综合口语示范",
+  "unit_order": 3,
+  "title": "TOEFL Speaking Unit 3：Recorded Lectures vs Live Attendance",
+  "subtitle": "托福独立口语高分展开句式 · 语速与流利度停顿诊断",
+  "items": [
+    {
+      "id": "ts3-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读托福口语高分主题句（留意词间连贯度，避免 >0.7s 卡顿）：",
+      "tts_text": "Attending live lectures encourages spontaneous questions, whereas recorded videos make it easier to review complex formulas.",
+      "text": "Attending live lectures encourages spontaneous questions, whereas recorded videos make it easier to review complex formulas.",
+      "translation": "参加现场讲座鼓励即兴提问，而录播视频更便于复习复杂公式。",
+      "vocab": [
+        {
+          "word": "spontaneous",
+          "phonetic": "/spɒnˈteɪniəs/",
+          "meaning": "adj. 自发的，即兴的",
+          "source_sentence": "Attending live lectures encourages spontaneous questions, whereas recorded videos make it easier to review complex formulas."
+        }
+      ]
+    },
+    {
+      "id": "ts3-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读举例支撑句：",
+      "tts_text": "For instance, pausing a statistics recording allows me to verify each step at my own pace.",
+      "text": "For instance, pausing a statistics recording allows me to verify each step at my own pace.",
+      "translation": "例如，暂停统计学录播课能让我按自己的节奏核实每一步推导。",
+      "vocab": [
+        {
+          "word": "verify",
+          "phonetic": "/ˈverɪfaɪ/",
+          "meaning": "v. 核实，查证",
+          "source_sentence": "For instance, pausing a statistics recording allows me to verify each step at my own pace."
+        }
+      ]
+    }
+  ]
+}

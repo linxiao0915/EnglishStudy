@@ -1,0 +1,30 @@
+{
+  "id": "ielts-speak-04",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "speaking",
+  "book": "四六级 / 雅思托福高分口语跟读",
+  "unit_order": 6,
+  "title": "IELTS Speaking Part 3：Urbanization & Work-Life Balance",
+  "subtitle": "雅思口语双向深度讨论 · 原因分析与社会趋势表达",
+  "items": [
+    {
+      "id": "is4-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读原因剖析句：",
+      "tts_text": "The primary reason why young professionals feel burned out is the blurred boundary between work and personal time.",
+      "text": "The primary reason why young professionals feel burned out is the blurred boundary between work and personal time.",
+      "translation": "年轻职场人感到精疲力竭的主要原因是工作与个人时间界限的模糊。",
+      "vocab": []
+    },
+    {
+      "id": "is4-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读解决方案句：",
+      "tts_text": "Expanding reliable public transit and remote work options could substantially ease daily commuting stress.",
+      "text": "Expanding reliable public transit and remote work options could substantially ease daily commuting stress.",
+      "translation": "扩展可靠的公共交通与远程办公选择能大幅缓解日常通勤压力。",
+      "vocab": []
+    }
+  ]
+}

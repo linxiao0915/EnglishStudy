@@ -1,0 +1,48 @@
+{
+  "id": "primary-grammar-05",
+  "version": "1.0.0",
+  "stage": "primary",
+  "module": "grammar",
+  "book": "小学全阶段语法 6 讲",
+  "unit_order": 5,
+  "title": "小学语法 Unit 5：一般过去时（过去发生的事）",
+  "subtitle": "yesterday / last week · 规则 -ed 与高频不规则动词",
+  "items": [
+    {
+      "id": "pg5-1",
+      "type": "grammar_lesson",
+      "prompt": "掌握过去时间标志词与动词过去式",
+      "rule_title": "一般过去时（动词变为过去式）",
+      "explanation": "看到 yesterday, last weekend, two days ago，动词必须用过去式：规则加 -ed（played, visited），常见不规则需牢记（go → went, buy → bought, eat → ate）。",
+      "examples": [
+        {
+          "en": "I visited the library yesterday.",
+          "cn": "我昨天去了图书馆。",
+          "note": "visit → visited"
+        },
+        {
+          "en": "She went to the park last Sunday.",
+          "cn": "她上周日去了公园。",
+          "note": "go → went"
+        }
+      ],
+      "question": "选出正确填空：Tom ___ a new schoolbag yesterday.",
+      "options": [
+        {
+          "id": "buy",
+          "text": "buy"
+        },
+        {
+          "id": "buys",
+          "text": "buys"
+        },
+        {
+          "id": "bought",
+          "text": "bought"
+        }
+      ],
+      "correct_option": "bought",
+      "analysis": "yesterday 表示过去，buy 的不规则过去式为 bought。"
+    }
+  ]
+}

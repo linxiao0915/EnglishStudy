@@ -1,0 +1,246 @@
+{
+  "id": "ipa-full-05",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 7,
+  "title": "48 国际音标 Unit 5：摩擦音（一）（6 个）",
+  "subtitle": "/f/ /v/ /θ/ /ð/ /s/ /z/ · 唇齿与咬舌发音",
+  "items": [
+    {
+      "id": "ipa-full-05-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /f/（清摩擦音 /f/）：先听示范发音，再录音跟读对比",
+      "symbol": "/f/",
+      "rule_title": "清摩擦音 /f/",
+      "mouth_tip": "上齿轻咬下唇送气摩擦，声带不振。",
+      "segments": [
+        "f",
+        "act"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "fact",
+          "phonetic": "/fækt/",
+          "meaning": "事实"
+        },
+        {
+          "word": "focus",
+          "phonetic": "/ˈfəʊkəs/",
+          "meaning": "专注"
+        },
+        {
+          "word": "leaf",
+          "phonetic": "/liːf/",
+          "meaning": "叶子"
+        }
+      ],
+      "tts_text": "fact, focus, leaf. Focus on the key facts.",
+      "vocab": [
+        {
+          "word": "fact",
+          "phonetic": "/fækt/",
+          "meaning": "事实",
+          "source_sentence": "fact, focus, leaf. Focus on the key facts."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-05-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /v/（浊摩擦音 /v/）：先听示范发音，再录音跟读对比",
+      "symbol": "/v/",
+      "rule_title": "浊摩擦音 /v/",
+      "mouth_tip": "上齿轻咬下唇并振动声带，切勿读成 /w/。",
+      "segments": [
+        "v",
+        "oice"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "voice",
+          "phonetic": "/vɔɪs/",
+          "meaning": "声音"
+        },
+        {
+          "word": "very",
+          "phonetic": "/ˈveri/",
+          "meaning": "非常"
+        },
+        {
+          "word": "review",
+          "phonetic": "/rɪˈvjuː/",
+          "meaning": "复习"
+        }
+      ],
+      "tts_text": "voice, very, review. Review your voice recording.",
+      "vocab": [
+        {
+          "word": "voice",
+          "phonetic": "/vɔɪs/",
+          "meaning": "声音",
+          "source_sentence": "voice, very, review. Review your voice recording."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-05-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /θ/（清咬舌音 /θ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/θ/",
+      "rule_title": "清咬舌音 /θ/",
+      "mouth_tip": "舌尖轻夹上下门牙间送气，声带不振。",
+      "segments": [
+        "th",
+        "ink"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "think",
+          "phonetic": "/θɪŋk/",
+          "meaning": "思考"
+        },
+        {
+          "word": "thank",
+          "phonetic": "/θæŋk/",
+          "meaning": "感谢"
+        },
+        {
+          "word": "method",
+          "phonetic": "/ˈmeθəd/",
+          "meaning": "方法"
+        }
+      ],
+      "tts_text": "think, thank, method. Think through every method.",
+      "vocab": [
+        {
+          "word": "think",
+          "phonetic": "/θɪŋk/",
+          "meaning": "思考",
+          "source_sentence": "think, thank, method. Think through every method."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-05-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /ð/（浊咬舌音 /ð/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ð/",
+      "rule_title": "浊咬舌音 /ð/",
+      "mouth_tip": "舌尖轻夹上下门牙间送气并振动声带。",
+      "segments": [
+        "th",
+        "is"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "this",
+          "phonetic": "/ðɪs/",
+          "meaning": "这个"
+        },
+        {
+          "word": "that",
+          "phonetic": "/ðæt/",
+          "meaning": "那个"
+        },
+        {
+          "word": "smooth",
+          "phonetic": "/smuːð/",
+          "meaning": "流畅的"
+        }
+      ],
+      "tts_text": "this, that, smooth. This rhythm sounds smooth.",
+      "vocab": [
+        {
+          "word": "this",
+          "phonetic": "/ðɪs/",
+          "meaning": "这个",
+          "source_sentence": "this, that, smooth. This rhythm sounds smooth."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-05-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /s/（清摩擦音 /s/）：先听示范发音，再录音跟读对比",
+      "symbol": "/s/",
+      "rule_title": "清摩擦音 /s/",
+      "mouth_tip": "舌端近上齿龈，气流从窄缝挤出，声带不振。",
+      "segments": [
+        "s",
+        "kill"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "skill",
+          "phonetic": "/skɪl/",
+          "meaning": "技能"
+        },
+        {
+          "word": "study",
+          "phonetic": "/ˈstʌdi/",
+          "meaning": "学习"
+        },
+        {
+          "word": "pass",
+          "phonetic": "/pɑːs/",
+          "meaning": "通过"
+        }
+      ],
+      "tts_text": "skill, study, pass. Study smart to pass.",
+      "vocab": [
+        {
+          "word": "skill",
+          "phonetic": "/skɪl/",
+          "meaning": "技能",
+          "source_sentence": "skill, study, pass. Study smart to pass."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-05-i6",
+      "type": "phonics_card",
+      "prompt": "掌握 /z/（浊摩擦音 /z/）：先听示范发音，再录音跟读对比",
+      "symbol": "/z/",
+      "rule_title": "浊摩擦音 /z/",
+      "mouth_tip": "口型同 /s/，声带明显振动如蜜蜂嗡鸣。",
+      "segments": [
+        "z",
+        "one"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "zone",
+          "phonetic": "/zəʊn/",
+          "meaning": "区域"
+        },
+        {
+          "word": "zero",
+          "phonetic": "/ˈzɪərəʊ/",
+          "meaning": "零"
+        },
+        {
+          "word": "quiz",
+          "phonetic": "/kwɪz/",
+          "meaning": "测验"
+        }
+      ],
+      "tts_text": "zone, zero, quiz. A quiet study zone for every quiz.",
+      "vocab": [
+        {
+          "word": "zone",
+          "phonetic": "/zəʊn/",
+          "meaning": "区域",
+          "source_sentence": "zone, zero, quiz. A quiet study zone for every quiz."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "toefl-reading-lab-01",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "reading",
+  "book": "分级训练 · 生活与研究",
+  "unit_order": 12,
+  "title": "托福 · Paths Through a Salt Marsh",
+  "subtitle": "原创分级短文 · 证据定位与推理",
+  "items": [
+    {
+      "id": "toefl-lab-r1",
+      "type": "reading_comprehension",
+      "prompt": "读完短文，找到能支持你选择的那句话。",
+      "time_limit_sec": 240,
+      "tts_text": "A field team studying a coastal marsh noticed that small pools near a footpath drained unusually slowly. One explanation was that repeated foot traffic had compacted the soil, reducing its permeability. An alternative explanation attributed the pattern to the slightly lower elevation of the path. To separate the two effects, the researchers selected pairs of sites at identical elevations, one on the path and one beside it. At most pairs, water passed through the soil more slowly at the site exposed to walkers. Although the comparison weakened the elevation hypothesis, the team cautioned that differences in vegetation might also influence drainage.",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "A field team studying a coastal marsh noticed that small pools near a footpath drained unusually slowly.",
+          "translation": "研究海岸湿地的团队注意到，步道附近的小水池排水特别缓慢。"
+        },
+        {
+          "id": "s2",
+          "text": "One explanation was that repeated foot traffic had compacted the soil, reducing its permeability.",
+          "translation": "一种解释是反复踩踏压实土壤，降低其渗透性。"
+        },
+        {
+          "id": "s3",
+          "text": "An alternative explanation attributed the pattern to the slightly lower elevation of the path.",
+          "translation": "另一种解释认为这种现象源于步道地势稍低。"
+        },
+        {
+          "id": "s4",
+          "text": "To separate the two effects, the researchers selected pairs of sites at identical elevations, one on the path and one beside it.",
+          "translation": "为区分两种影响，研究人员选取海拔相同的成对样点，一个位于步道上，一个在旁边。"
+        },
+        {
+          "id": "s5",
+          "text": "At most pairs, water passed through the soil more slowly at the site exposed to walkers.",
+          "translation": "在大多数组中，有行人踩踏的样点渗水速度更慢。"
+        },
+        {
+          "id": "s6",
+          "text": "Although the comparison weakened the elevation hypothesis, the team cautioned that differences in vegetation might also influence drainage.",
+          "translation": "尽管对比削弱了地势假说，研究人员提醒植被差异也可能影响排水。"
+        }
+      ],
+      "rc_questions": [
+        {
+          "id": "q1",
+          "category": "词义",
+          "stem": "What does permeability refer to here?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The ease with which water passes through soil."
+            },
+            {
+              "id": "B",
+              "text": "The height of vegetation."
+            },
+            {
+              "id": "C",
+              "text": "The depth of the pool."
+            }
+          ],
+          "correct_option": "A",
+          "evidence_sentence_id": "s2",
+          "analysis": "联系后文对水穿过土壤速度的测量可知是渗透性。"
+        },
+        {
+          "id": "q2",
+          "category": "实验设计",
+          "stem": "Why were sites paired at the same elevation?",
+          "options": [
+            {
+              "id": "A",
+              "text": "To increase foot traffic."
+            },
+            {
+              "id": "B",
+              "text": "To control for elevation."
+            },
+            {
+              "id": "C",
+              "text": "To calculate tidal cycles."
+            }
+          ],
+          "correct_option": "B",
+          "evidence_sentence_id": "s4",
+          "analysis": "让两个样点海拔一致，减小地势差异对结果的干扰。"
+        },
+        {
+          "id": "q3",
+          "category": "推理",
+          "stem": "Why was the conclusion cautious?",
+          "options": [
+            {
+              "id": "A",
+              "text": "The sites had different elevations."
+            },
+            {
+              "id": "B",
+              "text": "There were no walkers."
+            },
+            {
+              "id": "C",
+              "text": "Vegetation was another possible influence."
+            }
+          ],
+          "correct_option": "C",
+          "evidence_sentence_id": "s6",
+          "analysis": "植被仍是未排除的影响因素。"
+        }
+      ]
+    }
+  ]
+}

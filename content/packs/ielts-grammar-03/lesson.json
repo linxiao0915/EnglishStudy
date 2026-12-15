@@ -1,0 +1,74 @@
+{
+  "id": "ielts-grammar-03",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "grammar",
+  "book": "雅思学术语法与高分句式",
+  "unit_order": 3,
+  "title": "雅思语法 Unit 3：Task 1 图表比较、倍数与伴随分词结构",
+  "subtitle": "accounted for · with + 名词 + V-ing/V-ed 数据支撑结构",
+  "items": [
+    {
+      "id": "ig3-1",
+      "type": "grammar_lesson",
+      "prompt": "用 with 复合结构在趋势句后精准附带具体数据",
+      "rule_title": "主句趋势描述 + , with + 对象 + reaching / standing at + 数值",
+      "explanation": "雅思小作文 7.5 分标配句式：主句写总体升降，逗号后用 with + 名词 + 现在分词补足起止数值。",
+      "examples": [
+        {
+          "en": "Solar output rose sharply, with generation reaching 420 terawatt-hours in 2025.",
+          "cn": "太阳能产量大幅上升，2025 年发电量达到 420 太瓦时。",
+          "note": "with generation reaching..."
+        }
+      ],
+      "question": "选出正确非谓语形式：Rail freight expanded steadily, with total volume ___ 85 million tons by 2024.",
+      "options": [
+        {
+          "id": "hit",
+          "text": "hit"
+        },
+        {
+          "id": "hitting",
+          "text": "hitting"
+        },
+        {
+          "id": "was hitting",
+          "text": "was hitting"
+        }
+      ],
+      "correct_option": "hitting",
+      "analysis": "with 介词复合结构中不能出现完整谓语动词 was hitting，total volume 与 hit 为主动关系，用 hitting。"
+    },
+    {
+      "id": "ig3-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握 compared with / twice as high as that of 比较对象一致",
+      "rule_title": "比较结构中的指代代词 that / those",
+      "explanation": "比较不同地区的某项指标时，单数/不可数指标用 that of，复数名词用 those of，避免拿『指标』误与『国家』直接比较。",
+      "examples": [
+        {
+          "en": "The recycling rate of Germany was twice as high as that of the UK.",
+          "cn": "德国的回收率是英国回收率的两倍。",
+          "note": "that 指代 the recycling rate"
+        }
+      ],
+      "question": "选出正确代词：Housing costs in coastal metropolises far exceed ___ in inland towns.",
+      "options": [
+        {
+          "id": "that",
+          "text": "that"
+        },
+        {
+          "id": "those",
+          "text": "those"
+        },
+        {
+          "id": "it",
+          "text": "it"
+        }
+      ],
+      "correct_option": "those",
+      "analysis": "先行替代复数名词 Housing costs，必须使用复数指示代词 those。"
+    }
+  ]
+}

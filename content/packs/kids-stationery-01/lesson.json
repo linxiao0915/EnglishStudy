@@ -1,0 +1,135 @@
+{
+  "id": "kids-stationery-01",
+  "version": "1.0.1",
+  "stage": "kids",
+  "module": "listening",
+  "unit_order": 1,
+  "title": "小学听力 Unit 1：我的文具 My Stationery",
+  "subtitle": "听音选图 · 单句跟读 · 录音回听",
+  "items": [
+    {
+      "id": "kids-q1",
+      "type": "listen_choose_image",
+      "prompt": "听一听，选出对应的文具图片",
+      "tts_text": "Pencil. Show me your pencil.",
+      "audio": "audio/kids-q1.mp3",
+      "correct_option": "pencil",
+      "options": [
+        {
+          "id": "pencil",
+          "label": "pencil",
+          "meaning": "铅笔",
+          "image": "images/pencil.svg"
+        },
+        {
+          "id": "ruler",
+          "label": "ruler",
+          "meaning": "尺子",
+          "image": "images/ruler.svg"
+        },
+        {
+          "id": "eraser",
+          "label": "eraser",
+          "meaning": "橡皮",
+          "image": "images/eraser.svg"
+        },
+        {
+          "id": "schoolbag",
+          "label": "schoolbag",
+          "meaning": "书包",
+          "image": "images/schoolbag.svg"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pencil",
+          "phonetic": "/ˈpensl/",
+          "meaning": "n. 铅笔",
+          "source_sentence": "Show me your pencil."
+        }
+      ]
+    },
+    {
+      "id": "kids-q2",
+      "type": "listen_choose_image",
+      "prompt": "听一听，选出对应的文具图片",
+      "tts_text": "Schoolbag. Open your schoolbag.",
+      "audio": "audio/kids-q2.mp3",
+      "correct_option": "schoolbag",
+      "options": [
+        {
+          "id": "eraser",
+          "label": "eraser",
+          "meaning": "橡皮",
+          "image": "images/eraser.svg"
+        },
+        {
+          "id": "schoolbag",
+          "label": "schoolbag",
+          "meaning": "书包",
+          "image": "images/schoolbag.svg"
+        },
+        {
+          "id": "pencil",
+          "label": "pencil",
+          "meaning": "铅笔",
+          "image": "images/pencil.svg"
+        },
+        {
+          "id": "ruler",
+          "label": "ruler",
+          "meaning": "尺子",
+          "image": "images/ruler.svg"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "schoolbag",
+          "phonetic": "/ˈskuːlbæɡ/",
+          "meaning": "n. 书包",
+          "source_sentence": "Open your schoolbag."
+        }
+      ]
+    },
+    {
+      "id": "kids-s1",
+      "type": "sentence_shadow",
+      "prompt": "听原声并跟读，录音回听自己的发音",
+      "text": "This is my yellow pencil.",
+      "translation": "这是我的黄色铅笔。",
+      "tts_text": "This is my yellow pencil.",
+      "audio": "audio/kids-s1.mp3",
+      "vocab": [
+        {
+          "word": "pencil",
+          "phonetic": "/ˈpensl/",
+          "meaning": "n. 铅笔",
+          "source_sentence": "This is my yellow pencil."
+        },
+        {
+          "word": "ruler",
+          "phonetic": "/ˈruːlər/",
+          "meaning": "n. 尺子",
+          "source_sentence": "I have a long ruler."
+        }
+      ]
+    },
+    {
+      "id": "kids-s2",
+      "type": "sentence_shadow",
+      "prompt": "听原声并跟读，录音回听自己的发音",
+      "text": "I put my eraser in my schoolbag.",
+      "translation": "我把橡皮放进书包里。",
+      "tts_text": "I put my eraser in my schoolbag.",
+      "audio": "audio/kids-s2.mp3",
+      "vocab": [
+        {
+          "word": "eraser",
+          "phonetic": "/ɪˈreɪsər/",
+          "meaning": "n. 橡皮擦",
+          "source_sentence": "I put my eraser in my schoolbag."
+        }
+      ]
+    }
+  ]
+}

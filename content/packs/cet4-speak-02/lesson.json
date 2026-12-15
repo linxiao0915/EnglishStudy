@@ -1,0 +1,44 @@
+{
+  "id": "cet4-speak-02",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "speaking",
+  "book": "四六级口语真题跟读",
+  "unit_order": 2,
+  "title": "CET-4 口语跟读 Unit 2：Balancing Part-Time Internships & Study",
+  "subtitle": "大学生兼职实习与学业平衡 · 波形对比与 Whisper 发音核对",
+  "items": [
+    {
+      "id": "c4s2-1",
+      "type": "sentence_shadow",
+      "prompt": "先听示范语音节奏，再录音跟读并进行离线发音核对：",
+      "tts_text": "A summer internship helps undergraduates apply textbook theories to practical engineering problems.",
+      "text": "A summer internship helps undergraduates apply textbook theories to practical engineering problems.",
+      "translation": "暑期实习帮助本科生将课本理论应用于实际工程问题。",
+      "vocab": [
+        {
+          "word": "internship",
+          "phonetic": "/ˈɪntɜːrnʃɪp/",
+          "meaning": "n. 实习期，实习岗位",
+          "source_sentence": "A summer internship helps undergraduates apply textbook theories to practical engineering problems."
+        }
+      ]
+    },
+    {
+      "id": "c4s2-2",
+      "type": "sentence_shadow",
+      "prompt": "注意意群停顿与连读：",
+      "tts_text": "Setting clear weekly priorities prevents part-time work from interfering with core courses.",
+      "text": "Setting clear weekly priorities prevents part-time work from interfering with core courses.",
+      "translation": "设定清晰的每周优先级能防止兼职工作干扰核心课程。",
+      "vocab": [
+        {
+          "word": "priorities",
+          "phonetic": "/praɪˈɒrətiz/",
+          "meaning": "n. 优先事项",
+          "source_sentence": "Setting clear weekly priorities prevents part-time work from interfering with core courses."
+        }
+      ]
+    }
+  ]
+}

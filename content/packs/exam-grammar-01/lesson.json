@@ -1,0 +1,48 @@
+{
+  "id": "exam-grammar-01",
+  "version": "1.0.0",
+  "stage": "cet6",
+  "module": "grammar",
+  "unit_order": 1,
+  "title": "进阶语法 Unit 1：非谓语动词与定语从句长难句拆解",
+  "subtitle": "四六级/雅思阅读长难句核心 · 正误对照 · 真题风格小测",
+  "items": [
+    {
+      "id": "eg-1",
+      "type": "grammar_lesson",
+      "prompt": "识别非谓语动词作状语时的逻辑主语一致性（避免悬垂修饰语）",
+      "rule_title": "分词作状语（V-ing 主动 vs V-ed 被动）",
+      "explanation": "一个简单句只能有一个谓语动词；当句首出现分词短语作状语时，看它与主句主语的关系：主语发出动作选 V-ing，主语承受动作选 V-ed。",
+      "examples": [
+        { "en": "Comparing the two charts, we noticed a sharp rise in online learning.", "cn": "对比两张图表后，我们注意到在线学习急剧上升。", "note": "we 主动 compare → Comparing" },
+        { "en": "Compared with printed dictionaries, digital tools save much time.", "cn": "与纸质词典相比，数字工具节省大量时间。", "note": "digital tools 被 compare → Compared" }
+      ],
+      "question": "选出最佳选项：___ by tight deadlines, many candidates neglect daily speaking practice.",
+      "options": [
+        { "id": "pressure", "text": "Pressure" },
+        { "id": "pressuring", "text": "Pressuring" },
+        { "id": "pressured", "text": "Pressured" }
+      ],
+      "correct_option": "pressured",
+      "analysis": "主句主语 many candidates 与 pressure 为被动关系（“被截止日期施压”），应选过去分词 Pressured。"
+    },
+    {
+      "id": "eg-2",
+      "type": "grammar_lesson",
+      "prompt": "掌握非限制性定语从句中 which 指代整个主句的用法（雅思/六级写作高分句型）",
+      "rule_title": "非限制性定语从句（逗号 + which）",
+      "explanation": "在完整主句后加逗号和 which，可以指代前面整件事，常用于写作中的因果延伸；注意此时绝不能用 that 替代 which。",
+      "examples": [
+        { "en": "He reviews flashcards for 15 minutes every morning, which keeps his retention rate high.", "cn": "他每天早上复习 15 分钟闪卡，这使得他的记忆保持率很高。", "note": "逗号 + which 指代前文整句，不可用 that" }
+      ],
+      "question": "选出最佳选项：The library extended its opening hours, ___ greatly benefited exam takers.",
+      "options": [
+        { "id": "that", "text": "that" },
+        { "id": "which", "text": "which" },
+        { "id": "what", "text": "what" }
+      ],
+      "correct_option": "which",
+      "analysis": "逗号后的非限制性定语从句指代前面整个主句内容，必须使用关系代词 which。"
+    }
+  ]
+}

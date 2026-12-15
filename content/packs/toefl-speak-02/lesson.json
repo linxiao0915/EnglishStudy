@@ -1,0 +1,30 @@
+{
+  "id": "toefl-speak-02",
+  "version": "1.0.0",
+  "stage": "toefl",
+  "module": "speaking",
+  "book": "四六级 / 雅思托福高分口语跟读",
+  "unit_order": 8,
+  "title": "TOEFL Integrated Speaking：Summarizing Campus Policy & Lecture",
+  "subtitle": "托福综合口语 · 转述教授反驳观点与学术例证模板",
+  "items": [
+    {
+      "id": "ts2-1",
+      "type": "sentence_shadow",
+      "prompt": "跟读综合口语标准转述句：",
+      "tts_text": "In the recording, the woman strongly opposes the university's proposal to shorten evening library hours.",
+      "text": "In the recording, the woman strongly opposes the university's proposal to shorten evening library hours.",
+      "translation": "在录音中，这位女生强烈反对学校缩短晚间图书馆开放时间的提议。",
+      "vocab": []
+    },
+    {
+      "id": "ts2-2",
+      "type": "sentence_shadow",
+      "prompt": "跟读教授课堂例证转述句：",
+      "tts_text": "The professor illustrates this psychological phenomenon using an experiment conducted on two groups of commuters.",
+      "text": "The professor illustrates this psychological phenomenon using an experiment conducted on two groups of commuters.",
+      "translation": "教授用一项针对两组通勤者开展的实验来阐明这一心理现象。",
+      "vocab": []
+    }
+  ]
+}

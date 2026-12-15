@@ -1,0 +1,65 @@
+{
+  "id": "ielts-listen-03",
+  "version": "1.0.0",
+  "stage": "ielts",
+  "module": "listening",
+  "book": "雅思学术场景精听",
+  "unit_order": 3,
+  "title": "IELTS Listening Section 4 Unit 3：Urban Rooftop Beekeeping",
+  "subtitle": "城市屋顶养蜂生态讲座 · 学术词汇辨音与逐词精听",
+  "items": [
+    {
+      "id": "il3-p1",
+      "type": "passage_tap_word",
+      "prompt": "按雅思 Section 4 节奏盲听讲座片段，核对英文字幕：",
+      "tts_text": "Surprisingly, honeybee colonies kept on city rooftops often produce higher yields than hives near single-crop farms. Urban parks and balconies offer diverse blossoms from early spring through late October. However, planners must limit hive density so honeybees do not outcompete wild native pollinators.",
+      "sentences": [
+        {
+          "id": "il3-p1-s1",
+          "text": "Surprisingly, honeybee colonies kept on city rooftops often produce higher yields than hives near single-crop farms.",
+          "translation": "令人惊讶的是，养在城市屋顶上的蜜蜂种群产蜜量往往高于单一作物农场附近的蜂箱。"
+        },
+        {
+          "id": "il3-p1-s2",
+          "text": "Urban parks and balconies offer diverse blossoms from early spring through late October.",
+          "translation": "城市公园和阳台从早春到十月下旬都提供多样化的花源。"
+        },
+        {
+          "id": "il3-p1-s3",
+          "text": "However, planners must limit hive density so honeybees do not outcompete wild native pollinators.",
+          "translation": "然而，规划人员必须限制蜂箱密度，以免蜜蜂挤压野生本土传粉昆虫的生存空间。"
+        }
+      ],
+      "key_words": [
+        {
+          "word": "colonies",
+          "phonetic": "/ˈkɒləniz/",
+          "meaning": "n. 群体，蜂群",
+          "source_sentence": "honeybee colonies kept on city rooftops"
+        },
+        {
+          "word": "pollinators",
+          "phonetic": "/ˈpɒləneɪtərz/",
+          "meaning": "n. 传粉昆虫/媒介",
+          "source_sentence": "wild native pollinators"
+        }
+      ]
+    },
+    {
+      "id": "il3-d1",
+      "type": "dictation",
+      "prompt": "雅思高频听写句训练：",
+      "tts_text": "Urban parks offer diverse blossoms from early spring.",
+      "answer_text": "Urban parks offer diverse blossoms from early spring.",
+      "translation": "城市公园从早春起就提供多样的花朵。",
+      "vocab": [
+        {
+          "word": "blossoms",
+          "phonetic": "/ˈblɒsəmz/",
+          "meaning": "n. 花朵，花簇",
+          "source_sentence": "Urban parks offer diverse blossoms from early spring."
+        }
+      ]
+    }
+  ]
+}

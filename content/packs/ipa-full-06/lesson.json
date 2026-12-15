@@ -1,0 +1,208 @@
+{
+  "id": "ipa-full-06",
+  "version": "1.0.0",
+  "stage": "cet4",
+  "module": "phonetics",
+  "book": "48 国际音标全集",
+  "unit_order": 8,
+  "title": "48 国际音标 Unit 6：摩擦音（二）与破擦音（5 个）",
+  "subtitle": "/ʃ/ /ʒ/ /h/ /tʃ/ /dʒ/ · 卷舌与气流控制",
+  "items": [
+    {
+      "id": "ipa-full-06-i1",
+      "type": "phonics_card",
+      "prompt": "掌握 /ʃ/（清摩擦音 /ʃ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ʃ/",
+      "rule_title": "清摩擦音 /ʃ/",
+      "mouth_tip": "双唇微翘前突，舌身略后抬送气。",
+      "segments": [
+        "sh",
+        "are"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "share",
+          "phonetic": "/ʃeə/",
+          "meaning": "分享"
+        },
+        {
+          "word": "short",
+          "phonetic": "/ʃɔːt/",
+          "meaning": "短的"
+        },
+        {
+          "word": "finish",
+          "phonetic": "/ˈfɪnɪʃ/",
+          "meaning": "完成"
+        }
+      ],
+      "tts_text": "share, short, finish. Finish a short session.",
+      "vocab": [
+        {
+          "word": "share",
+          "phonetic": "/ʃeə/",
+          "meaning": "分享",
+          "source_sentence": "share, short, finish. Finish a short session."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-06-i2",
+      "type": "phonics_card",
+      "prompt": "掌握 /ʒ/（浊摩擦音 /ʒ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/ʒ/",
+      "rule_title": "浊摩擦音 /ʒ/",
+      "mouth_tip": "口型同 /ʃ/，声带振动，常见于 -sion/-sure。",
+      "segments": [
+        "vi",
+        "s",
+        "ion"
+      ],
+      "highlight_index": 1,
+      "examples": [
+        {
+          "word": "vision",
+          "phonetic": "/ˈvɪʒn/",
+          "meaning": "视野"
+        },
+        {
+          "word": "measure",
+          "phonetic": "/ˈmeʒə/",
+          "meaning": "衡量"
+        },
+        {
+          "word": "usual",
+          "phonetic": "/ˈjuːʒuəl/",
+          "meaning": "通常的"
+        }
+      ],
+      "tts_text": "vision, measure, usual. Measure your progress as usual.",
+      "vocab": [
+        {
+          "word": "vision",
+          "phonetic": "/ˈvɪʒn/",
+          "meaning": "视野",
+          "source_sentence": "vision, measure, usual. Measure your progress as usual."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-06-i3",
+      "type": "phonics_card",
+      "prompt": "掌握 /h/（清声门摩擦音 /h/）：先听示范发音，再录音跟读对比",
+      "symbol": "/h/",
+      "rule_title": "清声门摩擦音 /h/",
+      "mouth_tip": "口腔放松，气流直接从喉咙轻轻呼出。",
+      "segments": [
+        "h",
+        "abit"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "habit",
+          "phonetic": "/ˈhæbɪt/",
+          "meaning": "习惯"
+        },
+        {
+          "word": "help",
+          "phonetic": "/help/",
+          "meaning": "帮助"
+        },
+        {
+          "word": "hope",
+          "phonetic": "/həʊp/",
+          "meaning": "希望"
+        }
+      ],
+      "tts_text": "habit, help, hope. Good habits help you grow.",
+      "vocab": [
+        {
+          "word": "habit",
+          "phonetic": "/ˈhæbɪt/",
+          "meaning": "习惯",
+          "source_sentence": "habit, help, hope. Good habits help you grow."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-06-i4",
+      "type": "phonics_card",
+      "prompt": "掌握 /tʃ/（清破擦音 /tʃ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/tʃ/",
+      "rule_title": "清破擦音 /tʃ/",
+      "mouth_tip": "双唇略突，舌端先堵后擦，清脆有力。",
+      "segments": [
+        "ch",
+        "eck"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "check",
+          "phonetic": "/tʃek/",
+          "meaning": "检查"
+        },
+        {
+          "word": "chart",
+          "phonetic": "/tʃɑːt/",
+          "meaning": "图表"
+        },
+        {
+          "word": "speech",
+          "phonetic": "/spiːtʃ/",
+          "meaning": "演讲"
+        }
+      ],
+      "tts_text": "check, chart, speech. Check the chart before your speech.",
+      "vocab": [
+        {
+          "word": "check",
+          "phonetic": "/tʃek/",
+          "meaning": "检查",
+          "source_sentence": "check, chart, speech. Check the chart before your speech."
+        }
+      ]
+    },
+    {
+      "id": "ipa-full-06-i5",
+      "type": "phonics_card",
+      "prompt": "掌握 /dʒ/（浊破擦音 /dʒ/）：先听示范发音，再录音跟读对比",
+      "symbol": "/dʒ/",
+      "rule_title": "浊破擦音 /dʒ/",
+      "mouth_tip": "口型同 /tʃ/，声带振动。",
+      "segments": [
+        "j",
+        "ob"
+      ],
+      "highlight_index": 0,
+      "examples": [
+        {
+          "word": "job",
+          "phonetic": "/dʒɒb/",
+          "meaning": "工作"
+        },
+        {
+          "word": "page",
+          "phonetic": "/peɪdʒ/",
+          "meaning": "页"
+        },
+        {
+          "word": "knowledge",
+          "phonetic": "/ˈnɒlɪdʒ/",
+          "meaning": "知识"
+        }
+      ],
+      "tts_text": "job, page, knowledge. Turn the page to build knowledge.",
+      "vocab": [
+        {
+          "word": "job",
+          "phonetic": "/dʒɒb/",
+          "meaning": "工作",
+          "source_sentence": "job, page, knowledge. Turn the page to build knowledge."
+        }
+      ]
+    }
+  ]
+}
