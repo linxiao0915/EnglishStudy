@@ -7,6 +7,7 @@ import hashlib
 import math
 import os
 import re
+import subprocess
 import threading
 import urllib.request
 import wave
@@ -140,7 +141,6 @@ class TTSCacheService:
         with self._engine_lock:
             if key in self._checked:
                 return self._engines.get(key)
-            self._checked.add(key)
             try:
                 import sherpa_onnx
 
@@ -157,6 +157,8 @@ class TTSCacheService:
                 self._engines[key] = sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=mcfg))
             except Exception:
                 self._engines[key] = None
+            # Publish readiness only after the warmup thread has finished loading.
+            self._checked.add(key)
             return self._engines.get(key)
 
     def _synthesize_kokoro_wav(self, text: str, target_wav: Path, accent: str) -> bool:
@@ -347,7 +349,8 @@ class TTSCacheService:
 
         act = self._normalize_accent(accent)
         eng = "fast" if (engine or "").strip().lower() == "fast" else "auto"
-        key = self._digest(cleaned, act, eng)
+        system_voice = os.getenv("ENGLISH_STUDY_SAPI") and not self.available_offline_accents()
+        key = self._digest(cleaned, act, eng + "-system" if system_voice else eng)
         wav_path = self.cache_dir / f"{key}.wav"
         mp3_path = self.cache_dir / f"{key}.mp3"
 
@@ -379,6 +382,24 @@ class TTSCacheService:
                 return wav_path, "audio/wav"
             if await asyncio.to_thread(self.synthesize_offline_wav, cleaned, wav_path, act):
                 return wav_path, "audio/wav"
+
+        # The Windows installer provides a local English system voice as a last resort.
+        helper = os.environ.get("ENGLISH_STUDY_SAPI")
+        if helper and os.name == "nt" and Path(helper).is_file():
+            temp = wav_path.with_suffix(".sapi.wav")
+            try:
+                await asyncio.to_thread(
+                    subprocess.run, [helper, "en-GB" if act == "uk" else "en-US", str(temp)],
+                    input=cleaned.encode("utf-8"), timeout=30, check=True,
+                    creationflags=subprocess.CREATE_NO_WINDOW,
+                )
+                if temp.stat().st_size > 44:
+                    temp.replace(wav_path)
+                    return wav_path, "audio/wav"
+            except (OSError, subprocess.SubprocessError):
+                pass
+            finally:
+                temp.unlink(missing_ok=True)
 
         if os.environ.get("ENGLISH_STUDY_ALLOW_CLOUD_TTS") != "1":
             raise RuntimeError("本机语音不可用，请检查 Kokoro 或 Piper 模型。当前禁止联网合成。")

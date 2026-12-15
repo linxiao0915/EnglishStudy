@@ -4,6 +4,8 @@
 
 *A local-first English learning app for Chinese speakers, built with Vue 3, FastAPI and SQLite.*
 
+**[下载 Windows 安装包（x64）](https://github.com/linxiao0915/EnglishStudy/releases/download/v1.0.0/EnglishStudy-1.0.0-Windows-x64-Setup.exe)** · [版本说明和 SHA256](https://github.com/linxiao0915/EnglishStudy/releases/tag/v1.0.0)
+
 [安装与启动](#安装与启动) · [功能地图](#功能地图) · [使用教程](#使用教程) · [运行截图](#运行截图) · [备份与更新](#备份与更新) · [常见问题](#常见问题) · [开发与测试](#开发与测试)
 
 [![学习路径总览中的今日计划、进行中的词书与教材、课程进度](docs/screenshots/home.png)](docs/screenshots/home.png)
@@ -11,6 +13,22 @@
 **第一次体验**可以从「学习路径总览」选一篇示例阅读。想用自己的资料，可以直接试试[导入词书](#导入词书)或[制作双语教材](#制作双语教材)。本文截图来自公开版的独立演示档案，点击图片可查看原图。
 
 ## 安装与启动
+
+### Windows 一键安装（推荐）
+
+适用于 Windows 10 / 11 x64。内含 Python、应用依赖、编译好的网页、122 个示例课包和 34 段示例音频。无需安装 Git、Python 或 Node.js。
+
+1. 从 [GitHub Releases](https://github.com/linxiao0915/EnglishStudy/releases/latest) 下载文件名以 `Windows-x64-Setup.exe` 结尾的安装包。页面底部的 Source code 压缩包供开发使用。
+2. 双击安装包，点击「安装」。如果系统缺少 Visual C++ 运行库，安装程序会调用随附的微软安装器，可能需要管理员确认。此版本的应用安装包未做代码签名，请核对发布页的 SHA256。
+3. 安装完成后选择「立即打开 EnglishStudy」，或双击桌面图标。程序自动在默认浏览器中打开本机学习页面，8010 端口被占用时会自动换用空闲端口。
+4. 若需完整词典、句子精析、跟读转写和神经语音，打开 **开始菜单 → EnglishStudy → 下载离线扩展模型**。联网下载 ECDICT、spaCy、Whisper 和 Kokoro 后，从开始菜单选择「停止 EnglishStudy」，再双击桌面图标。中断后可再次运行下载入口。请遵守各资源的许可。
+5. 关闭网页不会停止本机服务。退出或更新前请使用「停止 EnglishStudy」。在 Windows「已安装的应用」中卸载后，学习数据仍保留在 `%LOCALAPPDATA%\EnglishStudy`。开始菜单的「学习数据目录」可直接打开此位置。
+
+安装版使用 Kokoro 和 Windows 英语系统语音。系统未安装英语语音且尚未下载模型时，可以播放随附音频，动态朗读需先下载模型。Piper 仅在源码版提供。安装版日常备份请使用应用内的「设置 → 数据备份与离线缓存治理」，升级时先备份，再运行新版安装包。
+
+### 从源码安装（开发者选用）
+
+以下脚本和文末的命令行更新、恢复步骤适用于源码版。已使用安装包的用户可直接跳到[使用教程](#使用教程)。
 
 ### 1. 准备 Windows 环境
 

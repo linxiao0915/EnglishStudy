@@ -1,0 +1,11 @@
+EnglishStudy 1.0.0  |  https://github.com/linxiao0915/EnglishStudy
+The MIT license in LICENSE applies to original application code.
+Word Atlas attribution and CC BY 4.0 terms are in content/word-atlas.
+Python license: runtime/LICENSE.txt. Python dependencies are listed in
+runtime.txt. See packages/*dist-info for their metadata and licenses.
+Vue, Harper and frontend notices are included alongside this file.
+PyAV uses dynamically linked FFmpeg libraries (packages/av.libs).
+See https://ffmpeg.org/legal.html and https://github.com/PyAV-Org/pyav-ffmpeg
+for licensing, sources and build scripts. These libraries may be replaced.
+Optional models are downloaded separately from their respective providers.
+The Microsoft Visual C++ Redistributable is provided under Microsoft's terms.

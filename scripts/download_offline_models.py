@@ -72,8 +72,8 @@ def ensure_piper_voice(models_dir: Path, model_name: str, onnx_filename: str, pr
     print(f"[TTS] Downloading {repo_id} ({onnx_filename}) ...")
 
     def _dl(_ep: str) -> None:
-        hf_hub_download(repo_id=repo_id, filename=onnx_filename, local_dir=str(target_dir))
-        hf_hub_download(repo_id=repo_id, filename=f"{onnx_filename}.json", local_dir=str(target_dir))
+        hf_hub_download(endpoint=_ep, repo_id=repo_id, filename=onnx_filename, local_dir=str(target_dir))
+        hf_hub_download(endpoint=_ep, repo_id=repo_id, filename=f"{onnx_filename}.json", local_dir=str(target_dir))
 
     _run_with_hf_fallback(_dl, proxy)
     print(f"[TTS] Ready: {target_dir}")
@@ -92,7 +92,7 @@ def ensure_asr_model(models_dir: Path, proxy: str | None) -> Path:
     asr_dir.mkdir(parents=True, exist_ok=True)
     print(f"[ASR] Downloading {ASR_HF_REPO} ...")
     _run_with_hf_fallback(
-        lambda _ep: snapshot_download(repo_id=ASR_HF_REPO, local_dir=str(asr_dir)),
+        lambda _ep: snapshot_download(endpoint=_ep, repo_id=ASR_HF_REPO, local_dir=str(asr_dir)),
         proxy,
     )
     print(f"[ASR] Ready: {asr_dir}")
@@ -115,7 +115,7 @@ def ensure_ecdict_sqlite(models_dir: Path, proxy: str | None) -> Path:
     def _dl(_ep: str) -> None:
         zip_file = Path(
             hf_hub_download(
-                repo_id=ECDICT_DATASET,
+                endpoint=_ep, repo_id=ECDICT_DATASET,
                 filename=ECDICT_ZIP_NAME,
                 repo_type="dataset",
                 local_dir=str(dict_dir),
@@ -150,7 +150,7 @@ def ensure_kokoro(models_dir: Path, proxy: str | None) -> Path:
     target.mkdir(parents=True, exist_ok=True)
     _run_with_hf_fallback(
         lambda _ep: snapshot_download(
-            repo_id="csukuangfj/kokoro-int8-multi-lang-v1_0", local_dir=str(target)
+            endpoint=_ep, repo_id="csukuangfj/kokoro-int8-multi-lang-v1_0", local_dir=str(target)
         ),
         proxy,
     )
@@ -170,7 +170,7 @@ def ensure_spacy_model(models_dir: Path, proxy: str | None) -> Path:
         return target
     target.mkdir(parents=True, exist_ok=True)
     _run_with_hf_fallback(
-        lambda _ep: snapshot_download(repo_id="spacy/en_core_web_sm", local_dir=str(target)),
+        lambda _ep: snapshot_download(endpoint=_ep, repo_id="spacy/en_core_web_sm", local_dir=str(target)),
         proxy,
     )
     print(f"[spaCy] Ready: {target}")
